@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Glikl of Hameln, Zikhroynes: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "The memoirs of a Jewish merchant woman of Hamburg and Metz, the Yiddish original with an English translation. Sense units of the Western Yiddish beside the English; Yiddish from Kraken OCR checked against the scan."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/glikl/"
+repository-code: "https://github.com/openseforim/glikl"
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"

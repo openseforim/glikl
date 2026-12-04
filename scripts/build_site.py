@@ -166,11 +166,11 @@ def part_page(num):
 <h1>{e(title)}</h1>
 <p class="sub">{e(subtitle)}</p>
 <details class="about"><summary>About this text</summary>
-<p class="meta">Pp. {pages} ({C.EDITION}). One row is one heading or one paragraph of the print; the author's own
-footnotes, if any, follow the text. Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
+<p class="meta">Pp. {pages} ({C.EDITION}). The print runs on with few paragraph breaks, so one row is one sense unit
+chosen by the translator; Kaufmann's German glosses on rare words follow the text. Boxes marked "p. N" in the Yiddish show where a printed page begins; they link to
 {C.SCAN_NAME}, and the <b>Scan</b> button at the top shows the page beside the text. References in
 <span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks an uncertain
-rendering. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed.</p>
+rendering. The Yiddish was checked against the scan line by line; spelling, abbreviations and misprints are as printed.</p>
 </details>
 </header>
 <main class="prose">

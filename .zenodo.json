@@ -1,0 +1,33 @@
+{
+  "title": "Glikl of Hameln, Zikhroynes: reading edition with English translation",
+  "upload_type": "publication",
+  "publication_type": "book",
+  "description": "<p>The memoirs of a Jewish merchant woman of Hamburg and Metz, the Yiddish original with an English translation.</p><p>Sense units of the Western Yiddish beside the English; Yiddish from Kraken OCR checked against the scan.</p><p>Read online: <a href=\"https://openseforim.org/glikl/\">https://openseforim.org/glikl/</a></p>",
+  "creators": [
+    {
+      "name": "Brand, Ezra"
+    }
+  ],
+  "license": "cc-by-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Judaica",
+    "Hebrew",
+    "digital humanities",
+    "translation",
+    "digital edition"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://openseforim.org/glikl/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "https://archive.org/details/zikhronotmaratg00kaufgoog",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-book"
+    }
+  ]
+}
