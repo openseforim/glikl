@@ -22,7 +22,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
 DOCS = ROOT / "docs"
 e = html.escape
-TOK = re.compile(r"\{page:(p\d{3})\}")
+TOK = re.compile(r"\{page:(p\d{3}[a-z]?)\}")  # a letter marks a page shared by two parts (p006b)
 
 PARTS = C.PARTS
 PRINTED = {}  # page file -> printed page number (filled from the checked pages' first line '@ N', if any)
@@ -59,7 +59,7 @@ def read_blocks(path):
 def parse_pages(stems):
     """Units (('h'|'p', text)) and footnotes ((page stem, number, text)) of a run of checked pages."""
     units, notes, para = [], [], []
-    call = re.compile(r"(?<=[א-ת׳״'\")])\s?(\d{1,2})\)")
+    call = re.compile(r"(?<=[א-ת׳״'\")\]])\s?(\d{1,2})\)")
     nonlocal_seq = [0]  # the print numbers notes per page; the reader numbers them through the part
     for stem in stems:
         local = {}

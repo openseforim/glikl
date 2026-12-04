@@ -1,0 +1,211 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 136.6,
+ "cost": 0.233108,
+ "usage": {
+  "prompt_tokens": 14952,
+  "completion_tokens": 8665,
+  "total_tokens": 23617,
+  "cost": 0.233108,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.233108,
+   "upstream_inference_prompt_cost": 0.059808,
+   "upstream_inference_completions_cost": 0.1733
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "דער זינדיגי מענש מוז אויז",
+   "en": "...the sinful person must endure, and with what anguish and bitter distress and torment, and how long he has to pay off his debts in the World to Come! Yet the Holy One, blessed be He, is so merciful and takes his debts from him in this world, if a person pays Him little by little—that is, if he does repentance, prayer, charity, and good deeds nicely, piece by piece; then he can pay his debts in this world. For God does not desire that a person should kill himself with repentance—no, everything nicely, as our sages have written and as stands in our Torah. And when a person does so, he makes his ledger clear in this world; then he has no tangled reckoning in the World to Come, and can then come with joy to his Creator."
+  },
+  {
+   "start": "דען דער גרושי גאט איזט",
+   "en": "For the great God is merciful. What else does it matter to God, blessed be He, whether a person is good or, God forbid, bad? Only out of the abundance of His righteous deeds and His attributes of mercy has He done this for us, \"as a father has mercy on his children\" [Ps 103:13]. We are His children; the Omnipresent, blessed be He, has mercy upon us, if we only want it ourselves and pray, \"as a father has mercy on his children.\" God forbid that the Omnipresent, blessed be He, should not have more mercy upon us than parents upon children! For a human being who has a wicked child does what he can for him and helps him two or three times; finally a person grows weary of it all and casts his wicked child away from himself and lets him go, even if he should know that he would perish."
+  },
+  {
+   "start": "אביר מיר ארמי קינדיר מיר",
+   "en": "But we poor children, we sin against our heavenly Father at all times, every hour, every moment; yet the great, gracious heavenly Father lets us know through His great mercy that even when we are sullied with sins, if we call upon Him with a whole heart and repent of our sins, He takes us back much sooner than a human father takes back his wicked child. Therefore, my dearly beloved children, do not despair, God forbid, of doing repentance, prayer, and charity, for the great God's mercy is very great: \"The Lord, the Lord, a God merciful and gracious, slow to anger\" [Exod 34:6]—to the wicked as well as to the righteous, if they forsake their evil deeds and repent in time."
+  },
+  {
+   "start": "בוודאי זאל זיך איין זינדיגר",
+   "en": "Certainly a sinful person should take great care that he does not sin, as much as is possible for him; for it is known to all people what a transgression it is for one who sins against his father, and what a commandment it is for one who honors father and mother. How much more so should one take heed that we do not anger our heavenly Father, who created us and our parents! For the great, gracious God created us sinful people naked and bare; He gives us life, food and drink, clothes, and all our needs we have from His holy, generous hand. Even though one person has it better than another in the world, we cannot judge anything from this: often many a one has his merits in this world, and many a one has his merits kept for the World to Come."
+  },
+  {
+   "start": "אונ' זייט פאר זיכירט דאש",
+   "en": "And be assured that with the great, gracious God nothing is lost. Even if things do not go well for the righteous person in this world, let him still be assured that his righteousness will bear him enough profit in the World to Come, and then he will have his wealth, his delights, everything that he, poor soul, did not have in this world—where he had to watch how there are many wicked people in this world who have great wealth and great delights in this world, while the pious person often does not have enough to eat his fill of dear bread. If he takes it gladly, and praises and thanks his Creator before all else, and thus with his patience and piety finally comes out of his tribulation before the Supreme Judge, then he will find out why things go badly in this world for the righteous and pious, and go well for many puffed-up, arrogant wicked people; then he will see how right his piety and his faith were, and will praise and thank the Most High."
+  },
+  {
+   "start": "ווען נון הש\"י וואז אויף",
+   "en": "Now when God, blessed be He, sends something upon a person, He does everything for his good. For we sinful human beings are wicked children whom the great, gracious God would gladly train up so that we might be good children and servants to our gracious Lord and Father; therefore He punishes us so that we should grow wise from the punishment and learn to walk in God's way. For all the good that God the Almighty gives us, we have not earned from Him, for we cannot serve Him enough for all that He does for us—such would also be too much for me to write—but we must know that everything we have is all from His great grace and mercy and a free gift. But that we are often punished happens in order to pay for our deeds, and happy is the one whom God punishes in this world, all of which one should accept with love, just as you will read in the story of the physician."
+  },
+  {
+   "start": "מצאתי מעשה בספר של הגאון",
+   "en": "I found a story in the book of the eminent Master Rabbi Abraham son of Master Rabbi Shabbetai Levi, who wrote in his book of ethics: if the Omnipresent sends someone, God forbid, troubles and sufferings, this draught is very good. There was once a king who had with him a physician who was a very great sage and was held in very high regard by the king. Once the physician did something against the king, and the king grew very angry with him and commanded that they should chastise him and torment him with irons around his neck and around his feet, and that they should strip off his good clothes and put coarse, prickly clothes on him, and that they should give the physician nothing else to eat than a little piece of barley bread and a small measure of water to drink."
+  },
+  {
+   "start": "דער מלך האט זייני קנעכט",
+   "en": "The king commanded his servants who were set over the prison that they should pay close attention to what the physician would say, and in a few days come back to the king and tell him what they had heard from the physician. So the guards came to the king and said, \"We have not been able to hear anything from the physician, for he has said nothing at all; at all times we have well perceived that he is a great sage.\" After a long time, while the physician sat thus imprisoned, the king sent for the physician's relatives to come to the king. So the physician's relatives came before the king with great anxiety and trembling, for they were very fearful for the life of their relative the physician, lest the king might announce to them the physician's death. When they came before the king, the king had the physician lying in a very harsh prison ⚠1, and commanded them to go to their relative the physician in the prison and visit him and speak with him; perhaps their words would be pleasant to him and enter his ears."
+  },
+  {
+   "start": "דיא קרובים זענין צו דען",
+   "en": "The relatives went to the physician in the prison and began to speak with him thus: \"Our lord and friend, we are very sorry to see that your body is in great distress in the prison, for they chastise and torment our lord with irons around his neck and feet; and instead of our lord's being accustomed to eat all kinds of good food, now his food is a little piece of barley bread; and instead of his being accustomed to drink the very best wine, he gets nothing more than a small measure of water. Our lord and friend's clothing used to be of velvet and silk; now we see well that he has nothing else on than coarse woolen prickly clothes. And at this we marvel very greatly: with all this, our lord's face is not changed, the flesh of his body is not diminished on him, and his strength is still complete; just as our lord and friend was in every way in his good times, so we find him now too. We beg our lord that he would tell us how, with all these things and his great sufferings, he can endure everything and yet nothing harms him or is visible on him.\""
+  },
+  {
+   "start": "אלזו האט דער רופא צו",
+   "en": "Then the physician answered his relatives and said, \"My dear friends, when I came into the prison I took seven kinds of herbs and mixed them together and pounded them well and made myself a draught from them; and of that same draught I drink a little every day, and this helps me so that my face is not changed, and that my flesh is not diminished on me, and that I keep my strength and can endure the sufferings, and am quite content.\" Then the physician's relatives said to the physician, \"Our lord and friend, we beg you very much, tell us what kind of herbs those are that our lord has put into his draught. Perhaps it might happen that one of us would also have such great sufferings and troubles as our lord has, and that we might also make ourselves such a draught and drink of it, so that we too might not die in our sufferings and troubles.\""
+  },
+  {
+   "start": "אלזו זאגט דער רופא מיין",
+   "en": "Then the physician said, \"My dear friends, I will tell it to you. The first herb is that I have my trust in the Holy One, blessed be His name, who can protect me from all my sufferings and troubles, even if they were ever so harsh, and also from the king's hand; for 'the king's heart is in the hand of the Lord' [Prov 21:1]—whatever God, blessed be He, wants to have, he must do. The second herb is the hope and good counsel that I give myself, that I take everything for the good and accept all my sufferings with love; and this is good counsel for me, so that I do not perish in my troubles. The third herb is that I know well that I have sinned, and because of my sins I have come into the prison and into these great sufferings and troubles. Now since all this happened because of my sins, I myself am at fault for it; why then should I be impatient or complain?—just as the verse says, 'Your iniquities have separated between you and your God' [Isa 59:2]; and on this our sages, of blessed memory, also said, 'There are no sufferings that come upon a person unless the person has committed sins' [b. Shabbat 55a].\""
+  },
+  {
+   "start": "דאז פירדי קרייטיריך איזט דיזוש",
+   "en": "\"The fourth herb is this: if I were impatient and would not bear it and complained in my sufferings and troubles, what should or could I do? Could I make it different thereby? Matters could stand much worse still, for if the king were to command that they should kill me, I would have to die before my time comes, and then everything would be lost, just as King Solomon, peace be upon him, said, 'A living dog is better than a dead lion' [Eccl 9:4]—that means in the vernacular, a living dog is better than a dead lion. The fifth herb is this: that I know that God, blessed be He, punishes me for my good with harsh sufferings, so that I may be absolved of my sins in this world and merit the life of the World to Come, just as the verse goes, 'Happy is the man whom God chastens' [Job 5:17; Ps 94:12] with sufferings. Therefore I rejoice in the sufferings, and with the joy in which I rejoice I bring a great good into the world, as it is said: 'Everyone who rejoices in his sufferings brings redemption into the world' [b. Taanit 8a].\""
+  },
+  {
+   "start": "דאז זעקסטי קרייטיך איזט איך",
+   "en": "\"The sixth herb is that I rejoice in my lot and praise and thank God, blessed be He, for it. For I could have still more sufferings with iron bands, and they could beat me and chastise me with sticks and rods, or with still other sufferings that would be more bitter than death. I now eat barley bread; if the king wanted, they would give me nothing at all to eat, neither barley nor wheaten bread. Now the king lets them give me water in a small measure; if the king wanted, they would give me nothing at all to drink. Now my clothes are of coarse, prickly wool; if the king wanted, I would have to go quite naked summer and winter. And it could be that they would inflict such sufferings upon me that I would wish, 'When it is morning: would that it were night! And when it is night: would that it were day!' [Deut 28:67]. Therefore I take the sufferings gladly.\""
+  },
+  {
+   "start": "דאז זיבינדי קרייטיך איזט תשועת",
+   "en": "\"The seventh herb is: 'The salvation of the Lord is like the blink of an eye'—that means in the vernacular, God's help can come in the blink of an eye; for God is merciful and gracious and bethinks Himself concerning the evil [Joel 2:13; Jonah 4:2] which He sends upon a person, and God, blessed be He, can draw a person out of his troubles and can heal him of his pain and sufferings. Thus, my friends, I have found and used the seven herbs; the same has preserved me in my countenance and in my strength. Therefore every person who has the fear of God in him should accept punishment from the Omnipresent, blessed be He, willingly and with joy, for sufferings are a redemption for his body and his merits in the World to Come, which is eternal; and he is confident in his Creator that He will give him all good, for he relies on his Creator.\" Thus far this story to see."
+  },
+  {
+   "start": "ליבי קינדר איך מאגי מיך",
+   "en": "Dear children, I do not wish to go further into this, for otherwise I would get in all too deep and ten books would not be enough for me. Read in the Yiddish Brantshpigl, in the Lev Tov, or whoever can study, in the books of ethics one finds everything in them. This I beg of my dear children: be patient. If the Omnipresent, blessed be He, sends you a punishment, accept everything with patience and do not cease to pray; \"perhaps He will have mercy\" [Amos 5:15]—and \"who knows\" [Joel 2:14; Jonah 3:9] what is good for us sinful people: whether it is good for us that we live in great wealth in this world and have many easy days and spend our time in all luxury in this fleeting world, or whether it is better for us that the heavenly Father keeps us at all times in His gracious care ⚠2 in this sinful world, so that we have our eyes at all times toward heaven and call upon our gracious Father at all times with a whole heart and our hot tears? Then I am confident that the faithful, gracious God will have mercy on us and redeem us from the long, troubled exile. His mercy is great, His grace is abundant; what He has promised us will certainly come—let us only wait for it with patience."
+  },
+  {
+   "start": "מיין ליבי קינדר זייט פרום",
+   "en": "My dear children, be pious and good; serve God the Lord with a whole heart, both when things go well for you and when things, God forbid, go badly for you: \"Just as one blesses for the good, so one blesses for the bad\" [m. Berakhot 9:5]. If the Omnipresent, blessed be He, sends something upon you, do not grieve too much; remember it all comes from the Lord. If the Omnipresent, blessed be He, sends you a punishment so that, God forbid, your children or close friends die, do not grieve excessively, for you did not create them; the great God who created them, when it pleases Him, takes them back to Himself. What should or can a helpless human being do about it, who must himself go that way? So too, if God sends you a punishment that you lose money: the Most High gives and takes [Job 1:21]; we were born naked and must go hence naked again [Job 1:21; Eccl 5:14], and all the money helps us nothing."
+  },
+  {
+   "start": "אלזו מיין ליבי קינדיר אליש",
+   "en": "So, my dear children, whatever a person loses or forfeits, he should have patience, for none of it is his—it is only lent. Over what, then, should a person grieve? When a day passes by and he has done no commandments; how much more so should he grieve when he has, God forbid, committed sins! For we human beings are created for nothing else than to serve God and to keep His commandments and to hold fast to our holy Torah, \"for it is your life and the length of your days\" [Deut 30:20]. However, it is also no sin that a person toils so that he can support his wife and his children honorably. \"He who does charity at all times\" [Ps 106:3] means the one who can support his little children and his household [b. Ketubot 50a]; if the Omnipresent, blessed be He, grants him besides that he can give charity to the poor, happy is he! Such labor and toil is also a commandment."
+  },
+  {
+   "start": "דען דער גרוישי הימילשי פאטיר",
+   "en": "For the great heavenly Father and only God has arranged everything so wisely: a father loves his child, and likewise the closest relatives love one another—otherwise the world could have no permanence. Why else should a person let things become so hard for him on account of his children? Every person would make himself comfortable and not worry about his children and closest friends. But the great, gracious God has done all this according to His mercy, so that parents love their children and help them get settled, and then the children see this from their parents and do the same in turn for their children."
+  },
+  {
+   "start": "למשל עש איזט איין מאהלט",
+   "en": "For example, there was once a bird that had three young fledglings, and stayed with them on the shore of the sea. All at once the old bird sees that a great wind is coming and the sea is growing rougher and coming up onto the shore; so he says to his children, \"If we do not soon fly to the other side of the sea, we are lost.\" But the young fledglings could not yet fly. So the bird takes the first fledgling between his claws and flies with him across the sea. When they are in the middle of the sea, the old bird says to his son, \"My child, what troubles I suffer with you, and how I risk my life for your sake! Now when I am old, will you also do good by me and support me in my old age?\" The young fledgling says, \"My dearly beloved father, just bring me across the water; in your old age I will do everything for you that you ask of me.\" At these words the old bird throws his son into the sea so that he drowns, and says, \"Thus should one do to a liar like you!\""
+  },
+  {
+   "start": "אלזו פליגט דער אלטי פאגיל",
+   "en": "So the old bird flies back across and fetches the second fledgling. When they come to the middle of the sea, the old bird speaks again to the fledgling as he had spoken with the first. The fledgling also promises to do all the good in the world for him, just as the first had spoken; but the old bird takes it too and throws it into the sea and says, \"You are also a liar!\" And he flies back to the shore of the sea and fetches the third fledgling. When he comes with the third fledgling as well to the middle of the sea, he says to him too, \"My child, see what pain I have and how I risk my life for your sake! Now when I come into my old age and can no longer stir, will you also do good by me and support me in my old age as I do for you in your youth?\""
+  },
+  {
+   "start": "אלזו ענטפירט דאז יונגי פעגילכן",
+   "en": "Then the young fledgling answers his father, \"My dear father, everything you say is true, that you have great troubles and worry for me, and I am also bound to repay this to you if it will be possible, though I cannot promise it to you for certain; but this I will promise you: when I too someday get young ones, I will do by my young children as you do by me.\" Then the father says, \"You speak rightly and are also wise; I will let you live and help you across the water.\" There one sees well that God has put it into the unreasoning birds to raise their young; and one also sees what a difference there is in how parents take pains over their children and raise them with great care, whereas if the children were to have as much trouble and worry from their parents, how soon they would grow tired of it!"
+  },
+  {
+   "start": "נון ווידר צו אונזרין צוועק",
+   "en": "Now to come back to our purpose: that it behooves us human beings to love one another, as it is said, \"Love your neighbor as yourself\" [Lev 19:18]—which is indeed a chief point, yet we find it in these generations very little and very seldom that one person loves another from the heart; on the contrary, if one can ruin the other utterly, it is gladly done. That parents love their children is no wonder; we see and find this among the unreasoning beasts, who have their young and see to feeding them up to the time when they can feed themselves, and afterward they are left by their parents. We human beings are now in this respect better and more sensible: not alone do we seek to raise and feed our children until they are grown and can do without us, but we human beings worry and plan for our children's welfare as long as we live."
+  },
+  {
+   "start": "אוב מאן שוינט מיינט מעניכי",
+   "en": "Even though one might think to find many a person who would say, \"Why should I forever plan and worry for my children? Is it not enough that I raise them and worry and plan for them so as to marry them off and give them an honorable dowry and bring them to respectable people? Beyond that, let them worry for themselves to earn their bread!\"—certainly this is the right way, and would also be quite right and good and fair, for is a person to be a slave forever? Yes, that can well work and is also a right way when things go according to wish for his children and closest friends; but if things go, God forbid, to the contrary, what person who has a sensible heart in him can forbear to carry the burden of his children and closest friends?"
+  },
+  {
+   "start": "רחל מבכה על בניה, אני",
+   "en": "\"Rachel weeps for her children\" [Jer 31:15]; \"I am the man who has seen affliction\" [Lam 3:1]. Certainly it is a greater pain to see misery in one's children than in oneself. And certainly, according to my small understanding, it would not have come so hard to our forefather Abraham if it had been required of him that they should slaughter him, as that he should slaughter his only son Isaac—\"for who can bear to see the destruction of his kindred?\" [Esth 8:6]. Yet dear Abraham did everything out of love of the Omnipresent, blessed be He, and nothing in it all was too hard for him. If we, God forbid, had nothing else in the world than this example, it would be enough to show how we should serve the Omnipresent, blessed be He, with love and count nothing worldly or fleeting of any worth; for the great God has given everything, and when it pleases Him He may take it back. We cannot say anything against His deeds: things go well for many wicked people in this world, and likewise things also go well for many righteous people; and conversely, things also go badly for many righteous people in this world, and for many wicked people as well."
+  },
+  {
+   "start": "אלזו ניקש בעשירש מיין ליבי",
+   "en": "So there is nothing better, my dear children: serve God with all your heart, without any falsehood and hypocrisy—that you would pretend thus before people and, God forbid, have otherwise in your hearts. Offer ⚠3 your prayer with devotion, in fear and awe, and do not stand during prayer and tell other tales. Hold this for a chief transgression: that while one is offering his prayer to the great Creator, right in the middle of the best prayer one should speak with flesh and blood about quite another matter—is the Omnipresent, blessed be He, then to wait for him until he is finished with that person? Now our sages, of blessed memory, have written enough about this, as already mentioned; you can read in it there."
+  },
+  {
+   "start": "דאר נאך היפש איין שיעור",
+   "en": "After that, study a regular portion of Torah nicely, as well as one knows and can, and then be diligent about one's livelihood, so that one supports one's wife and children honestly, which is also a great commandment; and especially that one conducts one's business honestly, whether with Jews or non-Jews, so that, God forbid, no profanation of God's Name comes about. If one has money or goods of other people in one's hands, one must take more care of them than of one's own, so that one does no wrong or injustice to anyone, God forbid; for this is the first question they ask in the World to Come: whether one has dealt honestly in business [b. Shabbat 31a]."
+  },
+  {
+   "start": "אויב מאן זיך בעה\"ז שונט",
+   "en": "Even if one takes great pains in this world and gathers much money, God forbid, by robbery and theft, and gives one's children great dowries from it and leaves them a great inheritance after one's death—woe and alas for the wicked who for the sake of their children's wealth lose the World to Come, when they do not even know whether such stolen and robbed money will endure with their children! And even if it should endure, it lasts only for a time and not forever; and why then should a person sell the eternal for the temporal? If a great mountain of sand is to be dug away and one takes only a little from it every day, there is still the hope that one can finally clear it away; but to lose eternity, God forbid—that is, the World to Come—this is to be pondered and lamented, that we should fail to heed it."
+  },
+  {
+   "start": "ווער וואלט דאז מיר קאנטין",
+   "en": "Would that we could live just as one finds in the account of Alexander of Macedon, that there lived people in a certain land whom they held for great sages, who cared nothing for the whole world and ate nothing else than what nature let grow, and likewise drank nothing else than water, and had no strife and no hatred among themselves, and wore no clothes ⚠4. When Alexander of Macedon had conquered the whole world, he heard much of their life and wisdom; so he sent to them that they should come to him, honor him as king and seek his favor, and if they would not do so he would destroy them all. They sent him in reply: \"We travel nowhere and go nowhere and stay in our land, for we desire nothing, neither silver nor gold, and content ourselves with what God gives us and the earth brings forth. Now as for your king, if he wants to come against us and kill us all, he may come; he needs no great armament, for we will offer no resistance, and we also care nothing for this life, for when we are dead, then we live. If, however, your king wants to come to us in peace and hear our wisdom, we shall be glad.\""
+  },
+  {
+   "start": "וויא אלכסנדרוס זיין אפ גיזאנטין",
+   "en": "When Alexander's envoys came back and told him everything, the king set out with his foremost men and traveled there, stayed with them several days, and heard much wisdom from them and learned from them. He was very friendly with them and wanted to give them gifts, but they would have nothing, saying, \"We need no money, no silver, no gold; we have enough.\" Then King Alexander said, \"Tell me what you want to have; I will give it all to you.\" They began together to cry out, \"My lord king, give us eternal life!\" The king said, \"How can I give you that? Would that I had that to bestow—I would give it to myself!\" Then the sages said, \"Now, my lord king, examine in your own thoughts: since you know well that everything the king does, all the labor and toil—so many people and lands he has destroyed—all this you keep only for a little while and nothing forever, what good has all this been to the king?\" The king did not know what to answer, yet he said to them, \"I found the world thus, so I must also leave it thus; the hearts of kings cannot be without the commotion of warfare.\""
+  },
+  {
+   "start": "דיזי גשיכט שרייב איך ניט",
+   "en": "I do not write this story as a truth—it may well be a heathen fable; I have set it down here to shorten the time for myself and to show that there are people in the world who care nothing for wealth and rely at all times on their Creator. Now we have, praise be to God, other books of ethics from which we can learn all good; I also do not write this for you as a book of ethics. It is done only, as already mentioned, to pass the melancholy thoughts in the evening during the long night: \"She weeps bitterly in the night\" [Lam 1:2]. So I have taken this in hand, as much as is known to me and as much as can be done, from the account of my youth, what is still in my memory of what happened—not that I would exclude myself or, God forbid, describe or hold myself as pious. No, for my many sins, \"my iniquity is greater than I can bear\" [Gen 4:13]; I am a sinful woman who every day, every hour, every moment am literally full of sins, and for my many sins am excluded from few sins."
+  },
+  {
+   "start": "על זה אני בוכיה ועיני",
+   "en": "\"For these things I weep; my eye, my eye runs down with water\" [Lam 1:16]. And would that I could weep and supplicate and do proper repentance as is fitting for my iniquities! But the buffeting of myself and of my children, and my worries—for my many sins, having been left alone with my orphaned sons and daughters—and worldly affairs do not let me come to the state I would gladly be in and ought to be in. I pray to God my Creator that He may be so gracious and help me out of all my troubles and worries that I have upon me; \"for in secret my soul weeps\" [Jer 13:17], and \"I drench my couch with my tears\" [Ps 6:7], for we have no one upon whom to lean except upon our Father who is in heaven [m. Sotah 9:15]."
+  },
+  {
+   "start": "דען מיר מענשן וויזין אייניר",
+   "en": "For we human beings cannot tell one another of our great worry, and every person thinks that his worry is the greatest. A philosopher was walking in the street when a good friend of his met him and complained bitterly to him of how he had such great worries and troubles. So the philosopher says to his friend, \"Come with me; let us climb up on the height onto the roof.\" So he climbed up with his friend, and there they could see all the houses in the whole city. Then the philosopher says to his friend, \"Now, my friend, I will show you all the houses there in the city: see, in this house lies sorrow and misfortune; in that house again is trouble and worry\"—in sum, the philosopher showed his friend that in all the houses of the city, in every single house, its own particular worry and trouble lay."
+  },
+  {
+   "start": "נון תריינד נעם נון דיין",
+   "en": "\"Now, friend, take your trouble and worry now and cast it among the houses, and pick out for yourself one of the houses in exchange for your trouble.\" But when he had observed and considered everything—that in those houses too there lay just as much and almost more adversity and worry—he preferred to keep his own. Such too is the common proverb: \"The world is full of pain; everyone finds his own.\" Now what is one to do? If we call upon God, blessed be He, with a whole heart, He will not forsake us, and will be our help and the help of all Israel, and let us hear good tidings and consolations; and may He send us our redeemer, our righteous Messiah, speedily in our days, Amen, and so may it be His will. End of my first book."
+  }
+ ],
+ "glosses": {
+  "6.1": "billig: fair, right",
+  "6.2": "einzelweise: piecemeal, little by little",
+  "6.3": "verworrenen: tangled, confused",
+  "6.4": "lässt: lets",
+  "7.1": "besülwert = beschmutzt: sullied, soiled",
+  "7.2": "eher: sooner",
+  "7.3": "wenn: if, when",
+  "7.4": "מכל שכן = geschweige: how much more so, let alone",
+  "9.2": "züchtigen (castiger): to chastise",
+  "10.1": "itzunder = jetzt: now",
+  "10.2": "Zeiten: times",
+  "10.3": "dermaligen: present, these",
+  "10.4": "geantwortet: answered",
+  "11.1": "erwartend: expecting, so that",
+  "13.1": "leset: read",
+  "13.2": "Gnadenhut: gracious care, protection",
+  "14.1": "nahe: close, near",
+  "14.2": "unmündige = hülflose: helpless",
+  "14.3": "nicht: not",
+  "14.4": "geliehen: lent",
+  "15.1": "zwaren = jedoch: however, indeed",
+  "15.2": "mühet: toils, takes pains",
+  "15.3": "genöthet: suffered, endured",
+  "16.1": "sieh: see",
+  "17.1": "bis gen = bis gegen: up to, until",
+  "17.2": "missen: do without",
+  "17.3": "Sklave: slave",
+  "18.1": "gewähnt = zugemuthet: required, expected of",
+  "18.2": "stellen: pretend, put on an appearance",
+  "19.1": "Weh und Wind: woe and alas",
+  "19.2": "währt: lasts, endures",
+  "19.3": "beobachten: heed, observe",
+  "21.1": "heidnischer: heathen, pagan",
+  "21.2": "des Abends: in the evening",
+  "22.1": "niemand: no one",
+  "22.2": "Höhe = ?: height (?)",
+  "22.3": "in summa: in sum",
+  "22.4": "mank = unter, zwischen (s. Grimm WB. VI, 1539): among, between",
+  "22.5": "observirt: observed"
+ },
+ "notes": {
+  "1": "האט דער מלך F: דען רופא אין איין נאר ביזי תפיסה לינן אונט האט (1: A footnote or variant reading (\"דען רופא אין איין גאר ביזי תפיסה ליגן אונט האט\") has been mixed into the main text by the OCR at the bottom of p. 9.",
+  "2": "(רויט) [הוט]: The text prints רויט ('rod') in parentheses and amends it in brackets to הוט ('care, protection'), matching gloss 13.2 (Gnadenhut).",
+  "3": "ון ... אלט ... ו דען ... פילה: The right-hand margin at the bottom of p. 18 is clipped in the OCR, cutting off the beginnings of several lines (such as טון, האלט, צו דען, תפילה).",
+  "4": "צווישין ' קיין ...: Several lines on p. 20 (and again at the bottom of p. 22) are missing words at the margin in the OCR; the translation supplies the sense from the surviving words on either side."
+ },
+ "raw_answer": ""
+}

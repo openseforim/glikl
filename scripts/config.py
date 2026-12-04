@@ -8,7 +8,7 @@ SUBTITLE = "The memoirs of a Jewish merchant woman of Hamburg (1691–1719), Wes
 EDITION = "ed. David Kaufmann, Frankfurt am Main 1896"
 SCAN_NAME = "the archive.org scan"
 NOTES_HEAD = "Kaufmann's glosses"
-REST = "Book 1 from p. 6 on, and Books 2–7"
+REST = "Books 2–7"
 
 # A page file is a printed page (p001 = p. 1). Google scanned the book from the back, so printed page N is
 # PDF page 479 - N; the page images are those made for the Kaggle OCR run (batch 4).
@@ -28,6 +28,9 @@ PARTS = {
     1: ("Book 1: Why I write",
         "The world built on kindness, the just and the wicked, the parable of the ship and the ropes",
         ["p001", "p002", "p003", "p004", "p005", "p006"]),
+    2: ("Book 1 (end): The physician's seven herbs",
+        "Repentance and God's mercy, the physician in prison, the bird and its fledglings, Alexander and the sages",
+        ["p006b"] + [f"p{n:03d}" for n in range(7, 24)]),
 }
 
 ABOUT = """Glikl bas Leyb (1646–1724), known as Glikl of Hameln, was a merchant woman of Hamburg and, from 1700, of
@@ -41,7 +44,9 @@ INDEX_BODY = """<h2>The Yiddish text</h2>
 <li><b>Base text:</b> <i>Die Memoiren der Glückel von Hameln</i>, ed. David Kaufmann (Frankfurt am Main 1896), the
 first and only full edition of the original. Scan: Internet Archive,
 <a href="https://archive.org/details/zikhronotmaratg00kaufgoog">zikhronotmaratg00kaufgoog</a> (Google scan of a
-public-domain copy).</li>
+public-domain copy). On pp. 18, 20 and 22 a fold in that copy hides part of the text; there the text is read from
+the Munich copy of the same edition (Bayerische Staatsbibliothek,
+<a href="https://www.digitale-sammlungen.de/en/view/bsb11798381">bsb11798381</a>).</li>
 <li><b>OCR:</b> Kraken with the PP-OCRv6 model, line by line, then checked against the scan by eye. Spelling,
 abbreviations and Hebrew words are as printed, misprints included.</li>
 <li><b>Kaufmann's glosses:</b> his short German footnotes on rare Yiddish words follow the text of each part, with an
@@ -70,7 +75,7 @@ abridged).</li>
 WORK = {"schema": 1, "slug": "glikl", "order": 40, "kind": "translation",
         "title": "Glikl of Hameln, *Zikhroynes*", "short_title": "*Zikhroynes*", "title_he": TITLE_HE,
         "author": "Glikl bas Leyb of Hameln (1646–1724)",
-        "status_label": "In progress · Book 1, pp. 1–6 (pilot)",
+        "status_label": "In progress · Book 1 (pp. 1–23)",
         "start": "part-01.html", "start_label": "Book 1: Why I write",
         "summary": "The memoirs of a Jewish merchant woman of Hamburg and Metz, the Yiddish original with an English translation.",
         "base_edition": {"label": "ed. Kaufmann, Frankfurt 1896; archive.org scan",
