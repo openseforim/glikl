@@ -1,0 +1,82 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 15,
+ "width": 2000,
+ "seconds": 13.2,
+ "cost": 0.023744,
+ "usage": {
+  "prompt_tokens": 2716,
+  "completion_tokens": 644,
+  "total_tokens": 3360,
+  "cost": 0.023744,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023744,
+   "upstream_inference_prompt_cost": 0.010864,
+   "upstream_inference_completions_cost": 0.01288
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "עש אך קיין עבירה דאז זיך דער מענש מיאוט2), דאז ער קי",
+   "fixed": "עש אך קיין עבירה דאז זיך דער מענש מיאוט2), דאז ער ק'",
+   "conf": "high",
+   "why": "קי -> ק' (apostrophe on ק)"
+  },
+  {
+   "line": 14,
+   "ocr": "פריינט ניט זורגין, אביר דער גרוישי גיטיגי נאט האט דאז",
+   "fixed": "פריינט ניט זורגין, אביר דער גרוישי גיטיגי גאט האט דאז",
+   "conf": "high",
+   "why": "נאט -> גאט (ג not נ)"
+  },
+  {
+   "line": 19,
+   "ocr": "גיוועזין האט דרייא יונגי פיגליך גיהאט' אונ' זיך אן בארטין",
+   "fixed": "גיוועזין האט דרייא יונגי פיגליך גיהאט אונ' זיך אן בארטין",
+   "conf": "high",
+   "why": "גיהאט' -> גיהאט (speck, not apostrophe)"
+  },
+  {
+   "line": 21,
+   "ocr": "אלטי פאגיל דאז איין גרוישר ווינד קומט אונ' דאזים ווערט",
+   "fixed": "אלטי פאגיל דאז איין גרוישר ווינד קומט אונ' דאז ים ווערט",
+   "conf": "high",
+   "why": "דאזים -> דאז ים (missing space)"
+  },
+  {
+   "line": 27,
+   "ocr": "אין ים זיין זאגטי דער אלטי פאגיל צו זיינין זון מיין קינד וואז",
+   "fixed": "אין ים זיין זאגטי דער אלטי פאגיל צו זיינין זון מיין קינד וואז",
+   "conf": "high",
+   "why": "already matches print; ignore"
+  },
+  {
+   "line": 29,
+   "ocr": "דיינט האלבין וואג ווען איך נון ווער אלט זיין ווילשטו אך",
+   "fixed": "דיינט האלבין וואג ווען איך נון ווער אלט זיין ווילשטו אך",
+   "conf": "high",
+   "why": "already matches print; ignore"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) zwaren = jedoch",
+  "2) mühet",
+  "3) genöthet."
+ ],
+ "raw_answer": ""
+}

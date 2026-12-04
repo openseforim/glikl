@@ -1,0 +1,95 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 9,
+ "width": 2000,
+ "seconds": 19.3,
+ "cost": 0.0278,
+ "usage": {
+  "prompt_tokens": 2720,
+  "completion_tokens": 846,
+  "total_tokens": 3566,
+  "cost": 0.0278,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0278,
+   "upstream_inference_prompt_cost": 0.01088,
+   "upstream_inference_completions_cost": 0.01692
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 8,
+   "ocr": "ואש ווידר דען מלך גיטאן זוא האט דער מלך גאר זער",
+   "fixed": "וואש ווידר דען מלך גיטאן זוא האט דער מלך גאר זער",
+   "conf": "high",
+   "why": "ואש -> וואש"
+  },
+  {
+   "line": 9,
+   "ocr": "איבר איהן גיצערניט אונ' האט ביפאהלין מאן זאל') איהם",
+   "fixed": "איבר איהן גיצערניט אונ' האט ביפאהלין מאן זאל1) איהם",
+   "conf": "high",
+   "why": "זאל') -> זאל1)"
+  },
+  {
+   "line": 10,
+   "ocr": "קעשטיגין) אונ' פייניגין מיט אייזין אום זיין האלז אונ' אום",
+   "fixed": "קעשטיגין2) אונ' פייניגין מיט אייזין אום זיין האלז אונ' אום",
+   "conf": "high",
+   "why": "קעשטיגין) -> קעשטיגין2)"
+  },
+  {
+   "line": 11,
+   "ocr": "זיין פיס אונ' מאן זאל איהם זיין גוטי קליידיר אויז טון אונ",
+   "fixed": "זיין פיס אונ' מאן זאל איהם זיין גוטי קליידיר אויז טון אונ'",
+   "conf": "high",
+   "why": "אונ -> אונ' (apostrophe at end of line)"
+  },
+  {
+   "line": 12,
+   "ocr": "מאן זאל איהם גראבי שטאכילדיני קליידיר אן טון, מאן זאל",
+   "fixed": "מאן זאל איהם גראבי שטאכילדיגי קליידיר אן טון, מאן זאל",
+   "conf": "high",
+   "why": "שטאכילדיני -> שטאכילדיגי (ג not נ)"
+  },
+  {
+   "line": 18,
+   "ocr": "אים זאגין וואז זיא פון דען רופא ניהערט האבין, אלזו זיינין",
+   "fixed": "אים זאגין וואז זיא פון דען רופא גיהערט האבין, אלזו זיינין",
+   "conf": "high",
+   "why": "ניהערט -> גיהערט (ג not נ)"
+  },
+  {
+   "line": 23,
+   "ocr": "ניזעסין האט דער מלך גישיקט נאך דאז רופא זייני קרובי'",
+   "fixed": "גיזעסין האט דער מלך גישיקט נאך דאז רופא זייני קרובי'",
+   "conf": "high",
+   "why": "ניזעסין -> גיזעסין (ג not נ)"
+  },
+  {
+   "line": 29,
+   "ocr": "F: דען רופא אין איין נאר ביזי תפיסה לינן אונט האט (1",
+   "fixed": "",
+   "conf": "high",
+   "why": "line 29 is part of the footnotes"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) F: דען רופא אין איין גאר ביזי תפיסה ליגן אונט האט גיבאטין",
+  "2) züchtigen (castiger)."
+ ],
+ "raw_answer": ""
+}

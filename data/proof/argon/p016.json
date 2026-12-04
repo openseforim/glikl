@@ -1,0 +1,73 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 16,
+ "width": 2000,
+ "seconds": 17.2,
+ "cost": 0.020984,
+ "usage": {
+  "prompt_tokens": 2696,
+  "completion_tokens": 510,
+  "total_tokens": 3206,
+  "cost": 0.020984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020984,
+   "upstream_inference_prompt_cost": 0.010784,
+   "upstream_inference_completions_cost": 0.0102
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "דאז פינילכן זאגט אים אך אליש גוטיש אין דער וועלט",
+   "fixed": "דאז פיגילכן זאגט אים אך אליש גוטיש אין דער וועלט",
+   "conf": "high",
+   "why": "פינילכן -> פיגילכן (נ->ג)"
+  },
+  {
+   "line": 17,
+   "ocr": "חיות פון דייניט ווענין וואג וואן איך נון אין מיין עלטיר קום",
+   "fixed": "חיות פון דייניט וועגין וואג וואן איך נון אין מיין עלטיר קום",
+   "conf": "high",
+   "why": "ווענין -> וועגין (נ->ג)"
+  },
+  {
+   "line": 18,
+   "ocr": "אונ' מיך ניט מעהר דירין קאן ווילטו אך גוטיש בייא מיר",
+   "fixed": "אונ' מיך ניט מעהר רירין קאן ווילטו אך גוטיש בייא מיר",
+   "conf": "high",
+   "why": "דירין -> רירין (ד->ר)"
+  },
+  {
+   "line": 23,
+   "ocr": "זולכיש אך שולדיג אן דיר ווידר אפצו געבין ווען עש מיגליך",
+   "fixed": "זולכיש אך שולדיג אן דיר ווידר אפ צו געבין ווען עש מיגליך",
+   "conf": "high",
+   "why": "space between אפ and צו"
+  },
+  {
+   "line": 29,
+   "ocr": "דען וואשיר העלפין דאר זיכט מאן יוא וואול דאז גא: האט",
+   "fixed": "דען וואשיר העלפין דאר זיכט מאן יוא וואול דאז גאט האט",
+   "conf": "low",
+   "why": "גא: -> גאט (broken ט)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) sieh."
+ ],
+ "raw_answer": ""
+}

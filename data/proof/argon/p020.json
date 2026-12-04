@@ -1,0 +1,71 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 20,
+ "width": 2000,
+ "seconds": 17.3,
+ "cost": 0.020124,
+ "usage": {
+  "prompt_tokens": 2561,
+  "completion_tokens": 494,
+  "total_tokens": 3055,
+  "cost": 0.020124,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020124,
+   "upstream_inference_prompt_cost": 0.010244,
+   "upstream_inference_completions_cost": 0.00988
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 5,
+   "ocr": "' קיין קליידיר אן גיהאט אלכסנדוס מוקדון",
+   "fixed": "' קיין קליידיר אן גיהאט אלכסנדרוס מוקדון",
+   "conf": "high",
+   "why": "אלכסנדרוס (ד instead of ר)"
+  },
+  {
+   "line": 7,
+   "ocr": "איר לעבין אונ' חכמה גיהערט, אלזו האט",
+   "fixed": "ן איר לעבין אונ' חכמה גיהערט, אלזו האט",
+   "conf": "high",
+   "why": "initial ן at right edge"
+  },
+  {
+   "line": 18,
+   "ocr": ". לעבין דען ווען מיר טויט זיין זוא לעבין",
+   "fixed": "' לעבין דען ווען מיר טויט זיין זוא לעבין",
+   "conf": "medium",
+   "why": "apostrophe/remnant at right edge rather than period"
+  },
+  {
+   "line": 28,
+   "ocr": "ברויכן קיין געלט קיין זילבר קיין גאלד",
+   "fixed": "ברויכן קיין געלט קיין זילבר קיין גאלר",
+   "conf": "high",
+   "why": "printed גאלר (misprint in book for גאלד)"
+  },
+  {
+   "line": 30,
+   "ocr": "מיר וואז איר האבין וואלט וויל אייך עש",
+   "fixed": "ן מיר וואז איר האבין וואלט וויל אייך עש",
+   "conf": "high",
+   "why": "initial ן at right edge"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [],
+ "raw_answer": ""
+}

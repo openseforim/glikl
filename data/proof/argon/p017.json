@@ -1,0 +1,68 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 17,
+ "width": 2000,
+ "seconds": 22.3,
+ "cost": 0.019892,
+ "usage": {
+  "prompt_tokens": 2743,
+  "completion_tokens": 446,
+  "total_tokens": 3189,
+  "cost": 0.019892,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019892,
+   "upstream_inference_prompt_cost": 0.010972,
+   "upstream_inference_completions_cost": 0.00892
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 7,
+   "ocr": "מענשין איינר דען אנדרין ניהערט צו ליבן כמו שנאמר",
+   "fixed": "מענשין איינר דען אנדרין גיהערט צו ליבן כמו שנאמר",
+   "conf": "high",
+   "why": "גיהערט not ניהערט (ג/נ)"
+  },
+  {
+   "line": 8,
+   "ocr": "ואהבת לדעך כמוך וועלכיש צווארן איין הויפט פונקט איזט",
+   "fixed": "ואהבת לרעך כמוך וועלכיש צווארן איין הויפט פונקט איזט",
+   "conf": "high",
+   "why": "לרעך not לדעך (ר/ד)"
+  },
+  {
+   "line": 22,
+   "ocr": "זאלט זאגין אייא וואז זאל מיר דאז איך איבינ זאל טראכטין",
+   "fixed": "זאלט זאגין אייא וואז זאל מיר דאז איך איביג זאל טראכטין",
+   "conf": "high",
+   "why": "איביג not איבינ (ג/נ)"
+  },
+  {
+   "line": 26,
+   "ocr": "ברענג ווייטר מיגין זיא פאר זיך זעלבשטין זורנין דאז זיא אן",
+   "fixed": "ברענג ווייטר מיגין זיא פאר זיך זעלבשטין זורגין דאז זיא אן",
+   "conf": "high",
+   "why": "זורגין not זורנין (ג/נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) bis gen = bis gegen",
+  "2) missen",
+  "3) Sklave."
+ ],
+ "raw_answer": ""
+}

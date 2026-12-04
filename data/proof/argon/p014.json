@@ -1,0 +1,62 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 14,
+ "width": 2000,
+ "seconds": 16.4,
+ "cost": 0.017816,
+ "usage": {
+  "prompt_tokens": 2674,
+  "completion_tokens": 356,
+  "total_tokens": 3030,
+  "cost": 0.017816,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017816,
+   "upstream_inference_prompt_cost": 0.010696,
+   "upstream_inference_completions_cost": 0.00712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 14,
+   "ocr": "אייך ח“ו קינדר נאהנטי') פריינד אפ שטערבין זייט אייך ניט",
+   "fixed": "אייך ח\"ו קינדר נאהנטי1) פריינד אפ שטערבין זייט אייך ניט",
+   "conf": "high",
+   "why": "נאהנטי') -> נאהנטי1)"
+  },
+  {
+   "line": 15,
+   "ocr": "זותר כדאי מצער דען איר העט זיא יוא ניט בישאפין דער",
+   "fixed": "יותר כדאי מצער דען איר העט זיא יוא ניט בישאפין דער",
+   "conf": "high",
+   "why": "זותר -> יותר (י/ז)"
+  },
+  {
+   "line": 24,
+   "ocr": "האבין דען עש איזט אליש זיין ניט3), עש איזט נור גילינט),",
+   "fixed": "האבין דען עש איזט אליש זיין ניט3), עש איזט נור גילינט4),",
+   "conf": "high",
+   "why": "גילינט), -> גילינט4), (missing footnote number 4)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) nahe",
+  "2) unmündige = hülflose",
+  "3) nicht",
+  "4) gel = geliehen."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,50 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 8,
+ "width": 2000,
+ "seconds": 9.8,
+ "cost": 0.015848,
+ "usage": {
+  "prompt_tokens": 2742,
+  "completion_tokens": 244,
+  "total_tokens": 2986,
+  "cost": 0.015848,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015848,
+   "upstream_inference_prompt_cost": 0.010968,
+   "upstream_inference_completions_cost": 0.00488
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "אונ' עד אלזו מיט זיינר גידולד אונ' פרומיקייט ענטליך אויז",
+   "fixed": "אונ' ער אלזו מיט זיינר גידולד אונ' פרומיקייט ענטליך אויז",
+   "conf": "high",
+   "why": "עד -> ער"
+  },
+  {
+   "line": 12,
+   "ocr": "פינדין ווארום עש אויף דיזיר וועלט דעס גירעכטין אונ'",
+   "fixed": "פינדין ווארום עש אויף דיזיר וועלט דעם גירעכטין אונ'",
+   "conf": "high",
+   "why": "דעס -> דעם"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [],
+ "raw_answer": ""
+}

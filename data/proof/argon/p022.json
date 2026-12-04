@@ -1,0 +1,77 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 22,
+ "width": 2000,
+ "seconds": 16.7,
+ "cost": 0.022156,
+ "usage": {
+  "prompt_tokens": 2654,
+  "completion_tokens": 577,
+  "total_tokens": 3231,
+  "cost": 0.022156,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022156,
+   "upstream_inference_prompt_cost": 0.010616,
+   "upstream_inference_completions_cost": 0.01154
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "ובנותי היתוכי' אונ' דאז וועלטליכי וועזין לאזין מיך ניט צו",
+   "fixed": "ובנותי היתומי' אונ' דאז וועלטליכי וועזין לאזין מיך ניט צו",
+   "conf": "high",
+   "why": "היתוכי' -> היתומי' (מ not כ)"
+  },
+  {
+   "line": 21,
+   "ocr": "ון גליק אין יעניס הויז איזט ווידר דיא בישוועהרניס",
+   "fixed": "ון גליק אין יענים הויז איזט ווידר דיא בישוועהרניס",
+   "conf": "high",
+   "why": "יעניס -> יענים (ם not ס)"
+  },
+  {
+   "line": 25,
+   "ocr": "תריינד נעם נון דיין בישוועהרליכקייט אינ' זורג אונ'",
+   "fixed": "ריינד נעם נון דיין בישוועהרליכקייט אינ' זורג אונ'",
+   "conf": "low",
+   "why": "first word clipped at right margin, only ריינד visible"
+  },
+  {
+   "line": 26,
+   "ocr": "עש מאנקף) דיא הייזיר אונ' ארגרייף דיר אייניש פון",
+   "fixed": "עש מאנק4) דיא הייזיר אונ' ארגרייף דיר אייניש פון",
+   "conf": "high",
+   "why": "מאנקף) -> מאנק4) (footnote 4)"
+  },
+  {
+   "line": 28,
+   "ocr": "אפזארפירטי) אונ' איברליגט דאז אין דיא יעניגי הייזיר",
+   "fixed": "אפזארפירט5) אונ' איברליגט דאז אין דיא יעניגי הייזיר",
+   "conf": "high",
+   "why": "אפזארפירטי) -> אפזארפירט5) (footnote 5)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) niemand",
+  "2) Höhe = היכט?",
+  "3) in summa",
+  "4) m... unter, zwischen s. Grimm WB. VI, 1539",
+  "5) observi"
+ ],
+ "raw_answer": ""
+}
