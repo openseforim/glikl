@@ -1,0 +1,61 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 241,
+ "width": 2000,
+ "seconds": 12.7,
+ "cost": 0.017804,
+ "usage": {
+  "prompt_tokens": 2636,
+  "completion_tokens": 363,
+  "total_tokens": 2999,
+  "cost": 0.017804,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017804,
+   "upstream_inference_prompt_cost": 0.010544,
+   "upstream_inference_completions_cost": 0.00726
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 8,
+   "ocr": "רבקה איך זאג אייך אליש אין פאר טרויליכקייט איר ווערט",
+   "fixed": "רבקה איך זאג אייך אליש אין פאר טרייליכקייט איר ווערט",
+   "conf": "high",
+   "why": "טרייליכקייט not טרויליכקייט (two yods, not vav-yod)"
+  },
+  {
+   "line": 25,
+   "ocr": "האט זיא אליש אייני הור ארלאגין דאז איזט מאן נון ווידר",
+   "fixed": "האט זיא אליש אייני הור ארלאגין דא איזט מאן נון ווידר",
+   "conf": "high",
+   "why": "דא not דאז"
+  },
+  {
+   "line": 28,
+   "ocr": "מאטישי ריד2) מענה זיין אונ' ער זולטי מיר אויף דער ע[י] נה)",
+   "fixed": "מאטישי ריד2) מענה זיין אונ' ער זולטי מיר אויף דער ע[י]נה3)",
+   "conf": "high",
+   "why": "no space before נה, missing footnote number 3"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) stottern",
+  "2) auf die Rede seiner Magd hin",
+  "3) Folter."
+ ],
+ "raw_answer": ""
+}

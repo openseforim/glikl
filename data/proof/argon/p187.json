@@ -1,0 +1,79 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 187,
+ "width": 2000,
+ "seconds": 23.3,
+ "cost": 0.025172,
+ "usage": {
+  "prompt_tokens": 2628,
+  "completion_tokens": 733,
+  "total_tokens": 3361,
+  "cost": 0.025172,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025172,
+   "upstream_inference_prompt_cost": 0.010512,
+   "upstream_inference_completions_cost": 0.01466
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "אביר דיא ווייביר דיא אצלי אין קינדישניטין זיין גיוועזין",
+   "fixed": "אביר דיא ווייביר דיא אצלי אין קינדישניטין זיין גיוועזין,",
+   "conf": "high",
+   "why": "trailing comma after גיוועזין,"
+  },
+  {
+   "line": 11,
+   "ocr": "לייב אונ' קאפף פול ברוניי) פלעקין ווער, האבין מיר מוזין",
+   "fixed": "לייב אונ' קאפף פול ברוני4) פלעקין ווער, האבין מיר מוזין",
+   "conf": "high",
+   "why": "ברוניי) -> ברוני4) (footnote 4)"
+  },
+  {
+   "line": 18,
+   "ocr": "גיוועזין זולכיש איזט ניוועזין בליל ד' אליש ביום ה' דאר נאך",
+   "fixed": "גיוועזין זולכיש איזט גיוועזין בליל ד' אליש ביום ה' דאר נאך",
+   "conf": "high",
+   "why": "ניוועזין -> גיוועזין (ג not נ)"
+  },
+  {
+   "line": 19,
+   "ocr": "האט זולין דיא ברית מילה זיין, אביר מיר האבין קיין אפירענץ)",
+   "fixed": "האט זולין דיא ברית מילה זיין, אביר מיר האבין קיין אפירענץ5)",
+   "conf": "high",
+   "why": "missing footnote number 5: אפירענץ5)"
+  },
+  {
+   "line": 22,
+   "ocr": "אביר קיין בעשירונג') אן דען קינד גישפירט מוצאי שבת אליש",
+   "fixed": "אביר קיין בעשירונג6) אן דען קינד גישפירט מוצאי שבת אליש",
+   "conf": "high",
+   "why": "בעשירונג') -> בעשירונג6) (footnote 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) s. oben p. 60 n. 6",
+  "2) F. גישטאכין = gesteckt",
+  "3) geflüstert (סודות)",
+  "4) braune",
+  "5) apparence = Wahrscheinlichkeit",
+  "6) Besserung",
+  "7) Vgl. über die »Samstags-Weiber« Schudt a. a. O. II*, 267 ff. und IV, 2, 359 ff."
+ ],
+ "raw_answer": ""
+}

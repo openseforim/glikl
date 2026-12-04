@@ -1,0 +1,7 @@
+p. 284
+   1 [high] spurious character; not a printed line
+     OCR:   †
+     Argon: 
+   2 [high] many garbled letters across the whole line
+     OCR:   ניאים במעיש אר אר ברהר אברת אנ' וכם דא יא
+     Argon: גיאיט ביגעגניט איר איר ברודר אבדון אונ' זיכט דאז זיא

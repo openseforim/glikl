@@ -1,0 +1,87 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 98,
+ "width": 2000,
+ "seconds": 14.4,
+ "cost": 0.026328,
+ "usage": {
+  "prompt_tokens": 2632,
+  "completion_tokens": 790,
+  "total_tokens": 3422,
+  "cost": 0.026328,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026328,
+   "upstream_inference_prompt_cost": 0.010528,
+   "upstream_inference_completions_cost": 0.0158
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "פאנגין פון מיין יומפיר) פון פיין האלטץ אלזו האבין מיר ת\"ל",
+   "fixed": "פאנגין פון מיין יומפיר1) פון פיין האלטץ אלזו האבין מיר ת\"ל",
+   "conf": "high",
+   "why": "יומפיר1) missing footnote number 1"
+  },
+  {
+   "line": 15,
+   "ocr": "בעלי זצ\"ל גישריבן דאז ער זוא איין פארטייא) מרגליות מיט",
+   "fixed": "בעלי זצ\"ל גישריבן דאז ער זוא איין פארטייא4) מרגליות מיט",
+   "conf": "high",
+   "why": "פארטייא4) missing footnote number 4"
+  },
+  {
+   "line": 19,
+   "ocr": "איזט גאר שלעכט בהמבורג גישטאנדין אוג' חמי וחמותי",
+   "fixed": "איזט גאר שלעכט בהמבורג גישטאנדין אונ' חמי וחמותי",
+   "conf": "high",
+   "why": "אוג' -> אונ' (ג vs נ)"
+  },
+  {
+   "line": 23,
+   "ocr": "האט מאן איהם ב' ג' פעמי' ביראכירין) מוזין, אונ' ווען מיר",
+   "fixed": "האט מאן איהם ב' ג' פעמי' ביראכירין5) מוזין, אונ' ווען מיר",
+   "conf": "high",
+   "why": "ביראכירין5) missing footnote number 5"
+  },
+  {
+   "line": 24,
+   "ocr": "אין קום גילייאיט) האבין האט אין מוזין אין דאז וואשיר דיא",
+   "fixed": "אין קום גילייאיט6) האבין האט אין מוזין אין דאז וואשיר דיא",
+   "conf": "high",
+   "why": "גילייאיט6) missing footnote number 6"
+  },
+  {
+   "line": 26,
+   "ocr": "אונ' שמועתן) קומט גרין משה אין דער שטויב ניין צו גין",
+   "fixed": "אונ' שמועתן8) קומט גרין משה אין דער שטויב ניין צו גין",
+   "conf": "high",
+   "why": "שמועתן8) missing footnote number 8"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Jungfer",
+  "2) geruhte = ruhige",
+  "3) gestochen = gesteckt",
+  "4) Partie",
+  "5) beräuchern",
+  "6) kaum gelesen",
+  "7) Leine",
+  "8) sprechen."
+ ],
+ "raw_answer": ""
+}

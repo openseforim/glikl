@@ -1,0 +1,114 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 121,
+ "width": 2000,
+ "seconds": 22.4,
+ "cost": 0.03256,
+ "usage": {
+  "prompt_tokens": 2630,
+  "completion_tokens": 1102,
+  "total_tokens": 3732,
+  "cost": 0.03256,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03256,
+   "upstream_inference_prompt_cost": 0.01052,
+   "upstream_inference_completions_cost": 0.02204
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "יששכר זיין מ(רע) ער] כה דאז מיר האבין מוזין מיט ר' יודא אפ",
+   "fixed": "יששכר זיין מ(רע)[ער]כה דאז מיר האבין מוזין מיט ר' יודא אפ",
+   "conf": "high",
+   "why": "brackets in מ(רע)[ער]כה"
+  },
+  {
+   "line": 2,
+   "ocr": "שניידין אונ' יששכר זיין מ(רע) ער] כה אן גיפאנגין צו בליאין",
+   "fixed": "שניידין אונ' יששכר זיין מ(רע)[ער]כה אן גיפאנגין צו בליאין",
+   "conf": "high",
+   "why": "brackets in מ(רע)[ער]כה"
+  },
+  {
+   "line": 4,
+   "ocr": "גילעגין וויא אך אן מיין ננצין בויך, אלזו זאלכיש דאך גישעהין",
+   "fixed": "גילעגין וויא אך אן מיין גנצין בויך, אלזו זאלכיש דאך גישעהין",
+   "conf": "high",
+   "why": "גנצין not ננצין (ג/נ)"
+  },
+  {
+   "line": 5,
+   "ocr": "מייני מיסיגי מאליקולישי נידאנקין דאר מיט צו ברענגין, ווען",
+   "fixed": "מייני מיסיגי מאליקולישי גידאנקין דאר מיט צו ברענגין, ווען",
+   "conf": "high",
+   "why": "גידאנקין not נידאנקין (ג/נ)"
+  },
+  {
+   "line": 6,
+   "ocr": "מיך דיא ביטריפטי נידאנקין זוא גיפלאגיט אונ' איזט אך היר",
+   "fixed": "מיך דיא ביטריפטי גידאנקין זוא גיפלאגיט אונ' איזט אך היר",
+   "conf": "high",
+   "why": "גידאנקין not נידאנקין (ג/נ)"
+  },
+  {
+   "line": 12,
+   "ocr": "אונ' זיצט נאך אין זולכין מו\"מ ואישטימציא?) אצל קוהר",
+   "fixed": "אונ' זיצט נאך אין זולכין מו\"מ ואישטימציא2) אצל קוהר",
+   "conf": "high",
+   "why": "footnote 2) not ?)"
+  },
+  {
+   "line": 16,
+   "ocr": "כמה וכמה גאט צו פאר) האבין צו רעכט גיהאלפין אונ' אלי",
+   "fixed": "כמה וכמה גאט צו פאר4) האבין צו רעכט גיהאלפין אונ' אלי",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 18,
+   "ocr": "אביר דיא מיינשטי זונדיר פאר געלטינישי) כסדר העולם אדרבה",
+   "fixed": "אביר דיא מיינשטי זונדיר פאר געלטיניש5) כסדר העולם אדרבה",
+   "conf": "high",
+   "why": "געלטיניש5) not געלטינישי)"
+  },
+  {
+   "line": 23,
+   "ocr": "אים וואש ווידר ווערטיגש אן שטויזט) דאז אים דאז זעלבי",
+   "fixed": "אים וואש ווידר ווערטיגש אן שטויזט6) דאז אים דאז זעלבי",
+   "conf": "high",
+   "why": "missing footnote number 6"
+  },
+  {
+   "line": 26,
+   "ocr": "ערליכי רעדליכי מרדכי הי\"ד') לעבין גיבליבן ווער אפשר",
+   "fixed": "ערליכי רעדליכי מרדכי הי\"ד7) לעבין גיבליבן ווער אפשר",
+   "conf": "high",
+   "why": "הי\"ד7) not הי\"ד')"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Gen. r. sect. 68",
+  "2) Aestimation",
+  "3) Friedrich Wilhelm von Brandenburg, der grosse Kurfürst",
+  "4) Gott zuvor!",
+  "5) ohne Vergelten",
+  "6) zustösst",
+  "7) s. oben S. 78 Z. 18 f."
+ ],
+ "raw_answer": ""
+}

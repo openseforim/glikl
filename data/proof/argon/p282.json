@@ -1,0 +1,66 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 282,
+ "width": 2000,
+ "seconds": 26.7,
+ "cost": 0.018628,
+ "usage": {
+  "prompt_tokens": 2642,
+  "completion_tokens": 403,
+  "total_tokens": 3045,
+  "cost": 0.018628,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018628,
+   "upstream_inference_prompt_cost": 0.010568,
+   "upstream_inference_completions_cost": 0.00806
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "גיגעבין איך בפינד מיך שוין קרעפטיניר אונ' זיין גיטרייאין",
+   "fixed": "גיגעבין איך בפינד מיך שוין קרעפטיגיר אונ' זיין גיטרייאין",
+   "conf": "high",
+   "why": "קרעפטיניר -> קרעפטיגיר (ג not נ)"
+  },
+  {
+   "line": 11,
+   "ocr": "ראט מוז פארט גין זולט איד אך דאר איבר שטערבין אלזו",
+   "fixed": "ראט מוז פארט גין זולט איך אך דאר איבר שטערבין אלזו",
+   "conf": "high",
+   "why": "איד -> איך (ך not ד)"
+  },
+  {
+   "line": 21,
+   "ocr": "דער קיניג צו עמוניש גיטרישט מיין ליבר זין עש זאל אים",
+   "fixed": "דער קיניג צו עמוניש גיטרישט מיין ליבר זון עש זאל אים",
+   "conf": "high",
+   "why": "זין -> זון (ו not י)"
+  },
+  {
+   "line": 22,
+   "ocr": "ניקש אין מיין גאנטצין קיניגרייך פאר ווייגירט וועדין אלזו",
+   "fixed": "ניקש אין מיין גאנטצין קיניגרייך פאר ווייגירט ווערין אלזו",
+   "conf": "high",
+   "why": "וועדין -> ווערין (ר not ד)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) kundbar."
+ ],
+ "raw_answer": ""
+}

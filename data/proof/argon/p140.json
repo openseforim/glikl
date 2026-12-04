@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 140,
+ "width": 2000,
+ "seconds": 13.8,
+ "cost": 0.016596,
+ "usage": {
+  "prompt_tokens": 2659,
+  "completion_tokens": 298,
+  "total_tokens": 2957,
+  "cost": 0.016596,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016596,
+   "upstream_inference_prompt_cost": 0.010636,
+   "upstream_inference_completions_cost": 0.00596
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "האכין מיזין דען שמש אלי יום א' גראשין געבין איין מאלט",
+   "fixed": "האבין מיזין דען שמש אלי יום א' גראשין געבין איין מאלט",
+   "conf": "high",
+   "why": "האבין not האכין (ב not כ)"
+  },
+  {
+   "line": 6,
+   "ocr": "גין אונ' האט קיין גראשין ניהאט דען שמש צו געבין אלזו",
+   "fixed": "גין אונ' האט קיין גראשין גיהאט דען שמש צו געבין אלזו",
+   "conf": "high",
+   "why": "גיהאט not ניהאט (ג not נ)"
+  },
+  {
+   "line": 28,
+   "ocr": "כידועה, אביר ער ניקש ביגערט אליש תורה צו לערגין אונ'",
+   "fixed": "כידועה, אביר ער ניקש ביגערט אליש תורה צו לערנין אונ'",
+   "conf": "high",
+   "why": "לערנין not לערגין (נ not ג)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) geschüttet."
+ ],
+ "raw_answer": ""
+}

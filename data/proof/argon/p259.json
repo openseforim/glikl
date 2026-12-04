@@ -1,0 +1,52 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 259,
+ "width": 2000,
+ "seconds": 9.4,
+ "cost": 0.015016,
+ "usage": {
+  "prompt_tokens": 2589,
+  "completion_tokens": 233,
+  "total_tokens": 2822,
+  "cost": 0.015016,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015016,
+   "upstream_inference_prompt_cost": 0.010356,
+   "upstream_inference_completions_cost": 0.00466
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 7,
+   "ocr": "עיה מימלי1) גיוועזין ואחיו ראובן איזט דודו של נלוקכין",
+   "fixed": "ע\"ה מימלי1) גיוועזין ואחיו ראובן איזט דודו של גלוקכין",
+   "conf": "high",
+   "why": "עיה -> ע\"ה, נלוקכין -> גלוקכין"
+  },
+  {
+   "line": 11,
+   "ocr": "ווידר דרין אלזו איזט איין צייט לנג גאך דער שבעה הין",
+   "fixed": "ווידר דרין אלזו איזט איין צייט לנג נאך דער שבעה הין",
+   "conf": "high",
+   "why": "גאך -> נאך"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Mämmele = Muhme, Tante."
+ ],
+ "raw_answer": ""
+}

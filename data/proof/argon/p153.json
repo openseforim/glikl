@@ -1,0 +1,78 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 153,
+ "width": 2000,
+ "seconds": 17.9,
+ "cost": 0.022176,
+ "usage": {
+  "prompt_tokens": 2694,
+  "completion_tokens": 570,
+  "total_tokens": 3264,
+  "cost": 0.022176,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022176,
+   "upstream_inference_prompt_cost": 0.010776,
+   "upstream_inference_completions_cost": 0.0114
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 15,
+   "ocr": "טאכטיר גיוועזין אונ' גאר איין קלוני פרומי פרא ובפרט זוא",
+   "fixed": "טאכטיר גיוועזין אונ' גאר איין קלוגי פרומי פרא ובפרט זוא",
+   "conf": "high",
+   "why": "קלוני -> קלוגי"
+  },
+  {
+   "line": 18,
+   "ocr": "איזט אום אונש פארט צו העלפין ענטליך דאך דער שלויס)",
+   "fixed": "איזט אום אונש פארט צו העלפין ענטליך דאך דער שלויס4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 19,
+   "ocr": "גיבליבן דאז מיר לאחר י\"כ זאלין צו לנד אהיים פאהרין אונ'",
+   "fixed": "גיבליבין דאז מיר לאחר י\"כ זאלין צו לנד אהיים פאהרין אונ'",
+   "conf": "high",
+   "why": "גיבליבן -> גיבליבין"
+  },
+  {
+   "line": 20,
+   "ocr": "בעלי זצ\"ל זאל נאך אוריך) אונ' פון דען יענראל בודיטץ איין",
+   "fixed": "בעלי זצ\"ל זאל נאך אוריך5) אונ' פון דען יענראל בודיטץ איין",
+   "conf": "high",
+   "why": "missing footnote number 5"
+  },
+  {
+   "line": 26,
+   "ocr": "זאלוויקווארדיי) מיט אונש ציאיט אלזו בעלי זצ\"ל נאך אוריך",
+   "fixed": "זאלוויקווארדי6) מיט אונש ציאיט אלזו בעלי זצ\"ל נאך אוריך",
+   "conf": "high",
+   "why": "זאלוויקווארדיי) -> זאלוויקווארדי6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Kaperschiffe",
+  "2) verfallen",
+  "3) Militär",
+  "4) Schluss",
+  "5) Aurich",
+  "6) Salvaguardia."
+ ],
+ "raw_answer": ""
+}

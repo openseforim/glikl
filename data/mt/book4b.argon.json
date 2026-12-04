@@ -1,0 +1,430 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 158.3,
+ "cost": 0.275224,
+ "usage": {
+  "prompt_tokens": 16336,
+  "completion_tokens": 10494,
+  "total_tokens": 26830,
+  "cost": 0.275224,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.275224,
+   "upstream_inference_prompt_cost": 0.065344,
+   "upstream_inference_completions_cost": 0.20988
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "בני ר' מרדכי איזט איין",
+   "en": "my son R. Mordekhai was a child of about five years; no finer child had been seen in the world, and we had dressed him very handsomely and neatly; all those distinguished guests almost ate him up, and especially the Prince, may his glory be exalted, held him constantly by the hand."
+  },
+  {
+   "start": "וויא נון דיא חשובי' האבין",
+   "en": "Now when the distinguished guests had eaten of the sweetmeats and fruits, and also drunk well of the wines, they had the table cleared and taken out; then some people came in disguised and presented themselves, very handsomely, and performed all kinds of antics that served for entertainment; at the end the disguised ones performed a Dance of Death, which was verysplendid."
+  },
+  {
+   "start": "אויף דער חתנה זענין אך",
+   "en": "At the wedding there were also [many prominent Portuguese, among whom one] was called Mocatti, who was a jeweller, and who had a very beautiful little gold watch set with diamonds, which came to 500 Reichsthalers."
+  },
+  {
+   "start": "מחותני ר' אלי' האט דאז",
+   "en": "My kinsman by marriage R. Eliyah asked Mocatti for the little watch and wanted to present it to the Prince, but a good friend stood by who prevented this and said: \"Why should you give such a great gift to the young Prince? If it were still the eldest Electoral Prince, it could be done.\" For, as already mentioned, the eldest Electoral Prince had died and the young Electoral Prince had come in his place, who is now also Elector."
+  },
+  {
+   "start": "אביר מחותני ר' אלי' ווען",
+   "en": "However, my kinsman by marriage R. Eliyah, whenever he met that friend who had kept him from giving the gift to the young Prince, always reproached him with great anger; and in truth, if my kinsman by marriage R. Eliyah had given the young Prince the gift, perhaps he would not have forgotten it in eternity, for such great lords do not forget such things."
+  },
+  {
+   "start": "נון הצועק על מה שעבר",
+   "en": "Well, \"he who cries out over what is past, etc.\" [mBer 9:3]. Yet the young Prince, together with Prince Moritz and all the notables, went away on the whole very well pleased, and no Jew in a hundred years had had such honour; thus the wedding was concluded in joy and gladness."
+  },
+  {
+   "start": "לאחר החתונה בין איך לעמריך",
+   "en": "After the wedding I travelled to Emmerich, to the grave of my sister Hendel, peace be upon her. What sorrow and heartbreak I had is known to the Omnipresent, blessed be He; and it is evermore a pity that such a young and exceedingly beautiful person had to chew the black earth; she was not twenty-five years old. But what does it help? What is the will of the Omnipresent, blessed be He, we must accept."
+  },
+  {
+   "start": "האט הינטר לאזין א' בן",
+   "en": "She left behind a son and a daughter; the son was a very fine young man and [very] well learned, but for our many sins died young and still in his youth, whom friends and strangers greatly lamented."
+  },
+  {
+   "start": "נון יו' א' לאחר החתנה",
+   "en": "Now on the Sunday after the wedding we set out again on our return journey with all satisfaction and travelled back towards Amsterdam, so that we might take our way back by the route we had come, as it is said: \"And he went on his journeys\" [Gen 13:3]."
+  },
+  {
+   "start": "אלזו זענין מיר ווידר גיקומין",
+   "en": "So we came back to Amsterdam and were there for about another fourteen days, as my husband, of blessed memory, still did a little business there. After that we travelled from Amsterdam to Delfzijl; one must cross a sea that is called the Dollart, for the strongest person who is not used to the sea must become deathly sick there, for it is a great whirlpool and the ship is tossed about terribly."
+  },
+  {
+   "start": "אלזו זענין מיר אין דאז",
+   "en": "So we came onto the ship and left our servants in the cabin—that is as much as in the house—and I and my husband, of blessed memory, hired a tiny little room from the captain so that we might be alone in it; and in the wall of that same little room there was a hole cut out that one could open and shut; through that hole one could see into the aforesaid cabin and pass in and out whatever one wanted."
+  },
+  {
+   "start": "וויא מיר נון אין אונזיר",
+   "en": "Now when we came into our tiny little room, there were two benches in it that one could lie down on. So my husband, of blessed memory, said to me: \"Gliklekhin, lie down nicely there on a bench and I will cover you up well, and take care and beware, do not stir and lie quite still, then the sea will do you no harm.\""
+  },
+  {
+   "start": "איך בין ניא מאלש דריבר",
+   "en": "I had never sailed across it, but my husband, of blessed memory, had sailed across the Dollart many and many a time and was experienced in it. I indeed obeyed my husband, of blessed memory, and lay down quietly; but in the cabin was my maidservant with my nursing child, and we had very bad weather and a contrary wind, so that the ship pitched terribly, and all who were in the ship were deathly sick and all, by your leave, had to vomit."
+  },
+  {
+   "start": "ובאמת איזט זוא קיין קרענק",
+   "en": "And in truth there is no such sickness in the world; I do not believe that the agony of death can be greater. I indeed did not feel it as long as I lay still; however, my maid was also sick, could not stir, and had my poor child with her. The child perhaps was also not well and began to wail and to screech; the maid could not stir and let the poor child wail and screech."
+  },
+  {
+   "start": "אביר איך אליש איין מוטיר",
+   "en": "But I, as a mother who has compassion on her child, could no longer listen to it, and had to get up from my couch and pulled the child in to me through the hole and laid it beside me at my breast. But my God, how ill I became! The agony of death came over me at once; I thought to myself, surely my end will be here, and began to recite the confession of sins as well as I could and as much as I knew by heart."
+  },
+  {
+   "start": "בעלי זצ\"ל איזט אויף זיין",
+   "en": "My husband, of blessed memory, lay still on his couch and knew well that this is no mortal sickness, and as soon as one only sets foot on dry land, the sickness is gone. Now as I was thus confessing my sins and directing all my devotion to the Omnipresent, blessed be He, my husband, of blessed memory, lay there and laughed."
+  },
+  {
+   "start": "איך האבי דאז גיהערט אונ'",
+   "en": "I heard this and thought: I lie here in the agony of death, and my husband lies there and laughs! Though I was indeed very angry about it, at that time it was no time to quarrel with my husband, of blessed memory, over it; nor did I have the strength of speech to utter a word. So I, poor thing, had to remain lying in my sickness, which lasted about another half hour until we came to land and stepped out of the ship; then our sickness, thank God, was gone all at once."
+  },
+  {
+   "start": "נון איזט עש גנץ נאכט",
+   "en": "Now it was quite night when we came to Delfzijl; we could not get into any inn, nor into any Jew's house, and it was very foul weather, so that we had despaired and thought we must remain lying in the street for the night. And the next day we had to fast: it was the eve of New Year's Eve, \"Remember the Covenant.\" We had been in the ship the whole day and no one had eaten a bite, and we were sick and faint from the sea, so it did not appeal to us that we should remain lying in the street without having eaten or drunk."
+  },
+  {
+   "start": "בעלי זצ\"ל איזט ענטליך בלילה",
+   "en": "My husband, of blessed memory, finally went at night into a Jew's house, whose brother had married the daughter of Ḥayim Fürst, peace be upon him, and begged that he might take us into his house overnight, so that we could only get under a roof with the children. The master of the house said at once: \"Come in God's name, my house is open to you; a good bed I can give you, but food I do not have,\" for it was already late and his wife was not at home—she was in Emden."
+  },
+  {
+   "start": "אלזו איזט בעלי זצ\"ל פרוי",
+   "en": "So my husband, of blessed memory, was glad that we at least had lodging for the night, and came to us with joy and brought us into the house; but upon my word we had neither food nor drink, for everyone was already in bed. We still had a little bit of bread with us, which we gave to the children. Well, I thanked God that I got to bed; I had a very good bed, which was better to us than food and drink."
+  },
+  {
+   "start": "למחרת צום זכור ברית האבן",
+   "en": "The next day, on the eve of New Year's Eve, \"Remember the Covenant,\" we rose early and travelled to Emden and were guests at the house of R. Avraham of Stadthagen; he and my husband, of blessed memory, were close relatives: the father of Avraham Emden, R. Moshe Kramer of Stadthagen, was the uncle of my husband, of blessed memory."
+  },
+  {
+   "start": "אלזו זיינין מיר ראש השנה",
+   "en": "So we were in Emden for Rosh Hashanah and had a very good holiday, and completely forgot about our Dollart. This R. Avraham was a worthy man; not only did he treat us well and show us every honour in the world, he also had sitting at his table six billet-guests, who had to eat and drink of everything just as we did; and I can well say that I have not seen the like from any rich man."
+  },
+  {
+   "start": "במוצאי ר\"ה זענין מיר יחדיו",
+   "en": "At the conclusion of Rosh Hashanah we travelled away from Emden together, thinking we would be at home before Yom Kippur, and we came quite early to Wittmund. At Wittmund we hired a ship as far as Hamburg; and a day's journey from Wittmund lies a place called Wangerooge, where the ships must put in and pay toll, and also refresh themselves."
+  },
+  {
+   "start": "וויא מיר נון נאך וואנגירוד",
+   "en": "Now when we came to Wangerooge, the magistrate said to us: \"Where do you people want to go?\" My husband, of blessed memory, said: \"We want to go to Hamburg.\" The magistrate said: \"Take care and beware, you cannot get through, for the whole sea is full of privateers; they take away everything they can catch.\""
+  },
+  {
+   "start": "נון איזט עש נאהנט אן",
+   "en": "Now it was close to Yom Kippur, and we had already given the skipper ten Reichsthalers on the ship; we had to let everything be forfeited and betake ourselves back to Wittmund, and had to be in Wittmund for Yom Kippur. We were guests at the house of Breinle, who was also a second cousin to my husband, of blessed memory."
+  },
+  {
+   "start": "אלזו האבין מיר מיט אינין",
+   "en": "So we spoke with them about how we might get through, for by water we could not get through because of privateers, and by land, wherever one came, it was full of soldiers. So we took counsel with the people in Wittmund. The widow Breinle was from Hamburg, the daughter of R. Leib Altona, peace be upon him, and a very clever, pious woman, and especially such a close relative of my husband, of blessed memory, and they had always been good friends and acquaintances; she did what was possible to help us get on."
+  },
+  {
+   "start": "ענטליך דאך דער שלויס גיבליבן",
+   "en": "Finally the decision remained that after Yom Kippur we should travel home by land, and my husband, of blessed memory, should go to Aurich and get a pass from General Bauditz—for General Bauditz had served under various kings and dukes and was well liked by all—so that with his pass we might come through safely; and for good measure Meir Aurich would arrange that General Bauditz should give us a stout officer to go with us as a safeguard."
+  },
+  {
+   "start": "אלזו בעלי זצ\"ל נאך אוריך",
+   "en": "So my husband, of blessed memory, travelled to Aurich on the eve of Yom Kippur and also came back just as we were about to begin eating, having accomplished everything according to his request, and also brought with him a corporal, a stout, honest man, who travelled with us as far as Hamburg."
+  },
+  {
+   "start": "תכף לאחר י\"כ האבין מיר",
+   "en": "Immediately after Yom Kippur we had to hire a wagon as far as Oldenburg; there we almost had to pay the value of wagon and horses, for no one wanted to venture out—every carter was afraid for his horses. Now my husband, of blessed memory, was also in great anxiety, as may well be imagined, and was very despondent; I had to take off my good travelling clothes and put on old rags."
+  },
+  {
+   "start": "ר' מאיר וועלכין איך שונט",
+   "en": "R. Meir, whom I have already mentioned, was with us; he said to my husband, of blessed memory: \"My dear R. Ḥayim, why are you so despondent, and why do you disguise your wife so hideously?\" My husband, of blessed memory, said: \"God knows that I do not care about myself, nor about the money I carry with me either, but only for the womenfolk, for my wife, may she live, and the maid.\""
+  },
+  {
+   "start": "זוא זאגט ר' מאיר דאר",
+   "en": "Then R. Meir said: \"For that you need have no worry; without jest, R. Ḥayim, you are mistaken about your wife; you did not need to dress her up so hideously, nobody would have done anything to her anyway!\" My husband, of blessed memory, was very angry at R. Meir because he was joking while he, peace be upon him, was in great distress."
+  },
+  {
+   "start": "נון זענין מיר נאך מיטר",
+   "en": "Now we set out from Wittmund after midnight, and Breine and all the people in Wittmund went a good piece of the way with us and sent their best blessings after us; so we came in peace to Oldenburg. What need have I to write what we endured near Bremervörde ⚠1 and other places? But our faithful corporal and good pass—God above all—helped us thus far."
+  },
+  {
+   "start": "וויא מיר נון צו אלין",
+   "en": "Now when we arrived at Oldenburg, the whole place was crawling and swarming with soldiers, and weagain felt ill at ease. Our wagon, which we had taken with us from Wittmund, would not go any further with us, even if we had given him all the wealth in the world. So my husband, of blessed memory, ran about and saw to it that he got a wagon for two parasangs to a village, and had to pay dearly for it."
+  },
+  {
+   "start": "נון זענין מיר אויז אלין",
+   "en": "Now we set out from Oldenburg and towards evening came in peace into the village, and also stayed there overnight, intending to take a wagon further from the village. So at night we were sitting by the fire, and [our host and other peasants were also sitting by the fire and] smoking tobacco; so people came to talk back and forth of various places and of one thing and another."
+  },
+  {
+   "start": "זוא קומט איין כפרי אך",
+   "en": "Then a peasant also came to speak of the Duke of Hanover and said: \"My lord has also sent twelve thousand men to Holland.\" At this my husband, of blessed memory, was very glad when he heard that he was in the territory of Hanover, for the Dukes of Lüneburg keep their land very clean: no soldier dares harm a chicken, let alone anything else."
+  },
+  {
+   "start": "אלזו האט בעלי זצ\"ל גיפראגט",
+   "en": "So my husband, of blessed memory, asked how far Hanover was from this village; the peasant said, eight parasangs. So my husband, of blessed memory, made his reckoning with the peasant that he still had good time and could be in Hanover before Sukkot if he set out the next day. So my husband, of blessed memory, at once hired a wagon, and that evening we set out."
+  },
+  {
+   "start": "בעלי זצ\"ל האט זוא איין",
+   "en": "My husband, of blessed memory, had such joy that it should happen just so that he, with his wife and children, could fulfil the commandment of honouring father and mother and be with his father and mother for the holiday, after all the unrest and worry and troubles we had endured."
+  },
+  {
+   "start": "אלזו זענין מיר אין גוטיר",
+   "en": "So in good spirits we came before Hanover; my father-in-law, of blessed memory, came out to meet us like an angel, like Elijah the Prophet, with a staff in his hand and a snow-white beard down to his belt, and his cheeks rosy red; in short, if one were to paint a handsome old man, one could not have painted him more handsome."
+  },
+  {
+   "start": "וואז מיר נון זעמפטליך פאר",
+   "en": "Now what delight of spirit we all had from this sight, and how contentedly we lived during the first days of Sukkot, cannot be described; but immediately on the intermediate days of the festival we travelled further to Hamburg. Although my father-in-law and mother-in-law, peace be upon them, would gladly have had us stay with them for the whole holiday, [our circumstances did not permit it,] and we gave them sensible reasons."
+  },
+  {
+   "start": "אלזו זענין מיר גנץ פאר",
+   "en": "So we parted from them quite contented, and I never saw either of them again in this world; may the Holy One, blessed be He, grant me the merit, when He takes me from this sinful world, to be with them in the Garden of Eden."
+  },
+  {
+   "start": "אויב מיר שוין אונזיר קארפיראל",
+   "en": "Although we would gladly have sent our corporal away from us and rewarded him well, he begged us very earnestly that we might take him along to Hamburg, for he had heard so much about Hamburg and had never in all his days been there. So since he had conducted himself so very well on the way, my husband, of blessed memory, could not refuse him this and took him along to Hamburg."
+  },
+  {
+   "start": "זענין אך בשלום אן עי\"ט",
+   "en": "We also came in peace to Hamburg on the eve of the holiday, and thank God found all our whole family in good health, for which the Most High is to be thanked. However, the journey from my house until my return to my house cost us over 400 Reichsthalers; but we did not mind it much, for thank God we were engaged in big business; and \"blessed be the Lord, who has not forsaken His kindness and His truth\" [Gen 24:27] from us, and has helped us until now, with the help of Heaven."
+  },
+  {
+   "start": "נון זענין מיר נאך אויז",
+   "en": "Now after the trouble we had endured we were back in our house. There was a man called R. Moshe, who had lived for some time in Helmstedt—which is, as I think, five parasangs from Hildesheim, and there is a university there, so that it is a bad place—and this R. Moshe Helmstedt had been expelled and had to leave Helmstedt."
+  },
+  {
+   "start": "אלזו איזט ער גיצאגין לפאמרין",
+   "en": "So he moved to Pomerania and arranged a right of residence for himself in Stettin and obtained powerful letters of protection, and also obtained the mint in Stettin, so that he and no one else was allowed to supply silver in Stettin, and in it was stated how dearly they were to accept the fine mark; and a commissary was appointed over it by the government."
+  },
+  {
+   "start": "נון האט דער ר' משה",
+   "en": "Now this R. Moshe Helmstedt had nothing of his own with which to carry out so great an enterprise; so he wrote to my husband, of blessed memory, and sent his letters of protection along, and urged that if my husband, of blessed memory, would supply him with silver, then my husband, of blessed memory, should have a share in the mint and in all the jewellery that he would buy and sell."
+  },
+  {
+   "start": "איזט איין מעכטיגיר אורט גיוועזין",
+   "en": "It was a mighty place, and perhaps for a hundred years and more no Jew had lived in it, though very many Jews had often travelled there, who had got great bargains in pearls and other precious stones, and also sold many precious stones; and my husband, of blessed memory, also made his calculation that on the one-third-thaler pieces that were struck in Stettin there was a handsome profit, and if one had a hundred thousand such one-third-thaler pieces, one could exchange them just as well as new Lüneburg and Brandenburg one-third-thaler pieces."
+  },
+  {
+   "start": "אלזו האט אים בעלי זצ\"ל",
+   "en": "So my husband, of blessed memory, wrote to him that if he would conduct himself honestly and uprightly, my husband, of blessed memory, would form a partnership with him. Before he came to live in Stettin, he had lived for some years in Berlin and owed a lot of money there, which however, for our many sins, we did not know; we knew well that he was no rich man, only we saw that he had a mighty residence there and had very important letters of protection, and the whole land was open before him, so that he and ten like him could have come to great success; but to our great loss we found out the truth of it, as will follow further."
+  },
+  {
+   "start": "בני נתן סג\"ל באותו פעם",
+   "en": "My son Natan Segal was at that time a lad of about fifteen years, whom we sent to Stettin to look after things a little with him. So we began to send him large lots of silver, and he also delivered them at once to the mint and sent us at once the Stettin one-third-thaler pieces, which we could also sell at once during a single Exchange hour; there was also a handsome profit on them, sometimes two per cent and sometimes more, or a little less, according to what the rate for one-third-thaler pieces was on the Exchange. We also received various lots of pearls, on which there were likewise handsome profits, so that we were quite content. A little while before that I had been brought to bed with my daughter Ester, may she live—about a year before."
+  },
+  {
+   "start": "נון איזט אונש לבני נתן",
+   "en": "Now several matches were proposed to us for my son Natan Segal; among them was also the orphan daughter of the prominent leader and warden R. Eliyah Ballin; a match was also proposed to us, and practically concluded, with the daughter of the prominent R. Shemuel Oppenheim; \"but God hindered the matter\" ⚠2 so that it did not come to pass."
+  },
+  {
+   "start": "דען מיר האבין זולין אלי",
+   "en": "For both of us were to deposit our dowries in the holy community of Frankfurt with my brother-in-law, the pious Rabbi Itzik Segal; now we always had several thousand lying with my aforesaid brother-in-law in precious stones, and the aforesaid prominent R. Shemuel was also to send his dowry to the community of Frankfurt, as he indeed did; but it was in the wintertime, when there were great floods, and it was well fourteen days longer on [the way than the appointed time]."
+  },
+  {
+   "start": "צווישן דעסין האבין אונזיר שדכנים",
+   "en": "In the meantime our matchmakers pressed us hard and would not let go with the match with the aforesaid orphan girl. Now my husband, of blessed memory, thought: \"I am getting no letters from my brother R. Itzik from the holy community of Frankfurt that he has received the money according to the agreement; surely the prominent R. Shemuel Oppenheim will have had second thoughts, and if we let the match with the orphan girl go as well, we would be sitting between two stools in the mire.\""
+  },
+  {
+   "start": "אלזו האבין מיר זיך רעזולפירט",
+   "en": "So we resolved—in a good hour!—to make the match with the aforesaid orphan girl. The mother of the orphan girl pledged herself for four thousand Reichsthalers banco besides all the outfit, and we gave my son Natan Segal twenty-four hundred Reichsthalers banco; so the penalty clause was signed, in a good hour!"
+  },
+  {
+   "start": "ח' יום דאר נאך קריגין",
+   "en": "Eight days later we received letters from my brother-in-law R. Itzik, of blessed memory, that the money had arrived, and my husband, of blessed memory, should immediately and at once, without delay, send power of attorney; but it was too late."
+  },
+  {
+   "start": "בעלי זצ\"ל לאחיו גישריבן אונ'",
+   "en": "My husband, of blessed memory, wrote to his brother and excused himself, saying that since it was fourteen days past the time, he had thought that the prominent R. Shemuel had changed his mind, and since this match was suitable for him, he could not on a double uncertainty let the match slip away; he wished the prominent R. Shemuel with his daughter might also meet with his match to all satisfaction."
+  },
+  {
+   "start": "אביר מיין גאט וואז פאר",
+   "en": "But my God, what an answer came to this letter from my brother-in-law R. Itzik, of blessed memory! What anger that man, peace be upon him, showed in his letter, I cannot write. Well, things that are done cannot be changed; we were after all quite well satisfied with our match, for it was in truth a first-rate match."
+  },
+  {
+   "start": "מחותני ר' אלי' ע\"ה גאר",
+   "en": "My kinsman by marriage R. Eliyah, peace be upon him, had been a very stout, honest man, who was held in high esteem among both Jews and non-Jews, and had been a warden in our community for many and many a year until the day of his death; and four thousand banco in cash was also a handsome dowry."
+  },
+  {
+   "start": "ובאם המקום ב\"ה הזוג העט",
+   "en": "And if the Omnipresent, blessed be He, had granted the couple such fortune that they had risen as the prominent R. Shemuel rose higher and higher day by day, the longer the more, then all would have been well. But the great, merciful God distributes His gifts and His bounty to whomsoever it pleases His glory, whereof we uncomprehending mortals can say nothing, and must thank the good Creator for all."
+  },
+  {
+   "start": "וויא נון בני נתן סג\"ל",
+   "en": "Now when my son Natan Segal was a bridegroom, we had him come home so that he might give gifts to his bride, which indeed took place with a first-rate, grand banquet, and the betrothal ceremony, thank God, took place amid great joy on all sides. About fourteen days later my son the bridegroom travelled back to Stettin."
+  },
+  {
+   "start": "מיר האבין אליש פורט גיהאנדילט",
+   "en": "We went on trading with R. Moshe Helmstedt; but he was false, and a false heart cannot bear it when they have money—whether it belongs to them or not, if only they are masters over it and have it in their hands, they already count it as their own, as we, God have mercy, came to find out."
+  },
+  {
+   "start": "אונ' האט זיך זיין ערשט",
+   "en": "And his first piece of bad luck began from this: that he wanted to make out an error of a thousand Reichsthalers against the commissary or cashier—namely, that the cashier had made a mistake, which he indeed would not admit and wanted to maintain that he was right—and began to go to law with the cashier before the tribunal at Stettin, which cost a great deal of money."
+  },
+  {
+   "start": "דאר נאך איזט ער איין",
+   "en": "Furthermore, he was a puffed-up, fat, stuffed, arrogant villain; he constantly had ten thousand to twelve thousand Reichsthalers banco in his hands, and did not reckon to himself that this money was not his and that he must also restore it to the one who had given him credit, as an honest man ought to bear in mind; but his thoughts must have gone no further than that seeing so much money before him, he wanted to make merry with it while he had it."
+  },
+  {
+   "start": "אונ' זיך צו גיליגט איין",
+   "en": "And he acquired a grand calash with two of the best horses that were to be had in Stettin, and had two or three manservants and a maidservant, and lived like a lord, while the profits were after all not very great. And especially, as I have already written, before he came to Stettin he had previously lived in Berlin, and because of debts and discord had been forced to pull up stakes from there."
+  },
+  {
+   "start": "אביר דער אויף גיבלאזיני נאר",
+   "en": "But the puffed-up fool, now that he had the good R. Ḥayim Hameln's money in his hands, could no longer restrain himself, and perhaps thought: \"I must show my enemies in Berlin what sort of man I have become!\" And he took his calash with four horses, and took two or three thousand Reichsthalers in one-third-thaler pieces along with him—pretending in his letter to us that he wanted to exchange the one-third-thaler pieces in Berlin for ducats and send us the ducats from Berlin by the post."
+  },
+  {
+   "start": "וועלכיש נון גאר שכיח איזט",
+   "en": "Now this is quite common, for it makes a difference to him of one per cent that he would do better by sending ducats, and besides, the charges on the post would not be nearly so great as with one-third-thaler pieces; all this would have been good and well to do."
+  },
+  {
+   "start": "אביר אליש מיין גוטיר ר'",
+   "en": "But when my good R. Moshe Helmstedt came to Berlin, he began to rattle his money—for a door ⚠3 and money cannot be hidden. His creditors, Jews and non-Jews, became aware of this and had my good R. Moshe put under arrest. In short, why should I make it long? He could not get out of Berlin; it cost him eighteen hundred Reichsthalers, and with that the good R. Ḥayim Hameln's money went away."
+  },
+  {
+   "start": "ער איזט ווידר לשטאטין גירייזט",
+   "en": "He travelled back to Stettin, but sent R. Ḥayim Hameln neither ducats nor one-third-thaler pieces. At that time he had more than twelve thousand Reichsthalers banco of ours. Finally we got back two thousand Reichsthalers banco worth of one-third-thaler pieces, and R. Moshe kept writing that we should send silver, the mint must stand idle."
+  },
+  {
+   "start": "בני נתן סג\"ל חאטשי ער",
+   "en": "My son Natan Segal, although he saw that the business did not please him, nevertheless dared write nothing, for all his letters were broken open; yet finally he sent word to us through merchants that my husband, of blessed memory, should do nothing else than come to Stettin. Just at that time Yissakhar had come here from Courland."
+  },
+  {
+   "start": "אויב איך נון שוין דיא",
+   "en": "Although I should have written the whole story of Yissakhar much earlier, for he had been with us more than ten years ago, yet I will save it and describe him separately; nothing depends on whether he is mentioned earlier or later."
+  },
+  {
+   "start": "אלזו האט בעלי זצ\"ל צו",
+   "en": "So my husband, of blessed memory, said to Yissakhar: \"You must come with me to Stettin; I must see what is going on there.\" So they came together to Stettin and wanted to settle accounts with R. Moshe Helmstedt; but he put them off from one day to the next, and gave my husband, of blessed memory, a few bills of exchange on Hamburg and a few pearls and gold."
+  },
+  {
+   "start": "לקצר בעלי זצ\"ל האט זיך",
+   "en": "In short, my husband, of blessed memory, would no longer let himself be put off; R. Moshe Helmstedt had to settle accounts with him. There was missing five thousand [five hundred] Reichsthalers banco that he could not account for in his reckoning. Now one may well imagine that my husband, of blessed memory, felt very sick at heart over this."
+  },
+  {
+   "start": "אלזו ער צו בעלי זצ\"ל",
+   "en": "Then he said to my husband, of blessed memory: \"Listen, brother, I see well that the reckoning does not please you, for which I cannot blame you either. I have done wrong in having used up what is yours; do not worry, I will give you notes of hand from my own hand; it shall not last a year and a half before you have your full payment. And come up with me there into my synagogue.\""
+  },
+  {
+   "start": "בעלי זצ\"ל גיט מיט אין",
+   "en": "My husband, of blessed memory, went up with him into his synagogue, which he had in his house; then he took the holy Torah scroll out of the Holy Ark and took it in his arms, and swore by all the holy letters and other things that I do not care to write down in vain, that at their due dates, when the notes of hand fell due, he would pay my husband, of blessed memory, honestly, for he had plenty with which to pay, his money was only tied up, and when my husband, of blessed memory, was paid, he would go on doing business so that he should be well satisfied—and more such words, which are not worth filling paper with here."
+  },
+  {
+   "start": "אויב דיזוש שונט בעלי זצ\"ל",
+   "en": "Although this did not appeal to my husband, of blessed memory, and Yissakhar was sheer fury and wanted with all his might that my husband, of blessed memory, should go to law with him, yet my husband, of blessed memory, did not want to do so, to go to law before the tribunal in Stettin—Sweden is a bad place."
+  },
+  {
+   "start": "אלזו איזט בעלי זצ\"ל ביטריפטיר",
+   "en": "So my husband, of blessed memory, went away in sorrow with his notes of hand and thus came to Hamburg and brought me the sad news. Although he, peace be upon him, did not want to tell me this, yet it could not remain concealed from me. At that time I was just pregnant with my son R. Leib; I was alarmed and terrified."
+  },
+  {
+   "start": "מאן קאן וואול דענקין וויא",
+   "en": "One may well imagine how we felt, for not fourteen days before we had suffered a bankruptcy in Prague of fifteen hundred Reichsthalers, and with a merchant of Hamburg a thousand Reichsthalers; my son Natan Segal was a bridegroom and was to have his wedding in about half a year, which cost us over three thousand Reichsthalers."
+  },
+  {
+   "start": "לקצר מיר האבין גירעכינט דאז",
+   "en": "In short, we reckoned that in this year more than eleven thousand Reichsthalers banco had gone out of our hands, and we were, so to speak, still young people, had only married off one child as yet, and had our little house full of children, may God protect them, so that it was very hard for us to maintain our honest name, and we had to keep everything secret besides. I became quite sickly from it out of grief, but before the world I attributed this to my pregnancy."
+  }
+ ],
+ "glosses": {
+  "147.2": "verkleidet — disguised",
+  "147.3": "allerhand Possen — all kinds of antics / buffoonery",
+  "147.4": "Todtentanz — Dance of Death",
+  "147.5": "rar = herrlich — splendid",
+  "147.6": "Portugiesen, worunter — Portuguese, among whom",
+  "147.7": "Mocatti — Mocatti",
+  "148.1": "Juwelier — jeweller",
+  "148.2": "verwehrt — prevented / kept from",
+  "148.3": "vorgeworfen — reproached",
+  "148.4": "Berach. IX, 3 — Mishnah Berakhot 9:3",
+  "148.5": "ausser = über die Maassen schön — exceedingly beautiful",
+  "148.6": "kauen — to chew",
+  "149.1": "I. Mos. 13, 3 — Genesis 13:3",
+  "149.2": "Delfzÿl — Delfzijl",
+  "149.3": "Dollart — the Dollart",
+  "149.4": "Walm = Wasserwirbel — whirlpool / surge of water",
+  "149.5": "gerüttelt — shaken / tossed about",
+  "149.6": "Roef = Kajüte — cabin (Dutch roef)",
+  "150.1": "conträren Wind — contrary wind",
+  "150.2": "ich glaube nicht — I do not believe",
+  "150.3": "Todesnoth — agony of death",
+  "150.4": "kreischen — to screech / shriek",
+  "150.5": "Geläger = Lager — couch / bed",
+  "150.6": "auswendig — by heart",
+  "151.1": "froh — glad",
+  "152.1": "Betheuerungsformel = אסור — asseveration formula (= 'forbidden', i.e. 'upon my word, not at all')",
+  "152.2": "Abraham Stadthagen war als Sohn Mose Kramers, des Bruders von Josef Hameln, Chajjim Hamelns Vetter — Abraham Stadthagen, as the son of Mose Kramer, the brother of Josef Hameln, was Chajjim Hameln's cousin",
+  "152.3": "Dollart — the Dollart",
+  "152.4": "Pletten [= Billeten] — Gäste, geladene Arme — billet-guests, invited poor people",
+  "152.5": "Wittmund — Wittmund",
+  "152.6": "die Insel Wangeroog — the island of Wangerooge",
+  "153.1": "Kaperschiffe — privateer ships",
+  "153.2": "verfallen — forfeit / lapse",
+  "153.3": "Militär — military / soldiers",
+  "153.4": "Schluss — decision / conclusion",
+  "153.5": "Aurich — Aurich",
+  "153.6": "Salvaguardia — safeguard / military escort",
+  "154.1": "Corporal — corporal",
+  "154.2": "gedungen — hired",
+  "154.3": "Oldenburg — Oldenburg",
+  "154.4": "brauchst du — you need",
+  "154.5": "ohne Spass s. oben S. 59 n. 4 — without jest, see above p. 59 n. 4",
+  "154.6": "Bremervörde — Bremervörde",
+  "155.1": "gekribbelt und gewibbelt = gewimmelt von Militär — crawled and swarmed = teemed with soldiers",
+  "155.2": "schmecken, schmauchen — to puff / smoke",
+  "155.3": "Lüneburger Herzöge — Dukes of Lüneburg",
+  "155.4": "es darf kein Soldat ein Huhn kränken, geschweige etwas Anderes — no soldier dares harm a chicken, let alone anything else",
+  "156.1": "ritzroth — bright red / rosy red",
+  "156.2": "doch haben es unsere Umstände nicht gestattet — yet our circumstances did not permit it",
+  "157.1": "Mühe — trouble / toil",
+  "157.2": "Hochschule; die Universität von Helmstädt in Braunschweig, gegründet 1576, aufgehoben 1809 — university; the University of Helmstedt in Brunswick, founded 1576, dissolved 1809",
+  "157.3": "Pommern — Pomerania",
+  "157.4": "Stettin — Stettin",
+  "157.5": "Schutzbriefe — letters of protection",
+  "158.1": "Lüneburger und Brandenburger Drittels = 1/3 Thaler — Lüneburg and Brandenburg thirds = 1/3 thaler pieces",
+  "158.2": "einwechseln — to exchange",
+  "158.3": "zu Befund gekommen — came to find out / discovered",
+  "158.4": "Partieen — lots / consignments",
+  "158.5": "= 4) — = note 4 (lots / consignments)",
+  "158.6": "darunter — among them",
+  "159.1": "Samuel Oppenheimer in Wien s. Kaufmann, Samson Wertheimer 3 n. 1 — Samuel Oppenheimer in Vienna, see Kaufmann, Samson Wertheimer p. 3 n. 1",
+  "159.2": "= לקהל ורנקפורט — = to the community of Frankfurt",
+  "159.3": "gedrängt (מֵצַר) — pressed hard (from Hebrew metzar)",
+  "159.4": "laut Accord — according to agreement",
+  "159.5": "Ausstattung — outfit / trousseau",
+  "161.1": "gestehen — to admit",
+  "161.2": "Stettin — Stettin",
+  "161.3": "hochmüthiger — arrogant / haughty",
+  "161.4": "stets — constantly / always",
+  "161.5": "Kalesche — calash (light carriage)",
+  "161.6": "s. oben p. 158 — see above p. 158",
+  "161.7": "vorher — previously / before that",
+  "161.8": "Auf der Gründungsurkunde der Berliner Chewra kadischa von Dienstag dem 13. Sivan 1677 ist Mose Helmstädt als Siebenter unterschrieben — On the founding charter of the Berlin Ḥevra Kadisha of Tuesday, 13 Sivan 1677, Mose Helmstädt is signed as the seventh",
+  "162.1": "gegen Ducaten einwechseln — to exchange for ducats",
+  "162.2": "schelen = differiren — to make a difference / differ",
+  "162.3": "klappern — to rattle / jingle",
+  "162.4": "eine Thür — a door",
+  "162.5": "müssig — idle",
+  "162.6": "entbieten — to send word",
+  "163.1": "Historie — story / history",
+  "163.2": "besonders — separately / specially",
+  "163.3": "wehe — sore / sick at heart",
+  "163.4": "verstochen = verbraucht — used up / spent",
+  "163.5": "in Stockung — tied up / in a standstill",
+  "164.1": "Tendlau, Sprichwörter 626 — Tendlau, Sprichwörter no. 626",
+  "164.2": "zu sagen = so zu sagen, eigentlich — so to speak / actually",
+  "164.3": "= Gott behüte sie — = may God protect them"
+ },
+ "notes": {
+  "1": "ברעמיר טפארט: Glossed as Bremervörde in note 154.6, though Bremervörde does not lie on the route between Wittmund and Oldenburg.",
+  "2": "מה' יעכב הדבר: A Hebrew phrase shaped like a biblical clause ('from the Lord the matter was hindered', modeled on Gen 24:50 מה' יצא הדבר), not an exact biblical quotation.",
+  "3": "אטיר: Glossed as 'eine Thür' (a door) in note 162.4; in the Yiddish proverb אטיר אונ' געלט לאזין זיך ניט בערגין the word is usually taken as איטר / הוסט (a cough) or אטיר (smoke/breath), which, like money, cannot be concealed."
+ },
+ "raw_answer": ""
+}

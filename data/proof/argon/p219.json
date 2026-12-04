@@ -1,0 +1,50 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 219,
+ "width": 2000,
+ "seconds": 22.6,
+ "cost": 0.015292,
+ "usage": {
+  "prompt_tokens": 2728,
+  "completion_tokens": 219,
+  "total_tokens": 2947,
+  "cost": 0.015292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015292,
+   "upstream_inference_prompt_cost": 0.010912,
+   "upstream_inference_completions_cost": 0.00438
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 7,
+   "ocr": "כמח אלפי' פון אים האבין, נון דוא גרוישר גאט דוא ווייסט",
+   "fixed": "כמה אלפי' פון אים האבין, נון דוא גרוישר גאט דוא ווייסט",
+   "conf": "high",
+   "why": "כמח -> כמה (ה not ח)"
+  },
+  {
+   "line": 29,
+   "ocr": "גנינט זיין, עכ\"פ האב איך צו אים גיזאגט קאף לע\"ע קיין",
+   "fixed": "גניגט זיין, עכ\"פ האב איך צו אים גיזאגט קאף לע\"ע קיין",
+   "conf": "high",
+   "why": "גנינט -> גניגט (second ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [],
+ "raw_answer": ""
+}

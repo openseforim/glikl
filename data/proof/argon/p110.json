@@ -1,0 +1,69 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 110,
+ "width": 2000,
+ "seconds": 15.9,
+ "cost": 0.020672,
+ "usage": {
+  "prompt_tokens": 2668,
+  "completion_tokens": 500,
+  "total_tokens": 3168,
+  "cost": 0.020672,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020672,
+   "upstream_inference_prompt_cost": 0.010672,
+   "upstream_inference_completions_cost": 0.01
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "צו פֿרידן געבין אלזו האט גרין משה הין וועק גריטין איך",
+   "fixed": "צו פֿרידן געבין אלזו האט גרין משה הין וועק גריטין איך",
+   "conf": "high",
+   "why": "check rafe: פֿרידן - keep or remove? In line 14/21/22/24 פ is plain; let's remove combining rafe if OCR artifact"
+  },
+  {
+   "line": 14,
+   "ocr": "פיר שלאק3) גיטאן זוא זאג איך צו ר' יודא. אליש וואש דוא",
+   "fixed": "פיר שלאק3) גיטאן זוא זאג איך צו ר' יודא, אליש וואש דוא",
+   "conf": "high",
+   "why": "יודא, has a comma (or raised dot/comma), wait: it's a comma/dot"
+  },
+  {
+   "line": 15,
+   "ocr": "רעטשט איזט גנץ גוט אונ' רעכט אך ורק דוא זיכשט) וואול",
+   "fixed": "רעטשט איזט גנץ גוט אונ' רעכט אך ורק דוא זיכשט4) וואול",
+   "conf": "high",
+   "why": "missing footnote number 4 in זיכשט4)"
+  },
+  {
+   "line": 25,
+   "ocr": "גירעט אוג' גיזאגט וואש איך עם ר' יודא גירעט אונ' וואש",
+   "fixed": "גירעט אונ' גיזאגט וואש איך עם ר' יודא גירעט אונ' וואש",
+   "conf": "high",
+   "why": "אונ' not אוג'"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) nach = zu",
+  "2) scheusslich",
+  "3) Vorschlag",
+  "4) siehst"
+ ],
+ "raw_answer": ""
+}

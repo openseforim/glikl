@@ -1,0 +1,101 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 161,
+ "width": 2000,
+ "seconds": 23.4,
+ "cost": 0.029572,
+ "usage": {
+  "prompt_tokens": 2558,
+  "completion_tokens": 967,
+  "total_tokens": 3525,
+  "cost": 0.029572,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029572,
+   "upstream_inference_prompt_cost": 0.010232,
+   "upstream_inference_completions_cost": 0.01934
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "קאסיריר האט טועה ניוועזין וועלכיש ער צווארין ניט האט",
+   "fixed": "קאסיריר האט טועה גיוועזין וועלכיש ער צווארין ניט האט",
+   "conf": "high",
+   "why": "ניוועזין -> גיוועזין (ג not נ)"
+  },
+  {
+   "line": 5,
+   "ocr": "אונ' מיט דען קאסיריר אן ניפאנגין צו משפטן בייא דען",
+   "fixed": "אונ' מיט דען קאסיריר אן גיפאנגין צו משפטן בייא דען",
+   "conf": "high",
+   "why": "ניפאנגין -> גיפאנגין (ג not נ)"
+  },
+  {
+   "line": 6,
+   "ocr": "טריבינאל צו שטאטין) וועלכיש גרויש מעות גיקאשט דאר",
+   "fixed": "טריבינאל צו שטאטין2) וועלכיש גרויש מעות גיקאשט דאר",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 8,
+   "ocr": "גוותיניד3) רשע גיוועזין האט עשרת אלפים עד י\"ב אלפים ר\"ט",
+   "fixed": "גוותיניר3) רשע גיוועזין האט עשרת אלפים עד י\"ב אלפים ר\"ט",
+   "conf": "high",
+   "why": "גוותיניד3) -> גוותיניר3) (ר not ד)"
+  },
+  {
+   "line": 9,
+   "ocr": "באנקי שטעטיש) אונטיר האנדין ניהאבט האט ער זיך קיין",
+   "fixed": "באנקי שטעטיש4) אונטיר האנדין גיהאבט האט ער זיך קיין",
+   "conf": "high",
+   "why": "missing footnote number 4; ניהאבט -> גיהאבט (ג not נ)"
+  },
+  {
+   "line": 16,
+   "ocr": "קלעשי) מיט ב' דיא בעשטי סוסים זוא אין שטאטין זענין צו",
+   "fixed": "קלעש5) מיט ב' דיא בעשטי סוסים זוא אין שטאטין זענין צו",
+   "conf": "high",
+   "why": "קלעשי) -> קלעש5) (footnote number 5 misread as י)"
+  },
+  {
+   "line": 19,
+   "ocr": "גרויש גיוועזין ומכ\"מ וויא איך שונט גישריבן) האט ער דאר",
+   "fixed": "גרויש גיוועזין ומכ\"ם וויא איך שונט גישריבן6) האט ער דאר",
+   "conf": "high",
+   "why": "ומכ\"מ -> ומכ\"ם (final mem); missing footnote number 6"
+  },
+  {
+   "line": 20,
+   "ocr": "פיר7) איאיר ער לשטאטין קומין איזט תוך ברלין גיוואונט) אונ'",
+   "fixed": "פיר7) איאיר ער לשטאטין קומין איזט תוך ברלין גיוואונט8) אונ'",
+   "conf": "high",
+   "why": "missing footnote number 8"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) gestehen",
+  "2) Stettin",
+  "3) hochmüthiger",
+  "4) stets",
+  "5) Kalesche",
+  "6) s. oben p. 158",
+  "7) vorher",
+  "8) Auf der Gründungsurkunde der Berliner Chewra kadischa von Dienstag dem 13. Sivan 1677 ist Mose Helmstädt als Siebenter unterschrieben."
+ ],
+ "raw_answer": ""
+}

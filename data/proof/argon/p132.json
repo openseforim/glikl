@@ -1,0 +1,74 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 132,
+ "width": 2000,
+ "seconds": 23.1,
+ "cost": 0.020052,
+ "usage": {
+  "prompt_tokens": 2668,
+  "completion_tokens": 469,
+  "total_tokens": 3137,
+  "cost": 0.020052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020052,
+   "upstream_inference_prompt_cost": 0.010672,
+   "upstream_inference_completions_cost": 0.00938
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "]",
+   "fixed": "",
+   "conf": "high",
+   "why": "spurious line (artifact or page number)"
+  },
+  {
+   "line": 3,
+   "ocr": "מיר קרענקין אונזרין נוף אונ' טונין אונזיר נשמה אך צו",
+   "fixed": "מיר קרענקין אונזרין גוף אונ' טונין אונזיר נשמה אך צו",
+   "conf": "high",
+   "why": "נוף -> גוף"
+  },
+  {
+   "line": 5,
+   "ocr": "אונזיר גוף אונ' קענין מיט איין טרוארינין גוף דען היכשטין",
+   "fixed": "אונזיר גוף אונ' קענין מיט איין טרואריגין גוף דען היכשטין",
+   "conf": "high",
+   "why": "טרוארינין -> טרואריגין"
+  },
+  {
+   "line": 24,
+   "ocr": "דאש קינד טוט איזט אונ' ווייטיר קיין האפינוגג צום לעבין",
+   "fixed": "דאש קינד טוט איזט אונ' ווייטיר קיין האפינונג צום לעבין",
+   "conf": "high",
+   "why": "האפינוגג -> האפינונג"
+  },
+  {
+   "line": 25,
+   "ocr": "איזט אלזו האט קייניר ניקש זאגין וואלין אביר דער פרומי",
+   "fixed": "איזט אלזו האט קייניר ניקש זאגין וואלין, אביר דער פרומי",
+   "conf": "high",
+   "why": "ווואלין -> וואלין, (comma)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Sabbath f. 30 b",
+  "2) davon."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 236,
+ "width": 2000,
+ "seconds": 20.4,
+ "cost": 0.022996,
+ "usage": {
+  "prompt_tokens": 2579,
+  "completion_tokens": 634,
+  "total_tokens": 3213,
+  "cost": 0.022996,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022996,
+   "upstream_inference_prompt_cost": 0.010316,
+   "upstream_inference_completions_cost": 0.01268
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "בנו של ר' מאיר העקשיר גיזאגט עש איזט איין מעגש",
+   "fixed": "בנו של ר' מאיר העקשיר גיזאגט עש איזט איין מענש",
+   "conf": "high",
+   "why": "מעגש -> מענש (נ not ג)"
+  },
+  {
+   "line": 9,
+   "ocr": "ניפראגט וואש פאר איין מענש עש גיוועזין איזט אונ' וויא",
+   "fixed": "גיפראגט וואש פאר איין מענש עש גיוועזין איזט אונ' וויא",
+   "conf": "high",
+   "why": "ניפראגט -> גיפראגט (ג not נ)"
+  },
+  {
+   "line": 10,
+   "ocr": "זיא גנגין איזט, האט דער ר' זנוויל ניזאגט אלזו אונ' אלזוא",
+   "fixed": "זיא גנגין איזט, האט דער ר' זנוויל גיזאגט אלזו אונ' אלזוא",
+   "conf": "high",
+   "why": "ניזאגט -> גיזאגט (ג not נ)"
+  },
+  {
+   "line": 25,
+   "ocr": "ווייסט וואול וואש דער ווערט פאר איין איבל האבט) איזט",
+   "fixed": "ווייסט וואול וואש דער ווערט פאר איין איבל האבט2) איזט",
+   "conf": "high",
+   "why": "האבט) -> האבט2) (missing footnote number 2)"
+  },
+  {
+   "line": 27,
+   "ocr": "חיות גיקומין זאגט דיא פרא וועלכי איין גרושי בריאה) איזט",
+   "fixed": "חיות גיקומין זאגט דיא פרא וועלכי איין גרושי בריאה3) איזט",
+   "conf": "high",
+   "why": "בריאה) -> בריאה3) (missing footnote number 3)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) jetzt erinnere ich mich",
+  "2) Haupt",
+  "3) tüchtige Frau."
+ ],
+ "raw_answer": ""
+}

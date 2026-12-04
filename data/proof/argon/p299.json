@@ -1,0 +1,78 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 299,
+ "width": 2000,
+ "seconds": 16.0,
+ "cost": 0.021512,
+ "usage": {
+  "prompt_tokens": 2613,
+  "completion_tokens": 553,
+  "total_tokens": 3166,
+  "cost": 0.021512,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021512,
+   "upstream_inference_prompt_cost": 0.010452,
+   "upstream_inference_completions_cost": 0.01106
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "דאז גרינגשטי טבעת או מטבעה מכסף וזהב גינעבין דאש ער",
+   "fixed": "דאז גרינגשטי טבעת או מטבעה מכסף וזהב גיגעבין דאש ער",
+   "conf": "high",
+   "why": "גינעבין -> גיגעבין (נ/ג)"
+  },
+  {
+   "line": 7,
+   "ocr": "אונ' אליר וועגין וואור איך נור הין גיזעהין אונ' ניהערט",
+   "fixed": "אונ' אליר וועגין וואור איך נור הין גיזעהין אונ' גיהערט",
+   "conf": "high",
+   "why": "ניהערט -> גיהערט (נ/ג)"
+  },
+  {
+   "line": 21,
+   "ocr": "געבין, האב גיפונדין דיא פילציל איזט הער אונ' מיינשטיר)",
+   "fixed": "געבין, האב גיפונדין דיא פילציל איזט הער אונ' מיינשטיר4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 22,
+   "ocr": "אין בית גיוועזין אונ' אליש אין) איר הענדין גיהאט פון",
+   "fixed": "אין בית גיוועזין אונ' אליש אין5) איר הענדין גיהאט פון",
+   "conf": "high",
+   "why": "missing footnote number 5"
+  },
+  {
+   "line": 27,
+   "ocr": "גיוועזין דאש מאן איין משרתת לאט') הער אונ' מיינשטיר",
+   "fixed": "גיוועזין דאש מאן איין משרתת לאט6) הער אונ' מיינשטיר",
+   "conf": "high",
+   "why": "לאט') -> לאט6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Comptoir",
+  "2) 4. Mos. 27, 21",
+  "3) französich",
+  "4) Herr und Meister",
+  "5) F.: אונטיר",
+  "6) lässt."
+ ],
+ "raw_answer": ""
+}

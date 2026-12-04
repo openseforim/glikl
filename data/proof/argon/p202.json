@@ -1,0 +1,55 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 202,
+ "width": 2000,
+ "seconds": 19.2,
+ "cost": 0.015904,
+ "usage": {
+  "prompt_tokens": 2626,
+  "completion_tokens": 270,
+  "total_tokens": 2896,
+  "cost": 0.015904,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015904,
+   "upstream_inference_prompt_cost": 0.010504,
+   "upstream_inference_completions_cost": 0.0054
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "הרעה נאסף הצדיקו), אביר איך מיט מייני לידיני אונ' אויז",
+   "fixed": "הרעה נאסף הצדיק1), אביר איך מיט מייני לידיגי אונ' אויז",
+   "conf": "high",
+   "why": "הצדיקו) -> הצדיק1), לידיני -> לידיגי (ג not נ)"
+  },
+  {
+   "line": 11,
+   "ocr": "לב פיל גרעשיר גיווארין זולכי טרישטונג אונ' צו שפרעכין)",
+   "fixed": "לב פיל גרעשיר גיווארין זולכי טרישטונג אונ' צו שפרעכין4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Jes. 57, 1",
+  "2) Oel",
+  "3) Flamme",
+  "4) = Zureden."
+ ],
+ "raw_answer": ""
+}

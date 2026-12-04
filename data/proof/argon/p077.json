@@ -1,0 +1,84 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 77,
+ "width": 2000,
+ "seconds": 20.7,
+ "cost": 0.023324,
+ "usage": {
+  "prompt_tokens": 2641,
+  "completion_tokens": 638,
+  "total_tokens": 3279,
+  "cost": 0.023324,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023324,
+   "upstream_inference_prompt_cost": 0.010564,
+   "upstream_inference_completions_cost": 0.01276
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "איזט גאר איין קארגיר מענש גיוועזין דאז ער זיך ניט ניצעמט')",
+   "fixed": "איזט גאר איין קארגיר מענש גיוועזין דאז ער זיך ניט גיצעמט1)",
+   "conf": "high",
+   "why": "ניצעמט') -> גיצעמט1)"
+  },
+  {
+   "line": 5,
+   "ocr": "וועניש פון הילדסום אלזו איזט עד לבד צו פוס גנגין",
+   "fixed": "וועגיש פון הילדסום אלזו איזט ער לבד צו פוס גנגין",
+   "conf": "high",
+   "why": "וועניש -> וועגיש; עד -> ער"
+  },
+  {
+   "line": 8,
+   "ocr": "צו אים יוד גיב מיר איין טראנק געלט2) אודיר איך ארשים",
+   "fixed": "צו אים יוד גיב מיר איין טראנק געלט2) אודיר איך ארשיס",
+   "conf": "high",
+   "why": "ארשים -> ארשיס"
+  },
+  {
+   "line": 14,
+   "ocr": "גלייך אים קאפף הנין דאז ער שטראקם נידיר פאלט אונ'",
+   "fixed": "גלייך אים קאפף הנין דאז ער שטראקס נידיר פאלט אונ'",
+   "conf": "high",
+   "why": "שטראקם -> שטראקס"
+  },
+  {
+   "line": 20,
+   "ocr": "דער פינשטירני ערד מוזין קריכין אונ' זוא שענט לוזי), מיין",
+   "fixed": "דער פינשטירני ערד מוזין קריכין אונ' זוא שענט לוז5), מיין",
+   "conf": "high",
+   "why": "לוזי) -> לוז5)"
+  },
+  {
+   "line": 27,
+   "ocr": "ווייטיר פאלגין ווערט וויא עד נון ניט לנג דאר גילעגין איזט",
+   "fixed": "ווייטיר פאלגין ווערט וויא ער נון ניט לנג דאר גילעגין איזט",
+   "conf": "high",
+   "why": "עד -> ער"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) gezähmt = über sich gebracht hat",
+  "2) Trinkgeld",
+  "3) = sich schicken, fügen",
+  "4) Ehrentag",
+  "5) und noch dazu so schuldlos."
+ ],
+ "raw_answer": ""
+}

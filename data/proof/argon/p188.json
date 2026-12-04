@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 188,
+ "width": 2000,
+ "seconds": 22.6,
+ "cost": 0.01942,
+ "usage": {
+  "prompt_tokens": 2635,
+  "completion_tokens": 444,
+  "total_tokens": 3079,
+  "cost": 0.01942,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01942,
+   "upstream_inference_prompt_cost": 0.01054,
+   "upstream_inference_completions_cost": 0.00888
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 11,
+   "ocr": "אונ' גיזאגט איביג האשטו זאלכי פראטצין(1) אין דיין קאפף",
+   "fixed": "אונ' גיזאגט איביג האשטו זאלכי פראטצין1) אין דיין קאפף",
+   "conf": "high",
+   "why": "footnote call 1) instead of (1)"
+  },
+  {
+   "line": 24,
+   "ocr": "האט איינים אידריר רגע עין איין שעה לנג ווארט\") ענטליך",
+   "fixed": "האט איינים אידריר רגע עין איין שעה לנג ווארט2) ענטליך",
+   "conf": "high",
+   "why": "footnote call 2) instead of \")"
+  },
+  {
+   "line": 25,
+   "ocr": "איזט דיא פרויא קומין אונ' דיא ווישפלין גיבראכט נון ווייס",
+   "fixed": "איזט דיא פרויא קומין אונ' דיא ווישפלין גיבראכט נון ווייש",
+   "conf": "high",
+   "why": "ווייש instead of ווייס"
+  },
+  {
+   "line": 27,
+   "ocr": "דען זיא שמעקין זייארליך אלזו האב איך מיין ווארטיש פֿריוא",
+   "fixed": "דען זיא שמעקין זייארליך אלזו האב איך מיין ווארטיש פרויא",
+   "conf": "high",
+   "why": "פרויא instead of פֿריוא"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Fratzen = Possen, Grillen s. Grimm IV, 1. 69",
+  "2) währt."
+ ],
+ "raw_answer": ""
+}

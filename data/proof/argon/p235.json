@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 235,
+ "width": 2000,
+ "seconds": 10.8,
+ "cost": 0.0154,
+ "usage": {
+  "prompt_tokens": 2605,
+  "completion_tokens": 249,
+  "total_tokens": 2854,
+  "cost": 0.0154,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0154,
+   "upstream_inference_prompt_cost": 0.01042,
+   "upstream_inference_completions_cost": 0.00498
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "גיפאלין האט, וועלכי האבין פיל ביז ממנו גיזאנט דאז איך",
+   "fixed": "גיפאלין האט, וועלכי האבין פיל ביז ממנו גיזאגט דאז איך",
+   "conf": "high",
+   "why": "גיזאנט -> גיזאגט (ג not נ)"
+  },
+  {
+   "line": 11,
+   "ocr": "אירי ביטריפטי יתומי' אונ' דיא לייט נאך איר גיפאלניש) נאך",
+   "fixed": "אירי ביטריפטי יתומי' אונ' דיא לייט נאך איר גיפאלניש2) נאך",
+   "conf": "high",
+   "why": "missing footnote number 2 before )"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) F.: גיזעסין",
+  "2) Gefallniss = Belieben",
+  "3) F.: גיזאגט."
+ ],
+ "raw_answer": ""
+}

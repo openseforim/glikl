@@ -1,0 +1,78 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 100,
+ "width": 2000,
+ "seconds": 21.9,
+ "cost": 0.023688,
+ "usage": {
+  "prompt_tokens": 2707,
+  "completion_tokens": 643,
+  "total_tokens": 3350,
+  "cost": 0.023688,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023688,
+   "upstream_inference_prompt_cost": 0.010828,
+   "upstream_inference_completions_cost": 0.01286
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "אין מיין נעשטכין') קומין דען בין עש גאר מיד גיוועזין, אויב",
+   "fixed": "אין מיין נעשטכין1) קומין דען בין עש גאר מיד גיוועזין, אויב",
+   "conf": "high",
+   "why": "footnote 1)"
+  },
+  {
+   "line": 12,
+   "ocr": "נון אין אפ [.1 אב] ציאין דיא מושקאפישי שיף אלי מהמבורג",
+   "fixed": "נון אין אפ [l. אב] ציאין דיא מושקאפישי שיף אלי מהמבורג",
+   "conf": "high",
+   "why": "Latin l. (lies) in bracket"
+  },
+  {
+   "line": 18,
+   "ocr": "ווייט גיפעלט דען עש זענין כתבי' גיקומין אויז מושקאפיא)",
+   "fixed": "ווייט גיפעלט דען עש זענין כתבי' גיקומין אויז מושקאפיא4)",
+   "conf": "high",
+   "why": "footnote 4)"
+  },
+  {
+   "line": 22,
+   "ocr": "ת' ר\"ט וויניגר ביקומן אלש אום מקדמתי) איזט גיבאטין גיווארן",
+   "fixed": "ת' ר\"ט וויניגר ביקומן אלש אום מקדמת5) איזט גיבאטין גיווארן",
+   "conf": "high",
+   "why": "אום -> אים; מקדמתי) -> מקדמת5)"
+  },
+  {
+   "line": 26,
+   "ocr": "נון איזט בעלי זצ\"ל תוך המבורג גיוועזין אונ' זיך אינקורירט')",
+   "fixed": "נון איזט בעלי זצ\"ל תוך המבורג גיוועזין אונ' זיך אינקורירט6)",
+   "conf": "high",
+   "why": "footnote 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Nestchen",
+  "2) Banco",
+  "3) (Moscavia =) Moskau-Fahrer",
+  "4) = Russland",
+  "5) als früher darum",
+  "6) enquérirt."
+ ],
+ "raw_answer": ""
+}

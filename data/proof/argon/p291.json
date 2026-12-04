@@ -1,0 +1,81 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 291,
+ "width": 2000,
+ "seconds": 14.6,
+ "cost": 0.02506,
+ "usage": {
+  "prompt_tokens": 2625,
+  "completion_tokens": 728,
+  "total_tokens": 3353,
+  "cost": 0.02506,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02506,
+   "upstream_inference_prompt_cost": 0.0105,
+   "upstream_inference_completions_cost": 0.01456
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 5,
+   "ocr": "שלימזל זיך זוא גיפודירט אביר איזט פֿיל גירעט גיווארין",
+   "fixed": "שלימזל זיך זוא גיפודירט אביר איזט פיל גירעט גיווארין",
+   "conf": "high",
+   "why": "פֿיל -> פיל (no rafe in print)"
+  },
+  {
+   "line": 6,
+   "ocr": "אונ' פיל פאר גישלאגין גיווארין מחו' הניל גיזאגט איך מויכט",
+   "fixed": "אונ' פיל פאר גישלאגין גיווארין מחו' הנ\"ל גיזאגט איך מויכט",
+   "conf": "high",
+   "why": "הניל -> הנ\"ל"
+  },
+  {
+   "line": 10,
+   "ocr": "וואלטי מיר מאה הגריי' געבין על הוצאות, נון זולכיש איך",
+   "fixed": "וואלטי מיר מאה הגרי' געבין על הוצאות, נון זולכיש איך",
+   "conf": "high",
+   "why": "הגריי' -> הגרי' (one yod)"
+  },
+  {
+   "line": 18,
+   "ocr": "החתנה תוך סיון ת\"ם גיווארין עם כל הכבוד שבעולם אונ'",
+   "fixed": "החתנה תוך סיון ת\"ס גיווארין עם כל הכבוד שבעולם אונ'",
+   "conf": "high",
+   "why": "ת\"ם -> ת\"ס (samekh)"
+  },
+  {
+   "line": 19,
+   "ocr": "מצידי צדדים גאר פיל וואקרי לנדיש לייט גיקומין דאזו) החתנה",
+   "fixed": "מצידי צדדים גאר פיל וואקרי לנדיש לייט גיקומין דאז1) החתנה",
+   "conf": "high",
+   "why": "דאזו) -> דאז1) (footnote 1)"
+  },
+  {
+   "line": 22,
+   "ocr": "ביאת הגואל פאר ברענגין מיגין אונ' איגין זרע כשר געבין",
+   "fixed": "ביאת הגואל פאר ברענגין מיגין אונ' אינין זרע כשר געבין",
+   "conf": "high",
+   "why": "איגין -> אינין (nun, not gimel)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) F: אלזו",
+  "2) Metz."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,56 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 78,
+ "width": 2000,
+ "seconds": 21.0,
+ "cost": 0.015396,
+ "usage": {
+  "prompt_tokens": 2669,
+  "completion_tokens": 236,
+  "total_tokens": 2905,
+  "cost": 0.015396,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015396,
+   "upstream_inference_prompt_cost": 0.010676,
+   "upstream_inference_completions_cost": 0.00472
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 12,
+   "ocr": "עד האט ניקש בייא זיך גיהאבט אליש עטליכי ר\"ט צער",
+   "fixed": "ער האט ניקש בייא זיך גיהאבט אליש עטליכי ר\"ט צער",
+   "conf": "high",
+   "why": "עד -> ער"
+  },
+  {
+   "line": 24,
+   "ocr": "דאר זינטר') ניט ווידר גיזעהן ווארדין ה' ינקום את דמו עם",
+   "fixed": "דאר זינטר4) ניט ווידר גיזעהן ווארדין ה' ינקום את דמו עם",
+   "conf": "high",
+   "why": "זינטר') -> זינטר4)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Wehklagen",
+  "2) Zehrgeld",
+  "3) Todesfälle",
+  "4) = seither, seit damals",
+  "5) ? Kirchhain."
+ ],
+ "raw_answer": ""
+}

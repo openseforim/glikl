@@ -1,0 +1,116 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 325,
+ "width": 2000,
+ "seconds": 22.7,
+ "cost": 0.035908,
+ "usage": {
+  "prompt_tokens": 2517,
+  "completion_tokens": 1292,
+  "total_tokens": 3809,
+  "cost": 0.035908,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.035908,
+   "upstream_inference_prompt_cost": 0.010068,
+   "upstream_inference_completions_cost": 0.02584
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "זיך דאך ווייטיר מרחם זיין אונ' מייסר [.מסיר] חרון אפו מעלינו",
+   "fixed": "זיך דאך ווייטיר מרחם זיין אונ' מייסר [l. מסיר] חרון אפו מעלינו",
+   "conf": "high",
+   "why": "[.מסיר] -> [l. מסיר] (Latin 'l.' for lies)"
+  },
+  {
+   "line": 3,
+   "ocr": "זמכ\"י זיין אמן אמן, איך קאן ניט אנטהאלטין צו שרייבין [המעשה]",
+   "fixed": "ומכ\"י זיין אמן אמן, איך קאן ניט אנטהאלטין צו שרייבין [המעשה]",
+   "conf": "high",
+   "why": "זמכ\"י -> ומכ\"י (ו not ז)"
+  },
+  {
+   "line": 4,
+   "ocr": "וואש גישעהן איזט בקהילתינו מיץ ביום שיק דחג שבועות",
+   "fixed": "וואש גישעהן איזט בקהילתינו מיץ ביום ש\"ק דחג שבועות",
+   "conf": "high",
+   "why": "שיק -> ש\"ק"
+  },
+  {
+   "line": 5,
+   "ocr": "לפרט תע\"ה אליש מיר זיינין גיוועזין בב\"ה אנשים ונשים והחזן",
+   "fixed": "לפרט תע\"ה אליש מיר זיינין גיוועזין בב\"ה אנשים ונשים והחזן",
+   "conf": "high",
+   "why": "Wait: line 5 is identical, let me omit"
+  },
+  {
+   "line": 7,
+   "ocr": "גיפאנגין צו אורין) תפילות יוצר ומנגן בנעימת קולו מן האל",
+   "fixed": "גיפאנגין צו אורין2) תפילות יוצר ומנגן בנעימת קולו מן האל",
+   "conf": "high",
+   "why": "missing footnote number 2: אורין2)"
+  },
+  {
+   "line": 13,
+   "ocr": "ואימה דאז דאר איזט ניוועזין על האנשים ונשים וועגין דען",
+   "fixed": "ואימה דאז דאר איזט גיוועזין על האנשים ונשים וועגין דען",
+   "conf": "high",
+   "why": "ניוועזין -> גיוועזין (ג not נ)"
+  },
+  {
+   "line": 15,
+   "ocr": "בנין צו ברעכט), איזט דיא פחד גאר גרויש גיוועזין משום",
+   "fixed": "בנין צו ברעכט4), איזט דיא פחד גאר גרויש גיוועזין משום",
+   "conf": "high",
+   "why": "missing footnote number 4: ברעכט4)"
+  },
+  {
+   "line": 18,
+   "ocr": "להציל נפשם זה אומר בכה וזה אומר בכה') ובכה מאנין)",
+   "fixed": "להציל נפשם זה אומר בכה וזה אומר בכה5) ובכה מאנין6)",
+   "conf": "high",
+   "why": "footnote numbers 5 and 6: בכה5) and מאנין6)"
+  },
+  {
+   "line": 22,
+   "ocr": "זנפש בעלה ושבתם בכי מעט') רק כל הנשים בב\"ה והנשים",
+   "fixed": "ונפש בעלה ושבתם בכי מעט8) רק כל הנשים בב\"ה והנשים",
+   "conf": "high",
+   "why": "זנפש -> ונפש (ו not ז), מעט') -> מעט8)"
+  },
+  {
+   "line": 24,
+   "ocr": "טרעפף) ומכח דאז איין אידרי גערין וואלין פאר גין זענין זיא",
+   "fixed": "טרעפף9) ומכח דאז איין אידרי גערין וואלין פאר גין זענין זיא",
+   "conf": "high",
+   "why": "missing footnote number 9: טרעפף9)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = Rzeszow in Galizien",
+  "2) beten",
+  "3) Salomon Lipschütz hat nachmals diesen Vorbeter beschuldigt, durch seinen Gesang die Zeit des Schema versäumt zu haben s. REJ. 8, 270 f.",
+  "4) zu = zusammenbricht",
+  "5) 1 Reg. 22, 20",
+  "6) Männer",
+  "7) Esther 8, 14",
+  "8) ?",
+  "9) Treppe."
+ ],
+ "raw_answer": ""
+}

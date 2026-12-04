@@ -1,0 +1,200 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 167.1,
+ "cost": 0.180988,
+ "usage": {
+  "prompt_tokens": 10947,
+  "completion_tokens": 6860,
+  "total_tokens": 17807,
+  "cost": 0.180988,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.180988,
+   "upstream_inference_prompt_cost": 0.043788,
+   "upstream_inference_completions_cost": 0.1372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "נון וויל איך בס\"ד אן",
+   "en": "Now, with the help of Heaven, I will begin the seventh book, which is mixed in part with more⚠1 sorrow, in part with pleasure, according to human nature, as is the way of the world, and begin again where I left off. Herewith I will begin my seventh book; may God grant that I do not live to see any more grief from my dear children, so that in the time of my old age I may see and hear every contentment and their well-being."
+  },
+  {
+   "start": "נון למעלה גידאכט וויא איך",
+   "en": "Now I have mentioned above how I took an eternal farewell of my son Reb Zanvil, peace be upon him—may God have mercy, that such a fine young man is already chewing the black earth! I had not been here in Metz two years when, for our many sins, I received the evil tidings that he had blessed the temporal world and gone into eternity. What grief and heartbreak that was to me is known to the Omnipresent, blessed be He—to lose such a dear son in such young years! Now what shall I do, or lament or say much?"
+  },
+  {
+   "start": "ניט לנג נאך זיין אפ",
+   "en": "Not long after his passing, his wife came to childbed and had a daughter, who, thank God, is a fresh and healthy and beautiful child, may God protect her; may the Holy One, blessed be He, grant that we on both sides may live to see much joy from her. She must now be about thirteen years old; she is said to be a very fine girl, and is with her grandfather, the parnas and leader Reb Moshe Bamberg. My daughter-in-law, the wife of Reb Zanvil, peace be upon him, took another husband, but did not have him long; he died too. Thus that good young woman has also, poor thing, spent her youth miserably until now. What shall one say? \"Who will say: What are You doing?\" [Job 9:12; Eccl 8:4]. I do not wish to think any more about it, for it is too much heartbreak for me."
+  },
+  {
+   "start": "נון בין איך כאן לערך",
+   "en": "Now I had been here about a year and thought that I would now be able to live contently, as indeed it somewhat seemed to the eye. If my husband, of blessed memory, had been able to hold out for another two years, he, peace be upon him, could well have pulled himself through; for two years after he, peace be upon him, had to give all that he had to his creditors, there was such trade in France that the whole community became rich. And he was a deeply wise man, and was a great businessman, and was very well liked among Jews and non-Jews; but the Omnipresent, blessed be He, did not wish it so, and his creditors pressed him very hard, so that he, peace be upon him, had to step aside and leave all that he had behind to them, although they did not get half of what he owed them."
+  },
+  {
+   "start": "דען נאך זיא זער מיטב",
+   "en": "Nevertheless they dealt very kindly with him. Although I held out with him for my ketubah, I saw for myself that there was nothing to be gotten. He, peace be upon him, had in his hands all the money of my daughter Miryam, may she live; that, however, I got from him in other notes upon Jews, but how bitter and hard that was for me, the Holy One, blessed be He, knows. My son Natan Segal also had to have some thousands of Reichstaler, which I likewise saw to getting; and on account of this I did not think of my ketubah, and took everything in good part that the Holy One, blessed be He, sent me, and did just like the eagle that took its children upon its wings and said, \"It is better that they shoot me than my children.\""
+  },
+  {
+   "start": "וואש האב איך מיך גיניט",
+   "en": "What did I go through! My husband, peace be upon him, had to hide himself; then the creditors became aware of it and sent three bailiffs to his house, who made an inventory and wrote down the nail on the wall, and sealed everything up, so that he did not leave me food for a single meal. I lay with my maid in the main room, and the three bailiffs lay in there too, and they were the masters; no one was allowed to go out or in. If I wanted to go out once during the day, they searched me to see whether I had anything on me. Thus I lived for some three weeks in that miserable state."
+  },
+  {
+   "start": "ענטליך האט בעלי זצ\"ל איין",
+   "en": "At last my husband, the memory of the righteous be for a blessing, made a settlement with his creditors, and they wrote down all that he had and left the same in his hands so that he should hold a public sale. There was not a pewter spoon in his house—everything was written down, so that he could conceal nothing, nor did he desire to conceal anything, for he thanked God that he came away with his life. His creditors saw that he gave them everything that he had, and they themselves had pity on him; for he could not give half of what he had agreed upon with them, yet they were peaceable with him and did not press him harshly. They could well have had him arrested, but they saw that he was an honest man and that he gave away to them whatever he had, and nothing was left over."
+  },
+  {
+   "start": "ער איזט גאר איין וואקריר",
+   "en": "He was a very fine man, and in his prosperity was loved and feared by all, and was parnas and intercessor in the holy community of Metz for about thirty years, and conducted everything very finely, so that he had great favour with Jews and non-Jews. But when misfortune, for our many sins, struck him, things went very miserably for us, so that we truly often had no bread in the house, as there was such great dearth here a few years ago. I still had a little money of my own, and at times I laid out what was needed for the house; as soon as he got money, he gave it back to me."
+  },
+  {
+   "start": "חתני הקצין פ\"ו משה קרומבאך",
+   "en": "My son-in-law, the notable, parnas and leader Moshe Krumbach, did much good to him, although he came out short by him more than two thousand Reichstaler. The Holy One, blessed be He, has let my son-in-law, may he live, enjoy the reward of it too, so that he, thank God, has truly become the greatest rich man in the community, and is an upright man and has been given a new heart, so that he does much good to relatives, both on his side and on the side of my daughter Ester, may she live; and his house is open wide to the poor, and at present he is parnas. All distinguished guests from the four corners of the world are all guests at his house, and he shows courtesy and honour to everyone, as does likewise his wife, my daughter Ester, may she live, as well; in short, both have good hearts, and a great deal of good is done out of their house. May the Holy One, blessed be He, repay their reward, and keep them with their little children in health until a hundred years in wealth and honour."
+  },
+  {
+   "start": "לערך תע\"ב ר\"ח סיון איזט",
+   "en": "Around the New Moon of Sivan 472 [June 1712], my son Eliyah, may he live, became a bridegroom, under a good star. The wedding is set for Sivan 476 [May/June 1716], may it come upon us for good, since bridegroom and bride are both still young in years; may the Lord lengthen their days and their years. Together with gifts they bring together no more than about thirty thousand Reichstaler; may the Omnipresent, blessed be He, grant them good fortune and blessing."
+  },
+  {
+   "start": "נון ווידר מבעלי זצ\"ל צו",
+   "en": "Now to write again of my husband, the memory of the righteous be for a blessing, who could not adjust himself very well in his distress; for his children at that time were not yet in a position to help their father fully, yet they did what they could. The son of my husband, of blessed memory, by name our master and teacher Rabbi Shmuel—a great scholar and a great person in every matter, and a deeply wise man—had been for a long time in Poland and studied until he received the title Morenu. And when he came back from Poland, at that time I was not yet in the holy community of Metz, but only came here some years later, and I found our master and teacher Rabbi Shmuel here in his own house."
+  },
+  {
+   "start": "בעלי זצ\"ל וויא אך הקצי'",
+   "en": "My husband, the memory of the righteous be for a blessing, as well as the notable, the pious parnas and leader our teacher Rabbi Avraham Krumbach, the father-in-law of the aforesaid Rabbi Shmuel, did great favours for him so that he was able to continue his study, and also helped him along so far, and both aforesaid parents used a bit of their authority, that my stepson our master and teacher Rabbi Shmuel Segal was accepted as head of the rabbinical court in Alsace, which office he conducted very finely according to his wisdom, and he was also very much loved by all people. But \"the handful does not satisfy the lion\" [b.Ber 3b], so that his allowance could not suffice for what he needed in his house; for the head of the court our master and teacher Rabbi Shmuel Segal and his wife, the rebbetzin Mistress Knendle,⚠2 may she live, were both from great houses, who conducted themselves very splendidly and did a great deal of good. They would gladly have remained in that station too, but the rabbinate could not bear the expense of it."
+  },
+  {
+   "start": "אלזו אב\"ד מ\"ש זיך אנגשירט",
+   "en": "So the head of the court, our teacher Rabbi Shmuel, entered into business with the Duke of Lorraine, who at that time held his court in Lunéville; for at that time the war began between the King of France, may his majesty be exalted, and the Emperor, may his majesty be exalted, with his allies, whom it is not necessary to name by their names, for it is known to all who they were. At that time the head of the court, our master and teacher Rabbi Shmuel, took on the mint from the aforesaid Duke, may his majesty be exalted, which for the needs of the said business required a great capital of money, which the head of the court Rabbi Shmuel Segal could not do alone."
+  },
+  {
+   "start": "איין חצי שנה דער פאר",
+   "en": "Half a year before our teacher Rabbi Shmuel took on the mint, he had started a shop, which also had to have a great capital for it, for the Duke and the whole court bought everything from him; for he had great favour with the Duke, may his majesty be exalted, and with all the councillors, as indeed he truly is such a person \"who found favour in the eyes of God and man\" [Prov 3:4]. But the aforesaid our teacher Rabbi Shmuel could not run the shop alone either, as it ought to be; so he took to join him his two brothers-in-law who lived here in Metz: by name Reb Yishai Willstadt, who was a prominent householder, who had the sister of our teacher Rabbi Shmuel Segal as wife; the other is called Yakov Krumbach—the wife of our teacher Rabbi Shmuel is the sister of the aforesaid Yakov; he too is a great and fine man, and is the brother of my son-in-law the parnas and leader Moshe Krumbach."
+  },
+  {
+   "start": "דיא ג' אנשים הנ״ל האבין",
+   "en": "The three aforesaid men had their three stately houses in the Jews' street, and left them standing and moved to Lunéville, and made a partnership with our teacher Rabbi Shmuel Segal. They had great pieces of merchandise in their shop, which sold well, and had other business, so that they were very well settled there. After this the aforesaid Rabbi Shmuel obtained the mint, on which to be sure there was not such great profit, except that the quantity made up for it, so that there was a fine profit on it."
+  },
+  {
+   "start": "באותו פעם אליש זיא המו\"מ",
+   "en": "At that time, when they took on the business of the mint, our teacher Rabbi Shmuel Segal wrote of it to his father, the memory of the righteous be for a blessing. But the business did not please my husband, the memory of the righteous be for a blessing, for he, peace be upon him, was a deeply wise man and knew the nature of the business, that this could not well turn out for good, and especially that the King of France, may his majesty be exalted, could not well tolerate it; for Metz here is close by Lunéville, and is no more than one day's journey from there, and all the coin must all be spent here. Thus my husband, the memory of the righteous be for a blessing, considered everything like an old, experienced businessman, and set all this before his son our teacher Rabbi Shmuel in writing in every aspect—what sort of capital of money belonged to it, and what could arise from it."
+  },
+  {
+   "start": "אביר אלי דרייא הנ\"ל יונגי",
+   "en": "But all three aforesaid were young people who were very eager for the business, and finally concluded an agreement with the Duke, may his majesty be exalted, to deliver a vast sum of silver and to have the payment from the mint in various coins. All this wentfortunately for some time; but, as will follow further, for some of them it did not turn out well, though for the aforesaid our teacher Rabbi Shmuel it was his fortune,⚠3 as will follow."
+  },
+  {
+   "start": "איין חצי שנה נאך דעם",
+   "en": "Half a year after the three partners had been carrying on their business with merchandise and other business with bills of exchange or otherwise, as is the custom of Jews, there lived here a householder by name Reb Moshe Rothschild. He too was a man of great wealth, and had traded for several years into Lorraine, so that he was very well known there among powerful men and merchants. And because he heard how they were doing such good business, he also settled there with his son, who was the son-in-law of our teacher Rabbi Shmuel Segal, and arranged it through the councillors with the Duke, may his majesty be exalted, and also settled down to live not far from Lunéville; and he too was very influential with the Duke, may his majesty be exalted, and the councillors. Now, to be brief, the aforesaid Reb Moshe also entered into the enterprise and delivered silver to the mint, which in all lasted for some time, and they were content with their business."
+  },
+  {
+   "start": "מהור\"ר שמואל סג\"ל אך אביו",
+   "en": "Our master and teacher Rabbi Shmuel Segal also did much good to his father, my husband, the memory of the righteous be for a blessing, in every thing, so that he had no lack. They sent the money from there to here; at times it was seized and gotten back, at times not gotten back either. Meanwhile my husband, the memory of the righteous be for a blessing, was always in anxiety, for he saw that great responsibility and danger were in it; and although he wrote several times about it to his son Rabbi Shmuel, it could help nothing, for things that have been done cannot be changed."
+  },
+  {
+   "start": "וויא נון דיא מלחמה איזט",
+   "en": "Now as the war went on fiercely between the King of France, may his majesty be exalted, and the Emperor, a prohibition was issued by the King, may his majesty be exalted, against bringing any Lorraine money into or out of France. In addition, the King, may his majesty be exalted, had a letter written here through his chief minister to the Lord Intendant here, that he should send to the community leaders and have the letter read out to the community leaders, may they live, in which were set down and named the five Jewish partners who had lived here and had moved from here to Lorraine: if they wished to remain there in Lorraine, well and good, then they should not set foot in all of France all the days of their lives, under various bans; and thus they had the choice whether they wished to come back here to Metz to live or to remain in Lorraine, upon which they should have some months' time to consider."
+  },
+  {
+   "start": "וויא נון זאלכיש דען זעמפטליכי",
+   "en": "When this was now made known to all the partners, they were greatly frightened by it, for they did not know what choice they should make, since each of them had stately houses standing here, and they also did not gladly wish to leave their right of residence behind; besides, they had bound themselves very strongly to the Duke, may his majesty be exalted, for the business with the mint, under a great penalty, so that they were in a very bad way. The King, may his majesty be exalted, had also written that if the aforesaid Jews wished to remain in Lorraine, the community leaders, may their Rock and Redeemer protect them, should write in their record books that they should no longer have any right of residence in Metz; in short, they were in a very bad way."
+  },
+  {
+   "start": "ענטליך הזמן מתקרב ובא דאז",
+   "en": "At last the time drew near and came that they had to give their answer. So, to be brief, Reb Yishai Willstadt was the first to take the choice of coming here, and Yakov Krumbach did likewise. I do not know how they fared with the Duke, may his majesty be exalted. What merchandise they had in their shops they divided together, and came here with wife and children and all that was theirs, and each betook himself back into his house. But our teacher Rabbi Shmuel and Reb Moshe Rothschild and his son resolved to remain there, which grieved my husband, the memory of the righteous be for a blessing, sorely, and he took it very much to heart, so that he could not bear the grief and fear."
+  },
+  {
+   "start": "דען ער אהן דעסין איין",
+   "en": "For even without this he was a weak man and was very sorely plagued with the sickness of gout, and this coming upon him on top of it cast him down completely. Although his son Rabbi Shmuel Segal let him suffer no lack, and sent him all that was needed, and gave orders to his correspondents that my husband, the memory of the righteous be for a blessing, should be given whatever he asked for, nothing availed. Rabbi Shmuel Segal also sent an expert physician to his father to give him some remedies, and he also stayed with him for several days and used some remedies, but said at once that he was a dying man; which indeed proved true, as the Holy One, blessed be He, took him to Himself into eternity. And surely he is a son of the World to Come, since for a long time, for many years, he was parnas, and the community was very well satisfied with him, and he truly risked his life, of which there would be much to write, but I find it not necessary. He went to his rest and left me sitting in distress and sorrow. I got little money for my ketubah, not a third of what was due me; nevertheless, what is one to do? I left everything to the Omnipresent, blessed be He."
+  },
+  {
+   "start": "באותו פעם בין איך נאך",
+   "en": "At that time I was still in the house of Reb Yishai⚠4 Willstadt, which house had belonged to my husband, the memory of the righteous be for a blessing, and I thought that I could remain in his house as long as I lived, which Reb Yishai had also promised me. But when my husband, the memory of the righteous be for a blessing, died, and Reb Yishai came here with his wife and children as well as furniture, I had to leave his house at once and did not know where I should go. With my son-in-law, the parnas and leader Moshe Krumbach, I could not stay either, since he had not yet built, as he has now done with the help of Heaven; so I was in a bad way."
+  },
+  {
+   "start": "ענטליך בעל בית בשמו יעקב",
+   "en": "At last a householder by name Yakov Marburg had a little chamber built for me, in which I had no stove or chimney, except however that I might cook in his kitchen and also stay in his winter room; but when I wanted to go to bed or otherwise go into my chamber, I had to climb up twenty-two steps, which came very hard to me, so that most of the time I was—may it not come upon you—unwell. My aforesaid son-in-law Moshe was with me and visited me in my sickness—this was around Tevet 475 [December 1714 / January 1715]—and said to me that I should come into his house; he would give me a room that was on the ground floor, so that I would not need to climb the high stairs."
+  },
+  {
+   "start": "אביר איך האבי מיך דעסין",
+   "en": "But I refused this too, as I had never gladly wished to stay with my children, for several reasons. But in the long run I could not stand it any longer: it was a year of very great dearth, and I had to keep a maid, and it cost money with the community; so that at last what I had long refused I accepted, and went to my son-in-law, the parnas and leader Moshe Krumbach. This was around Iyar 475 [May 1715], and I am writing this in Tammuz 475 [July 1715]. My son-in-law and my daughter, may he live and may she live, and the children, may God protect them, have been well pleased with me."
+  },
+  {
+   "start": "זאל איך נון שרייבין וויא",
+   "en": "Shall I now write how my son-in-law and my daughter, may he live and may she live, treat me? I cannot write enough of it; may the Omnipresent, blessed be He, repay it to them! They show me all the honour in the world in everything; the best out of the dish is set before me, more than I wish and desire for myself, and I fear that this may be deducted from my merits, if I have a tiny few, Heaven forbid! If I am not there at midday for the meal—since they eat precisely at twelve o'clock, and at that time Psalms are recited in the synagogue for the soul of his pious mother Yakht, peace be upon her, which has now gone on for a very long time, and perhaps will last until the coming of the Redeemer, and this lasts a whole hour—after this, when I come home from the synagogue, I find my meal: three or four courses of all delicacies, which truly is not my due; so that I often say to my daughter, may she live, \"Just leave a little bit standing for me,\" and my daughter, may she live, answers, \"I cook no more and no less on your account,\" which is the truth."
+  },
+  {
+   "start": "איך בין ווייט אין כמה",
+   "en": "I have been far and wide in several communities, but have not seen such a household kept: everything is given generously and with honour to everyone, to guests on meal-tickets as well as to quite respectable guests. May the Holy One, blessed be He and blessed be His Name, only preserve them in this, so that they may carry it on until a hundred years in health and peace, in wealth and honour!"
+  },
+  {
+   "start": "זאל איך פיל שרייבין וואז",
+   "en": "Shall I write much of what else goes on here, or whether the community conducts itself in the upright way? Then I cannot write otherwise than that when I came here it was a very fine community and very pious, and there was a fine council chamber of the community, and nothing but parnasim who were truly all elders, who truly adorned the council chamber; and at that time there was no one in the council chamber who had a wig on; and at that time nothing was known of going to law outside the Jews' street in non-Jewish courts. Even though at times there were some disputes, as for our many sins is the way among Jews, yet all of that was settled with the community leaders or rabbinical judges. Nor were they such great proud folk as at present, nor did they accustom themselves to such fine foods as at present; their children they held very strictly to study, and repeatedly⚠5"
+  },
+  {
+   "start": "דיא חשובשטי רבנים בייא מיין",
+   "en": "the most distinguished rabbis. In my time the head of the rabbinical court and head of the yeshiva has been the gaon, the pious one, our master and teacher Rabbi Gavriel, may the Merciful One protect and redeem him. Were I to write of his piety and righteousness, it would be too much for me; but since this is known to the world, it is not for me to write his praises, of which I could not describe the half or the tenth part,"
+  }
+ ],
+ "glosses": {
+  "309.4": "F reads: מיט ('with').",
+  "309.5": "See above, p. 292.",
+  "310.1": "Job 9:12; Eccl 8:4.",
+  "310.2": "überseit gehen = ins Jenseits gehen ('to go aside' = 'to pass into the hereafter').",
+  "311.1": "sauer und schwer ('bitter and hard').",
+  "311.2": "Gerichtsdiener ('court bailiffs').",
+  "311.3": "Inventur ('inventory').",
+  "311.4": "Accord ('settlement, composition with creditors').",
+  "311.5": "= Crida, Italian Grida ('public proclamation, bankruptcy sale').",
+  "311.6": "zinnerner Löffel ('pewter spoon').",
+  "312.1": "gefürchtet ('feared').",
+  "313.1": "F reads: תע\"ד ('[5]474').",
+  "313.2": "Morenu-Titel ('the rabbinic title Morenu').",
+  "313.3": "b. Berakhot 3b.",
+  "314.1": "engagirt ('engaged, entered into business').",
+  "314.2": "Leopold Joseph, Duke of Lorraine, father of Francis Stephen (husband of Maria Theresa) and of Charles of Lorraine.",
+  "314.3": "Lunéville.",
+  "314.4": "Alliirten ('allies').",
+  "314.5": "Prov 3:4.",
+  "314.6": "Compare my communication from the community book of Metz, Otzar ha-Sifrut III, Divrei ha-Yamim p. 6, where ר' ישי ו\"ש is the Isac Willstadt named here.",
+  "314.7": "Jakob Schwabe, known through his lawsuit against the community and rabbinate of Metz; see Cahen, REJ 8, 262–66. To the war loan of 1711 he paid, according to the community book of Metz (see REJ 19, 115), 650 livres, i.e. 1/154 of his fortune estimated at 100,000 livres.",
+  "315.1": "verlassen ('left').",
+  "315.2": "verconsumirt ('consumed, spent').",
+  "315.3": "Untergang? ('ruin, downfall?').",
+  "316.1": "To the war loan of 1711 (see above, p. 314 n. 7) he paid 156 livres on his fortune estimated at 24,000 livres.",
+  "316.2": "= בכל דבר ('in every thing').",
+  "317.1": "On Wednesday, 23 Sivan, i.e. 6 June 1714, he already signs as a member of the community of Metz; see Otzar ha-Sifrut III, Divrei ha-Yamim p. 6.",
+  "317.2": "und Furcht ('and fear').",
+  "318.1": "Podagra ('gout').",
+  "318.2": "Möbel ('furniture').",
+  "318.3": "Compare the document concerning the enlargement of his house, Otzar ha-Sifrut III, Divrei ha-Yamim p. 5 ff.",
+  "319.1": "Ofen ('stove').",
+  "319.2": "= Gott beschütze sie ('may God protect them').",
+  "319.3": "praecis ('precisely').",
+  "320.1": "continuirt = gedauert ('continued, lasted').",
+  "320.2": "Perrücke ('wig').",
+  "320.3": "Allusion to the lawsuit of Jacob Schwab.",
+  "320.4": "כמה פעמים = wiederholt ('repeatedly').",
+  "321.1": "ein Zehntel ('a tenth')."
+ },
+ "notes": {
+  "1": "מער: the printed text has מער ('more'); footnote 309.4 notes that MS F reads מיט ('with').",
+  "2": "וויא זונתי הרבני' מ' קנענדלי: printed וזונתו for וזוגתו ('and his wife').",
+  "3": "פירטון: footnote 315.3 queries 'Untergang?' ('downfall?'), but the word represents French fortune ('fortune, good fortune'), contrasting with 'for some of them it did not turn out well'.",
+  "4": "ר' ישו: so printed here (twice) for ר' ישי (Reb Yishai).",
+  "5": "אונ' כ\"פ דיא חשובשטי רבנים: the clause after כ\"פ (glossed כמה פעמים, 'repeatedly', in footnote 320.4) appears incomplete before the next sentence."
+ },
+ "raw_answer": ""
+}

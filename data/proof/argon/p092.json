@@ -1,0 +1,73 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 92,
+ "width": 2000,
+ "seconds": 22.1,
+ "cost": 0.020332,
+ "usage": {
+  "prompt_tokens": 2658,
+  "completion_tokens": 485,
+  "total_tokens": 3143,
+  "cost": 0.020332,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020332,
+   "upstream_inference_prompt_cost": 0.010632,
+   "upstream_inference_completions_cost": 0.0097
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "חברותה האבין עש ניהולט דאר בעלי זצ\"ל מיט זיין חברותה",
+   "fixed": "חברותה האבין עש גיהולט דאר בעלי זצ\"ל מיט זיין חברותה",
+   "conf": "high",
+   "why": "ניהולט -> גיהולט (ג not נ)"
+  },
+  {
+   "line": 7,
+   "ocr": "פעלר אליש איין יונג הירשכן הירומיר גישפרונגין, אלזו",
+   "fixed": "פעלד אליש איין יונג הירשכן הירומיר גישפרונגין, אלזו",
+   "conf": "high",
+   "why": "פעלר -> פעלד (ד not ר)"
+  },
+  {
+   "line": 9,
+   "ocr": "שטות ויערין איר זעכט יוא דאז מיין קינד ת\"ל פריש אונ'",
+   "fixed": "שטות ווערין איר זעכט יוא דאז מיין קינד ת\"ל פריש אונ'",
+   "conf": "high",
+   "why": "ויערין -> ווערין (וו not וי)"
+  },
+  {
+   "line": 21,
+   "ocr": "דאז קינד גערין אויף גיפרעסין דען גאר איין שין לייטיש)",
+   "fixed": "דאז קינד גערין אויף גיפרעסין דען גאר איין שין לייטיש1)",
+   "conf": "high",
+   "why": "missing footnote number 1 before )"
+  },
+  {
+   "line": 27,
+   "ocr": "קעגין, דער אן מיר אליש זיין און ווירדיגי מייט זוא פיל",
+   "fixed": "קענין, דער אן מיר אליש זיין און ווירדיגי מייט זוא פיל",
+   "conf": "high",
+   "why": "קעגין -> קענין (נ not ג)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) liebes."
+ ],
+ "raw_answer": ""
+}

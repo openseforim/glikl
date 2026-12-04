@@ -1,0 +1,91 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 159,
+ "width": 2000,
+ "seconds": 14.0,
+ "cost": 0.027736,
+ "usage": {
+  "prompt_tokens": 2664,
+  "completion_tokens": 854,
+  "total_tokens": 3518,
+  "cost": 0.027736,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.027736,
+   "upstream_inference_prompt_cost": 0.010656,
+   "upstream_inference_completions_cost": 0.01708
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "בת של הקצין ר' שמואל אופינהיים) אביר מה' יעכב הדבר",
+   "fixed": "בת של הקצין ר' שמואל אופינהיים1) אביר מה' יעכב הדבר",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 3,
+   "ocr": "נדוניות לק\"ק פרנקפורט אן גיסי החסיר מהור\"ר איציק סג\"ל",
+   "fixed": "נדוניות לק\"ק פרנקפורט אן גיסי החסיד מהור\"ר איציק סג\"ל",
+   "conf": "high",
+   "why": "החסיר -> החסיד (ד vs ר)"
+  },
+  {
+   "line": 5,
+   "ocr": "אבנים טובות ליגין גיהאט אונ' הקצין ר' שמואל הניל האט זולין",
+   "fixed": "אבנים טובות ליגין גיהאט אונ' הקצין ר' שמואל הנ\"ל האט זולין",
+   "conf": "high",
+   "why": "הניל -> הנ\"ל"
+  },
+  {
+   "line": 12,
+   "ocr": "איציק מק\"ק פרנקפורט דאז ער המעות לויט אקארט') ביקומן",
+   "fixed": "איציק מק\"ק פרנקפורט דאז ער המעות לויט אקארט4) ביקומן",
+   "conf": "high",
+   "why": "footnote number 4 read as '"
+  },
+  {
+   "line": 15,
+   "ocr": "לאזין זא זעסין מיר צווישן צווייא שטיל עם [.1 אים] דרעק אלזו",
+   "fixed": "לאזין זא זעסין מיר צווישן צווייא שטיל עם [l. אים] דרעק אלזו",
+   "conf": "high",
+   "why": "[.1 אים] -> [l. אים]"
+  },
+  {
+   "line": 18,
+   "ocr": "אלפים ר\"ט באנקי נעבין אלי אויז ריכטונג') אונ' מיר האבין",
+   "fixed": "אלפים ר\"ט באנקי נעבין אלי אויז ריכטונג5) אונ' מיר האבין",
+   "conf": "high",
+   "why": "footnote number 5 read as '"
+  },
+  {
+   "line": 24,
+   "ocr": "עקסקוזירט דאז מאחר ד\"\" יום ווער איבר זמן גיוועזין ער",
+   "fixed": "עקסקוזירט דאז מאחר ד\"י יום ווער איבר זמן גיוועזין ער",
+   "conf": "high",
+   "why": "ד\"\" -> ד\"י"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Samuel Oppenheimer in Wien s. Kaufmann, Samson Wertheimer 3 n. 1.",
+  "2) = לקהל ורנקפורט",
+  "3) gedrängt (מֵצַר)",
+  "4) laut Accord",
+  "5) Ausstattung."
+ ],
+ "raw_answer": ""
+}

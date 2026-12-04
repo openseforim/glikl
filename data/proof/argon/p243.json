@@ -1,0 +1,89 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 243,
+ "width": 2000,
+ "seconds": 15.6,
+ "cost": 0.024856,
+ "usage": {
+  "prompt_tokens": 2639,
+  "completion_tokens": 715,
+  "total_tokens": 3354,
+  "cost": 0.024856,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024856,
+   "upstream_inference_prompt_cost": 0.010556,
+   "upstream_inference_completions_cost": 0.0143
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "ח\"ו אביר המקום ביה דער אונש ניט לנג אין אונזרי צרות",
+   "fixed": "ח\"ו אביר המקום ב\"ה דער אונש ניט לנג אין אונזרי צרות",
+   "conf": "high",
+   "why": "ב\"ה not ביה"
+  },
+  {
+   "line": 5,
+   "ocr": "פאר לאגגיט האבין אביר עין בוכה והלב שמח, זיא האבין",
+   "fixed": "פאר לאנגיט האבין אביר עין בוכה והלב שמח, זיא האבין",
+   "conf": "high",
+   "why": "לאנגיט not לאגגיט (נ not ג)"
+  },
+  {
+   "line": 6,
+   "ocr": "גיוויינט דאז זיא דען פרומין יונגין מאן מן ד\"ר שני' לערך",
+   "fixed": "גיוויינט דאז זיא דען פרומין יונגין מאן מן כ\"ד שני' לערך",
+   "conf": "high",
+   "why": "כ\"ד not ד\"ר"
+  },
+  {
+   "line": 7,
+   "ocr": "זוא אילינדיקליך ניפונדין אונ' ווידר משמח גיוועזין דאז דיא",
+   "fixed": "זוא אילינדיקליך גיפונדין אונ' ווידר משמח גיוועזין דאז דיא",
+   "conf": "high",
+   "why": "גיפונדין not ניפונדין"
+  },
+  {
+   "line": 15,
+   "ocr": "בארשוין) איזט ניט בישרייבליך אפשר מאה אלפי' מענשין",
+   "fixed": "בארשוין2) איזט ניט בישרייבליך אפשר מאה אלפי' מענשין",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 18,
+   "ocr": "האט איזט דאך בזמן חזה אליש שטיל גיוועזין אונ' איין",
+   "fixed": "האט איזט דאך בזמן הזה אליש שטיל גיוועזין אונ' איין",
+   "conf": "high",
+   "why": "הזה not חזה"
+  },
+  {
+   "line": 27,
+   "ocr": "הי\"ד ניהאט אונ' וואש נאך [איזט] פאר האנדין גיוועזין ווידר",
+   "fixed": "הי\"ד גיהאט אונ' וואש נאך [איזט] פאר האנדין גיוועזין ווידר",
+   "conf": "high",
+   "why": "גיהאט not ניהאט"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Attestatum",
+  "2) Handwerksburschen",
+  "3) gewiesen."
+ ],
+ "raw_answer": ""
+}

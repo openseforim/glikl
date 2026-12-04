@@ -1,0 +1,66 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 165,
+ "width": 2000,
+ "seconds": 13.0,
+ "cost": 0.018356,
+ "usage": {
+  "prompt_tokens": 2654,
+  "completion_tokens": 387,
+  "total_tokens": 3041,
+  "cost": 0.018356,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018356,
+   "upstream_inference_prompt_cost": 0.010616,
+   "upstream_inference_completions_cost": 0.00774
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "מוזין דען עד אלי יריד לשם גיוועזן ער איזט ע\"ה אן יו' ה'",
+   "fixed": "מוזין דען ער אלי יריד לשם גיוועזן ער איזט ע\"ה אן יו' ה'",
+   "conf": "high",
+   "why": "ער not עד"
+  },
+  {
+   "line": 6,
+   "ocr": "גימיט, איאיר ער איזט הין וועק גיצאנין האבי איך יששכר",
+   "fixed": "גימיט, איאיר ער איזט הין וועק גיצאגין האבי איך יששכר",
+   "conf": "high",
+   "why": "גיצאגין not גיצאנין"
+  },
+  {
+   "line": 19,
+   "ocr": "גיזאגט וויל ניט מער דראן גידענקין וויא וואול מיר פון דיא",
+   "fixed": "גיזאגט וויל ניט מער דראן גידענקין וויא וואול מיר פון ריא",
+   "conf": "high",
+   "why": "print has ריא (with resh)"
+  },
+  {
+   "line": 25,
+   "ocr": "מחארבורג אפ פארט אונ' האט מיר מהארבורג גישריבן איין",
+   "fixed": "מהארבורג אפ פארט אונ' האט מיר מהארבורג גישריבן איין",
+   "conf": "high",
+   "why": "מהארבורג not מחארבורג"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) seine Unterschrift verläugnet."
+ ],
+ "raw_answer": ""
+}

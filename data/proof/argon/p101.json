@@ -1,0 +1,66 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 101,
+ "width": 2000,
+ "seconds": 11.5,
+ "cost": 0.019592,
+ "usage": {
+  "prompt_tokens": 2698,
+  "completion_tokens": 440,
+  "total_tokens": 3138,
+  "cost": 0.019592,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019592,
+   "upstream_inference_prompt_cost": 0.010792,
+   "upstream_inference_completions_cost": 0.0088
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "זצ\"ל איין ב\"ב גשיקט האט ניהיישן יאקב ע\"ה איזט נאר איין",
+   "fixed": "זצ\"ל איין ב\"ב גשיקט האט גיהיישן יאקב ע\"ה איזט גאר איין",
+   "conf": "high",
+   "why": "ניהיישן -> גיהיישן, נאר -> גאר"
+  },
+  {
+   "line": 2,
+   "ocr": "ניטרייאר מאן גיוועזין אביר דען חסרון גיהאט דאז ער גערין",
+   "fixed": "גיטרייאר מאן גיוועזין אביר דען חסרון גיהאט דאז ער גערין",
+   "conf": "high",
+   "why": "ניטרייאר -> גיטרייאר"
+  },
+  {
+   "line": 11,
+   "ocr": "יאקב דאר גיפונדין, נון איזט ער תכף נאך דען שליח גאננין",
+   "fixed": "יאקב דאר גיפונדין, נון איזט ער תכף נאך דען שליח גאנגין",
+   "conf": "high",
+   "why": "גאננין -> גאנגין"
+  },
+  {
+   "line": 23,
+   "ocr": "אונ' מיין קינדיר גב\"ז1) גם מייט ומשרת אונ' מיין גשיקטר שליח",
+   "fixed": "אונ' מיין קינדיר גב\"ז1) גם מייט ומשרת אונ' מיין גשיקטיר שליח",
+   "conf": "high",
+   "why": "גשיקטר -> גשיקטיר"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Gott beschütze sie."
+ ],
+ "raw_answer": ""
+}

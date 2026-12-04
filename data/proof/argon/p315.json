@@ -1,0 +1,68 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 315,
+ "width": 2000,
+ "seconds": 20.3,
+ "cost": 0.018996,
+ "usage": {
+  "prompt_tokens": 2644,
+  "completion_tokens": 421,
+  "total_tokens": 3065,
+  "cost": 0.018996,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018996,
+   "upstream_inference_prompt_cost": 0.010576,
+   "upstream_inference_completions_cost": 0.00842
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "גיהאט אונ' זעלבי שטין גילאזט) אונ' תוך ליניוויל גיצאגין אונ'",
+   "fixed": "גיהאט אונ' זעלבי שטין גילאזט1) אונ' תוך ליניוויל גיצאגין אונ'",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 15,
+   "ocr": "טון ובפרט המלך צרפות יר\"ה זעלבי ניט וואיל ליידין קאן",
+   "fixed": "טון ובפרט המלך צרפות יר\"ה זעלבי ניט וואול ליידין קאן",
+   "conf": "high",
+   "why": "וואול not וואיל (ו not י)"
+  },
+  {
+   "line": 16,
+   "ocr": "דעז כאן מיץ איזט דיכט אן ליניוויל אונ' ניט מער אלש א'",
+   "fixed": "דען כאן מיץ איזט דיכט אן ליניוויל אונ' ניט מער אלש א'",
+   "conf": "high",
+   "why": "דען not דעז (ן not ז)"
+  },
+  {
+   "line": 18,
+   "ocr": "קונסימירט') ווערין אלזו בעלי זצ\"ל אליש ביטראכט אליש וויא",
+   "fixed": "קונסימירט2) ווערין אלזו בעלי זצ\"ל אליש ביטראכט אליש וויא",
+   "conf": "high",
+   "why": "footnote number 2) not ')"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) verlassen",
+  "2) verconsumirt",
+  "3) Untergang?"
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 93,
+ "width": 2000,
+ "seconds": 15.9,
+ "cost": 0.024184,
+ "usage": {
+  "prompt_tokens": 2701,
+  "completion_tokens": 669,
+  "total_tokens": 3370,
+  "cost": 0.024184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024184,
+   "upstream_inference_prompt_cost": 0.010804,
+   "upstream_inference_completions_cost": 0.01338
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "דער גרוישי גינעדיני גאט צו שיקט שפיר אונ' זיך1) איך דאך",
+   "fixed": "דער גרוישי גינעדיגי גאט צו שיקט שפיר אונ' זיך1) איך דאך",
+   "conf": "high",
+   "why": "גינעדיני -> גינעדיגי (ג not נ)"
+  },
+  {
+   "line": 3,
+   "ocr": "זייני גרושי גנאד אונ' בארימהערציקייט בייא איזט) איך וויל",
+   "fixed": "זייני גרושי גנאד אונ' בארימהערציקייט בייא איזט2) איך וויל",
+   "conf": "high",
+   "why": "איזט) -> איזט2) (missing footnote number 2)"
+  },
+  {
+   "line": 12,
+   "ocr": "גרעכטי גאט מיט איין מאלט פון אונש גינומין אונ' אונש",
+   "fixed": "גרעכטי גאט מיט איין מאלי פון אונש גינומין אונ' אונש",
+   "conf": "high",
+   "why": "מאלט -> מאלי (י not ט)"
+  },
+  {
+   "line": 14,
+   "ocr": "אונ' איביג זייא גידאנקט דער גרושי גאט וויל8) עש דאר בייא",
+   "fixed": "אונ' איביג זייא גידאנקט דער גרושי גאט וויל3) עש דאר בייא",
+   "conf": "high",
+   "why": "וויל8) -> וויל3) (footnote number 3 not 8)"
+  },
+  {
+   "line": 20,
+   "ocr": "איך בפינדי מיך זינדיגרין אונווערדינ גינונגין חסד פון אונזרין",
+   "fixed": "איך בפינדי מיך זינדיגרין אונווערדיג גינונגין חסד פון אונזרין",
+   "conf": "high",
+   "why": "אונווערדינ -> אונווערדיג (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) spür' und sehe",
+  "2) dabei ist",
+  "3) = wolle."
+ ],
+ "raw_answer": ""
+}

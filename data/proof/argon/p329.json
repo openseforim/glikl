@@ -1,0 +1,70 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 329,
+ "width": 2000,
+ "seconds": 23.6,
+ "cost": 0.019232,
+ "usage": {
+  "prompt_tokens": 2548,
+  "completion_tokens": 452,
+  "total_tokens": 3000,
+  "cost": 0.019232,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019232,
+   "upstream_inference_prompt_cost": 0.010192,
+   "upstream_inference_completions_cost": 0.00904
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 13,
+   "ocr": "שכך עלתה בימינו לשמוע אוזן דאבה נפשינו) שיקוים בנו",
+   "fixed": "שכך עלתה בימינו לשמוע אוזן דאבה נפשינו1) שיקוים בנו",
+   "conf": "high",
+   "why": "missing footnote number 1 before )"
+  },
+  {
+   "line": 14,
+   "ocr": "הפסוק?) והבאתי מורך בלבבם ורדף אתכם קול עלה נדף",
+   "fixed": "הפסוק2) והבאתי מורך בלבבם ורדף אתכם קול עלה נדף",
+   "conf": "high",
+   "why": "footnote number 2 read as ?"
+  },
+  {
+   "line": 21,
+   "ocr": "לסביבותינוי) וכאלו נחדב המקדש בימינו, ועל הריגת עניות",
+   "fixed": "לסביבותינו4) וכאלו נחרב המקדש בימינו, ועל הריגת עניות",
+   "conf": "high",
+   "why": "footnote number 4 read as י; נחרב (ר not ד)"
+  },
+  {
+   "line": 27,
+   "ocr": "כל אחד ואחד לפשפש במעשיו איש כדרכם וכפרי מעלילותם')",
+   "fixed": "כל אחד ואחד לפשפש במעשיו איש כדרכם וכפרי מעלילותם5)",
+   "conf": "high",
+   "why": "footnote number 5 read as '"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Aus dem Mussaf des Versöhnungstages",
+  "2) 3. Mos. 26, 36",
+  "3) Jes. 1, 12",
+  "4) Ps. 79, 4",
+  "5) Jer. 32, 19."
+ ],
+ "raw_answer": ""
+}

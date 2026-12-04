@@ -1,0 +1,92 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 82,
+ "width": 2000,
+ "seconds": 23.3,
+ "cost": 0.029836,
+ "usage": {
+  "prompt_tokens": 2559,
+  "completion_tokens": 980,
+  "total_tokens": 3539,
+  "cost": 0.029836,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029836,
+   "upstream_inference_prompt_cost": 0.010236,
+   "upstream_inference_completions_cost": 0.0196
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "הויף אונ' אליש גיהויפט) דאז זיא אלי יום זולין ערליזט ווערדין,",
+   "fixed": "הויף אונ' אליש גיהויפט2) דאז זיא אלי יום זולין ערליזט ווערדין,",
+   "conf": "high",
+   "why": "גיהויפט) -> גיהויפט2) (missing footnote number 2)"
+  },
+  {
+   "line": 7,
+   "ocr": "אליר הנט ליינין צייק נשיקט אונ' דרין איזט גיוועזין פון אליר",
+   "fixed": "אליר הנט ליינין צייק גשיקט אונ' דרין איזט גיוועזין פון אליר",
+   "conf": "high",
+   "why": "נשיקט -> גשיקט (ג not נ)"
+  },
+  {
+   "line": 8,
+   "ocr": "הנט עסין שפייז כגון ערביזין [בונין] דערפלייש) אונ' זונשטין",
+   "fixed": "הנט עסין שפייז כגון ערביזין [בונין] דערפלייש3) אונ' זונשטין",
+   "conf": "high",
+   "why": "דערפלייש) -> דערפלייש3) (missing footnote number 3)"
+  },
+  {
+   "line": 9,
+   "ocr": "אנדרי גראמפילשפייז פון קוועטשיך שניץ) אליש זוא וואש",
+   "fixed": "אנדרי גראמפילשפייז פון קוועטשיך שניץ4) אליש זוא וואש",
+   "conf": "high",
+   "why": "שניץ) -> שניץ4) (missing footnote number 4)"
+  },
+  {
+   "line": 15,
+   "ocr": "מאכין אונ' וואש עסין שפייז איזט הרויז נעמין, דאש דאש",
+   "fixed": "מאכין אונ' וואש עסין שפייז איזט הרויז נעמין, דאש ראש",
+   "conf": "high",
+   "why": "second דאש -> ראש (printed with ר)"
+  },
+  {
+   "line": 16,
+   "ocr": "ליינין ניצייק ניט מכולה ווערט אלז עש וואול ג' שני",
+   "fixed": "ליינין גיצייק ניט מכולה ווערט אלז עש וואול ג' שני",
+   "conf": "high",
+   "why": "ניצייק -> גיצייק (ג not נ)"
+  },
+  {
+   "line": 24,
+   "ocr": "קנאה דיא שנאות חנם דיא מנקין אונש') איזט דאז קאן קיין",
+   "fixed": "קנאה דיא שנאות חנם דיא מנקין אונש6) איזט דאז קאן קיין",
+   "conf": "high",
+   "why": "אונש') -> אונש6) (footnote number 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Vgl. Schudt II, 41, נחלת שבעה II RGA. 81, Kaufmann a. a. O. 93.",
+  "2) gehofft",
+  "3) Erbsen, Dörrfleisch",
+  "4) Grämpel [= Kram] — Speise von Quetschich, d. h. wohl Pflaumenmus und Schnitz = geschnittenem Backobst",
+  "5) wahren = halten",
+  "6) unter uns."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,82 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 196,
+ "width": 2000,
+ "seconds": 24.1,
+ "cost": 0.022044,
+ "usage": {
+  "prompt_tokens": 2651,
+  "completion_tokens": 572,
+  "total_tokens": 3223,
+  "cost": 0.022044,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022044,
+   "upstream_inference_prompt_cost": 0.010604,
+   "upstream_inference_completions_cost": 0.01144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "זינט אודיר שנט ביקומין אליש זאנין האט אליש ניקש מיגין",
+   "fixed": "זינט אודיר שנט ביקומין אליש זאגין האט אליש ניקש מיגין",
+   "conf": "high",
+   "why": "זאגין (ג not נ)"
+  },
+  {
+   "line": 9,
+   "ocr": "צו זעהנדיגיר צייט) ערגיר גיווארין אלזו איזט עש טאג גיווארין",
+   "fixed": "צו זעהנדיגיר צייט1) ערגיר גיווארין אלזו איזט עש טאג גיווארין",
+   "conf": "high",
+   "why": "missing footnote number 1)"
+  },
+  {
+   "line": 13,
+   "ocr": "רופין לאזין אברהם לאפיס) דאז איזט איין ספרדיא איין",
+   "fixed": "רופין לאזין אברהם לאפיס2) דאז איזט איין ספרדיא איין",
+   "conf": "high",
+   "why": "missing footnote number 2)"
+  },
+  {
+   "line": 18,
+   "ocr": "כמה מאות גיהאבט אונ' איגין גיהאלפין דיזוש איזט גיוועזין",
+   "fixed": "כמה מאות גיהאבט אונ' אינין גיהאלפין דיזוש איזט גיוועזין",
+   "conf": "high",
+   "why": "אינין (נ not ג)"
+  },
+  {
+   "line": 24,
+   "ocr": "שניידיר הולין דער איין נרושיר אומן איזט אלזו איזט דער",
+   "fixed": "שניידיר הולין דער איין גרושיר אומן איזט אלזו איזט דער",
+   "conf": "high",
+   "why": "גרושיר (ג not נ)"
+  },
+  {
+   "line": 28,
+   "ocr": "אונ' ב' דאקטורים הולין לאזין אלזו איזט דער בייא ניוועזין",
+   "fixed": "אונ' ב' דאקטורים הולין לאזין אלזו איזט דער בייא גיוועזין",
+   "conf": "high",
+   "why": "גיוועזין (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = zusehends",
+  "2) Lopez",
+  "3) Barbier = Chirurg."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,76 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 221,
+ "width": 2000,
+ "seconds": 23.3,
+ "cost": 0.020868,
+ "usage": {
+  "prompt_tokens": 2622,
+  "completion_tokens": 519,
+  "total_tokens": 3141,
+  "cost": 0.020868,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020868,
+   "upstream_inference_prompt_cost": 0.010488,
+   "upstream_inference_completions_cost": 0.01038
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "1",
+   "fixed": "",
+   "conf": "high",
+   "why": "spurious line from page number"
+  },
+  {
+   "line": 2,
+   "ocr": "כנל איך ויל שנם כאביק דאו דיא הסחורית נעמק ואלין",
+   "fixed": "כנ\"ל איך וויל שונט מאכין דאז זיא הסחורות נעמין זאלין",
+   "conf": "high",
+   "why": "כנ\"ל, וויל, שונט, מאכין, דאז זיא, הסחורות, נעמין, זאלין"
+  },
+  {
+   "line": 3,
+   "ocr": "ווען עש מיך אך מעות מכיסי קאשטין זעלטיט'), נון האב איך",
+   "fixed": "ווען עש מיך אך מעות מכיסי קאשטין זעלטיט1), נון האב איך",
+   "conf": "high",
+   "why": "footnote 1) instead of ')"
+  },
+  {
+   "line": 15,
+   "ocr": "זאלכיש האט מיר בני ר\"ל מיט שרייאינדיני3) אויגן גיזאגט נון",
+   "fixed": "זאלכיש האט מיר בני ר\"ל מיט שרייאינדיגי3) אויגן גיזאגט נון",
+   "conf": "high",
+   "why": "שרייאינדיגי: ג not נ"
+  },
+  {
+   "line": 22,
+   "ocr": "אביר וואש זאל איך פיל שרייבין י' בויגן קלעקטין) אליש",
+   "fixed": "אביר וואש זאל איך פיל שרייבין י' בויגן קלעקטין4) אליש",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) sollte",
+  "2) Membranen oder Wechsel vgl. Kaufmann a. a. O. 52 n. 1",
+  "3) schreienden",
+  "4) kleckten = hinreichten s. Grimm V, 1056."
+ ],
+ "raw_answer": ""
+}

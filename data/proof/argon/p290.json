@@ -1,0 +1,85 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 290,
+ "width": 2000,
+ "seconds": 23.6,
+ "cost": 0.02416,
+ "usage": {
+  "prompt_tokens": 2630,
+  "completion_tokens": 682,
+  "total_tokens": 3312,
+  "cost": 0.02416,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02416,
+   "upstream_inference_prompt_cost": 0.01052,
+   "upstream_inference_completions_cost": 0.01364
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 9,
+   "ocr": "אן אים דעקומאנדירט איזט ניט בישרייבליך אביר אויף וואש",
+   "fixed": "אן אים רעקומאנדירט איזט ניט בישרייבליך אביר אויף וואש",
+   "conf": "high",
+   "why": "דעקומאנדירט -> רעקומאנדירט (ר not ד)"
+  },
+  {
+   "line": 12,
+   "ocr": "זוישין, נון וויא מיר המקום ב\"ה ווידר צו מייניר פוליגין3)",
+   "fixed": "ווישין, נון וויא מיר המקום ב\"ה ווידר צו מייניר פוליגין3)",
+   "conf": "high",
+   "why": "זוישין -> ווישין (וו not זו)"
+  },
+  {
+   "line": 17,
+   "ocr": "חברות' לבייארשדארף מיט מיין קינדר הנ\"ל גיצאנין אין",
+   "fixed": "חברות' לבייארשדארף מיט מיין קינדר הנ\"ל גיצאגין אין",
+   "conf": "high",
+   "why": "גיצאנין -> גיצאגין (ג not נ)"
+  },
+  {
+   "line": 20,
+   "ocr": "בני ר' זנוויל ז\"ל מיט מיר לפ\"ד) גיפארין, מיר זענין תוך",
+   "fixed": "בני ר' זנוויל ז\"ל מיט מיר לפ\"ד4) גיפארין, מיר זענין תוך",
+   "conf": "high",
+   "why": "לפ\"ד) -> לפ\"ד4) (footnote 4)"
+  },
+  {
+   "line": 22,
+   "ocr": "שמשון איבר') אין גיפארין דען מחותני הנ\"ל זיין חדש בית",
+   "fixed": "שמשון איבר5) אין גיפארין דען מחותני הנ\"ל זיין חדש בית",
+   "conf": "high",
+   "why": "איבר') -> איבר5) (footnote 5)"
+  },
+  {
+   "line": 28,
+   "ocr": "אור זאך פון היר צו איילין, אביר איך האב אך מיין ריזאן)",
+   "fixed": "אור זאך פון היר צו איילין, אביר איך האב אך מיין ריזאן6)",
+   "conf": "high",
+   "why": "ריזאן) -> ריזאן6) (footnote 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = לא עליכם",
+  "2) Fürsorge",
+  "3) völligen",
+  "4) Baiersdorf",
+  "5) gegenüber",
+  "6) Raison = Grund."
+ ],
+ "raw_answer": ""
+}

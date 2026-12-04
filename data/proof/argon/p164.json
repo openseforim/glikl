@@ -1,0 +1,61 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 164,
+ "width": 2000,
+ "seconds": 9.5,
+ "cost": 0.017648,
+ "usage": {
+  "prompt_tokens": 2652,
+  "completion_tokens": 352,
+  "total_tokens": 3004,
+  "cost": 0.017648,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017648,
+   "upstream_inference_prompt_cost": 0.010608,
+   "upstream_inference_completions_cost": 0.00704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "במי בל בתאלש מע ואלמי ער שת מיביך שבן ח",
+   "fixed": "בעלי זצ\"ל ביצאלט ווער וואלטי ער שונט ווייטיר מאכין דז",
+   "conf": "high",
+   "why": "entire line garbled in OCR"
+  },
+  {
+   "line": 14,
+   "ocr": "גיוועזין אונ' גיפאטירשט1), מאן קאן ויאול דענקין וויא אונש",
+   "fixed": "גיוועזין אונ' גיפאטירשט1), מאן קאן וואול דענקין וויא אונש",
+   "conf": "high",
+   "why": "ויאול -> וואול"
+  },
+  {
+   "line": 15,
+   "ocr": "צו מוט גיוועזין דען קיין ד\"י יום צו פארין האבין מיר פליטה",
+   "fixed": "צו מוט גיוועזין דען קיין י\"ד יום צו פארין האבין מיר פליטה",
+   "conf": "high",
+   "why": "ד\"י -> י\"ד"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Tendlau, Sprichwörter 626",
+  "2) zu sagen = so zu sagen, eigentlich",
+  "3) = Gott behüte sie."
+ ],
+ "raw_answer": ""
+}

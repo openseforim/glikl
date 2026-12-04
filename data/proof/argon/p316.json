@@ -1,0 +1,74 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 316,
+ "width": 2000,
+ "seconds": 18.1,
+ "cost": 0.022644,
+ "usage": {
+  "prompt_tokens": 2626,
+  "completion_tokens": 607,
+  "total_tokens": 3233,
+  "cost": 0.022644,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022644,
+   "upstream_inference_prompt_cost": 0.010504,
+   "upstream_inference_completions_cost": 0.01214
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "איזט האט כאן גיוואונט ב\"ב אחד בשמו ר' משה רויטשילט)",
+   "fixed": "איזט האט כאן גיוואונט ב\"ב אחד בשמו ר' משה רויטשילט1)",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 8,
+   "ocr": "התנו של מ\"ש סג\"ל אונ' זולכיש ע\"י יועצים אצל הדוכס יר\"ה",
+   "fixed": "חתנו של מ\"ש סג\"ל אונ' זולכיש ע\"י יועצים אצל הדוכס יר\"ה",
+   "conf": "high",
+   "why": "התנו -> חתנו (ה/ח)"
+  },
+  {
+   "line": 13,
+   "ocr": "האט אונ' זענין מיט איר מוימ פאר נניגט גיוועזין, מהור\"ר",
+   "fixed": "האט אונ' זענין מיט איר מו\"מ פאר גניגט גיוועזין, מהור\"ר",
+   "conf": "high",
+   "why": "מוימ -> מו\"מ, נניגט -> גניגט"
+  },
+  {
+   "line": 21,
+   "ocr": "דיננין זיינין ניט צו ענדרין וויא נון דיא מלחמה איזט שטארק",
+   "fixed": "דינגין זיינין ניט צו ענדרין וויא נון דיא מלחמה איזט שטארק",
+   "conf": "high",
+   "why": "דיננין -> דינגין (נ/ג)"
+  },
+  {
+   "line": 27,
+   "ocr": "קהל שי' זאל פיר לייאנין וואור אין נישטאנדין אונ' בינענט",
+   "fixed": "קהל שי' זאל פיר לייאנין וואור אין גישטאנדין אונ' בינענט",
+   "conf": "high",
+   "why": "נישטאנדין -> גישטאנדין (נ/ג)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Zum Kriegsanlehen von 1711 (s. oben p. 314 n. 7) zahlt er 156 L. nach seinem auf 24000 L. geschätzten Vermögen",
+  "2) = בכל דבר."
+ ],
+ "raw_answer": ""
+}

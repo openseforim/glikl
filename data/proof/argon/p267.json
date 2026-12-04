@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 267,
+ "width": 2000,
+ "seconds": 10.8,
+ "cost": 0.020876,
+ "usage": {
+  "prompt_tokens": 2594,
+  "completion_tokens": 525,
+  "total_tokens": 3119,
+  "cost": 0.020876,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020876,
+   "upstream_inference_prompt_cost": 0.010376,
+   "upstream_inference_completions_cost": 0.0105
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "ער זיצט אלייניג אין דער ביטריפטי גרויב ביליל ונגוחים,",
+   "fixed": "ער זיצט אלייניג אין דער ביטריפטי גרויב ביליל וגנוחים,",
+   "conf": "high",
+   "why": "ונגוחים -> וגנוחים (ג/נ swapped)"
+  },
+  {
+   "line": 8,
+   "ocr": "זאל זיך אליש צו הערטצין נעמין כי אם אין הוא ל][ו] מי לו",
+   "fixed": "זאל זיך אליש צו הערטצין נעמין כי אם אין הוא ל[י][ו] מי לו",
+   "conf": "high",
+   "why": "ל][ו] -> ל[י][ו] (missing י in first bracket)"
+  },
+  {
+   "line": 24,
+   "ocr": "האט בני נתן סג\"ל גאר הרבח ח\"כ פאר הקצינים הנ\"ל",
+   "fixed": "האט בני נתן סג\"ל גאר הרבה ח\"כ פאר הקצינים הנ\"ל",
+   "conf": "high",
+   "why": "הרבח -> הרבה (ח -> ה)"
+  },
+  {
+   "line": 27,
+   "ocr": "בני נתן סג\"ל גיוואונט גיוועזין קודס דאש דיא ה\"כ זענין",
+   "fixed": "בני נתן סג\"ל גיוואונט גיוועזין קודם דאש דיא ח\"כ זענין",
+   "conf": "high",
+   "why": "קודס -> קודם (ס -> ם), ה\"כ -> ח\"כ (ה -> ח)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Mardochai Sohn Mose R. Löbs in London",
+  "2) ein Anstösschen."
+ ],
+ "raw_answer": ""
+}

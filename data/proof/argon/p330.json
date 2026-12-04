@@ -1,0 +1,45 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 330,
+ "width": 2000,
+ "seconds": 6.8,
+ "cost": 0.013376,
+ "usage": {
+  "prompt_tokens": 2674,
+  "completion_tokens": 134,
+  "total_tokens": 2808,
+  "cost": 0.013376,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013376,
+   "upstream_inference_prompt_cost": 0.010696,
+   "upstream_inference_completions_cost": 0.00268
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 12,
+   "ocr": "גיפאנגין אלזו העט זיא גיזעהן דאז זעקס ווייביר מיט קטנים",
+   "fixed": "גיפאנגין אלזו העט זיא גיזעהן דאז זעקס ווייביר [מיט קטנים",
+   "conf": "high",
+   "why": "missing opening bracket [ before מיט"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Positur."
+ ],
+ "raw_answer": ""
+}

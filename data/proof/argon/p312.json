@@ -1,0 +1,80 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 312,
+ "width": 2000,
+ "seconds": 12.9,
+ "cost": 0.021896,
+ "usage": {
+  "prompt_tokens": 2604,
+  "completion_tokens": 574,
+  "total_tokens": 3178,
+  "cost": 0.021896,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021896,
+   "upstream_inference_prompt_cost": 0.010416,
+   "upstream_inference_completions_cost": 0.01148
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 8,
+   "ocr": "אונ' אין זיין וואול שטאנט פון אלי גליביט אונ' גפארכיט)",
+   "fixed": "אונ' אין זיין וואול שטאנט פון אלי גליביט אונ' גפארכיט1)",
+   "conf": "high",
+   "why": "missing footnote number 1 before )"
+  },
+  {
+   "line": 10,
+   "ocr": "ל' שנים אונ' אליש גאר שין גפירט דאז ער גרוישן הן",
+   "fixed": "ל' שנים אונ' אליש גאר שין גפירט דאז ער גרוישן חן",
+   "conf": "high",
+   "why": "הן -> חן"
+  },
+  {
+   "line": 23,
+   "ocr": "תי', וביתו פתוח לרווחה פאר עניים אונ' לעיע פרנס אלי",
+   "fixed": "תי', וביתו פתוח לרווחה פאר עניים אונ' לע\"ע פרנס אלי",
+   "conf": "high",
+   "why": "לעיע -> לע\"ע"
+  },
+  {
+   "line": 25,
+   "ocr": "גאשט אוג' טוט אן אידרין צוכט אונ' ער אן דעסין גלייכין",
+   "fixed": "גאשט אונ' טוט אן אידרין צוכט אונ' ער אן דעסין גלייכין",
+   "conf": "high",
+   "why": "אוג' -> אונ'"
+  },
+  {
+   "line": 27,
+   "ocr": "אונ' גשיכט גאר פיל גוטיש אויז איר בית, הש\"\" ישלם שכרם",
+   "fixed": "אונ' גשיכט גאר פיל גוטיש אויז איר בית, הש\"י ישלם שכרם",
+   "conf": "high",
+   "why": "הש\"\" -> הש\"י"
+  },
+  {
+   "line": 28,
+   "ocr": "אוג' זיא מיט איר קינדרכיר עד מאה שני' תוך עושר וכבוד",
+   "fixed": "אונ' זיא מיט איר קינדרכיר עד מאה שני' תוך עושר וכבוד",
+   "conf": "high",
+   "why": "אוג' -> אונ'"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) gefürchtet."
+ ],
+ "raw_answer": ""
+}

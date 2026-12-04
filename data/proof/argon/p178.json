@@ -1,0 +1,60 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 178,
+ "width": 2000,
+ "seconds": 20.8,
+ "cost": 0.017828,
+ "usage": {
+  "prompt_tokens": 2697,
+  "completion_tokens": 352,
+  "total_tokens": 3049,
+  "cost": 0.017828,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017828,
+   "upstream_inference_prompt_cost": 0.010788,
+   "upstream_inference_completions_cost": 0.00704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "-",
+   "fixed": "",
+   "conf": "high",
+   "why": "spurious line before text"
+  },
+  {
+   "line": 2,
+   "ocr": "ניט אונ' יששכר האט בעלי זצ\"ל זוא' לנג גימיצרט) דאז ער",
+   "fixed": "ניט אונ' יששכר האט בעלי זצ\"ל זוא לנג גימיצרט1) דאז ער",
+   "conf": "high",
+   "why": "זוא has no apostrophe (speck); missing footnote number 1 before )"
+  },
+  {
+   "line": 27,
+   "ocr": "זענין אויף) גופארין, בייא אים אין זיינין וואגין איזט ניקש",
+   "fixed": "זענין אויף2) גופארין, בייא אים אין זיינין וואגין איזט ניקש",
+   "conf": "high",
+   "why": "missing footnote number 2 before )"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) s. oben p. 159 n. 3",
+  "2) darauf seine Wärter gefahren."
+ ],
+ "raw_answer": ""
+}

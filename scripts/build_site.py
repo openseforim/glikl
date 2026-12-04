@@ -135,6 +135,13 @@ def part_page(num):
     en = read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.en.txt")
     fn_en = read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.fn.en.txt")
     warn = json.loads((ROOT / "data" / "en" / f"part-{num:02d}.notes.json").read_text(encoding="utf-8"))
+    # a model can slip a word of another script into the English (दो for "two", 唯一 for "only"): stop the build
+    foreign = re.compile(r"[Ͱ-ϿЀ-ӿ؀-ۿऀ-෿฀-࿿぀-鿿가-힯]")
+    for k, text in enumerate(en + fn_en + [json.dumps(warn, ensure_ascii=False)], 1):
+        m = foreign.search(text)
+        if m:
+            sys.exit(f"part {num}: a letter of a foreign script ({m.group(0)!r}) in the English: "
+                     f"...{text[max(0, m.start() - 60):m.end() + 20]}")
     if len(units) != len(en) or len(notes) != len(fn_en):
         sys.exit(f"part {num}: Hebrew {len(units)} units / {len(notes)} footnotes, English {len(en)} / {len(fn_en)}")
     for stem in stems:
@@ -195,9 +202,22 @@ def toc_html():
     """The contents, in the shared layout (openseforim-site/tools/toc.py): one line per translated part."""
     sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
     import toc
-    items = [{"href": f"part-{k:02d}.html", "n": k, "title": e(PARTS[k][0])} for k in sorted(PARTS)]
-    return toc.render([{"title": None, "sections": [{"label": "", "items": items}]}],
-                      note=f"{C.REST}: not yet translated.")
+    from books import BOOKS
+    book_of = {1: 1, 2: 1}
+    for b, spec in BOOKS.items():
+        for i in range(len(spec["pieces"])):
+            book_of[spec["first_part"] + i] = b
+    names = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six", 7: "Seven"}
+    sections = []
+    for k in sorted(PARTS):
+        b = book_of.get(k, 0)
+        if not sections or sections[-1]["book"] != b:
+            sections.append({"book": b, "label": f"Book {names.get(b, b)}", "items": []})
+        sections[-1]["items"].append({"href": f"part-{k:02d}.html", "n": k, "title": e(PARTS[k][0])})
+    for s in sections:
+        s.pop("book")
+    return toc.render([{"title": None, "sections": sections}],
+                      note=f"{C.REST}: not yet translated." if C.REST else None)
 
 
 def index_page(counts):

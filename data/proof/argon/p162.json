@@ -1,0 +1,92 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 162,
+ "width": 2000,
+ "seconds": 18.3,
+ "cost": 0.026232,
+ "usage": {
+  "prompt_tokens": 2623,
+  "completion_tokens": 787,
+  "total_tokens": 3410,
+  "cost": 0.026232,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026232,
+   "upstream_inference_prompt_cost": 0.010492,
+   "upstream_inference_completions_cost": 0.01574
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "מיט גינומין כלומר אן אונש גישריבן עד וואלט תוך ברלין דיא",
+   "fixed": "מיט גינומין כלומר אן אונש גישריבן ער וואלט תוך ברלין דיא",
+   "conf": "high",
+   "why": "עד -> ער (ד/ר)"
+  },
+  {
+   "line": 11,
+   "ocr": "גיפאנגין מיט זיין מעות צו קלעפרין3) דען אטיר') אונ' געלט",
+   "fixed": "גיפאנגין מיט זיין מעות צו קלעפרין3) דען אטיר4) אונ' געלט",
+   "conf": "high",
+   "why": "אטיר') -> אטיר4) (lost footnote 4)"
+  },
+  {
+   "line": 12,
+   "ocr": "לאזין זיך ניט בערגין דיזוש האבין זייני קדידוטריש יהודי'",
+   "fixed": "לאזין זיך ניט בערגין דיזוש האבין זייני קרידוטריש יהודי'",
+   "conf": "high",
+   "why": "קדידוטריש -> קרידוטריש (ד/ר)"
+  },
+  {
+   "line": 20,
+   "ocr": "ניהאט ענטליך האבין מיר ווידר גיקראגין פאר ב' אלפי' ר\"ט",
+   "fixed": "גיהאט ענטליך האבין מיר ווידר גיקראגין פאר ב' אלפי' ר\"ט",
+   "conf": "high",
+   "why": "ניהאט -> גיהאט (נ/ג)"
+  },
+  {
+   "line": 22,
+   "ocr": "שיקן דיא מטבע מוז לידיגי) שטין בני נתן סג\"ל חאטשי ער",
+   "fixed": "שיקן דיא מטבע מוז לידיג5) שטין בני נתן סג\"ל חאטשי ער",
+   "conf": "high",
+   "why": "לידיגי) -> לידיג5) (footnote 5 read as י)"
+  },
+  {
+   "line": 23,
+   "ocr": "האט גיזעהין דאז איס העסק ניט אן שטיט האט ער דאך",
+   "fixed": "האט גיזעהין דאז אים העסק ניט אן שטיט האט ער דאך",
+   "conf": "high",
+   "why": "איס -> אים (ס/ם)"
+  },
+  {
+   "line": 25,
+   "ocr": "ווארין האט אונש דאך ענטליך מיט סוחרי' אנטביטין) לאזין",
+   "fixed": "ווארין האט אונש דאך ענטליך מיט סוחרי' אנטביטין6) לאזין",
+   "conf": "high",
+   "why": "אנטביטין) -> אנטביטין6) (lost footnote 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) gegen Ducaten einwechseln",
+  "2) schelen = differiren",
+  "3) klappern",
+  "4) eine Thür",
+  "5) müssig",
+  "6) entbieten."
+ ],
+ "raw_answer": ""
+}

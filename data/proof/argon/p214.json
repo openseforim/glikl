@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 214,
+ "width": 2000,
+ "seconds": 21.3,
+ "cost": 0.01584,
+ "usage": {
+  "prompt_tokens": 2605,
+  "completion_tokens": 271,
+  "total_tokens": 2876,
+  "cost": 0.01584,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01584,
+   "upstream_inference_prompt_cost": 0.01042,
+   "upstream_inference_completions_cost": 0.00542
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "מיך זער משמח גיוועזין אונ' עמו גירעט אונ' מיר בכ\"ד)",
+   "fixed": "מיך זער משמח גיוועזין אונ' עמו גירעט אונ' מיר בכ\"ד1)",
+   "conf": "high",
+   "why": "missing footnote number 1 after בכ\"ד"
+  },
+  {
+   "line": 6,
+   "ocr": "אונ' בין גאר וואול צז פרידין גיוועזין, בני נתן סג\"ל אונ'",
+   "fixed": "אונ' בין גאר וואול צו פרידין גיוועזין, בני נתן סג\"ל אונ'",
+   "conf": "high",
+   "why": "צז -> צו"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = בכל דבר in jeder Beziehung",
+  "2) Elia Gomperz war im selben Jahre wie Chajjim Hameln, am 10. Tammus 459 d. i. Dienstag am 7. Juli 1699 in Cleve gestorben",
+  "3) Amersfort in Holland."
+ ],
+ "raw_answer": ""
+}

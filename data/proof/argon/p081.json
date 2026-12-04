@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 81,
+ "width": 2000,
+ "seconds": 10.6,
+ "cost": 0.015292,
+ "usage": {
+  "prompt_tokens": 2638,
+  "completion_tokens": 237,
+  "total_tokens": 2875,
+  "cost": 0.015292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015292,
+   "upstream_inference_prompt_cost": 0.010552,
+   "upstream_inference_completions_cost": 0.00474
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "קיניג איזט אונש אך גישעהן מיר האבין ניהערט אונ' אל",
+   "fixed": "קיניג איזט אונש אך גישעהן מיר האבין גיהערט אונ' אל",
+   "conf": "high",
+   "why": "גיהערט not ניהערט"
+  },
+  {
+   "line": 10,
+   "ocr": "זוכה גיוועזין צו זעהין, דאר מיר זיך זוא זער אום גמיט)",
+   "fixed": "זוכה גיוועזין צו זעהין, דאר מיר זיך זוא זער אום גמיט1)",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) darum gemüht",
+  "2) breites",
+  "3) Livrei = Livrée."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 256,
+ "width": 2000,
+ "seconds": 8.0,
+ "cost": 0.015468,
+ "usage": {
+  "prompt_tokens": 2662,
+  "completion_tokens": 241,
+  "total_tokens": 2903,
+  "cost": 0.015468,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015468,
+   "upstream_inference_prompt_cost": 0.010648,
+   "upstream_inference_completions_cost": 0.00482
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 17,
+   "ocr": "איין גרינגי אבינט מאהלצייט גיהאט האבין דען איזט גיקש",
+   "fixed": "איין גרינגי אבינט מאהלצייט גיהאט האבין דען איזט ניקש",
+   "conf": "high",
+   "why": "ניקש not גיקש (נ vs ג)"
+  },
+  {
+   "line": 22,
+   "ocr": "לענגיר וואלין אויף האלטין לאזין, נון מחו' הנ\"ל מיר אך צו זאגין3)",
+   "fixed": "לענגיר וואלין אויף האלטין לאזין, נון מחו' הנ\"ל מיר אך צו זאגין3).",
+   "conf": "high",
+   "why": "missing period at end of line"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Naumburg",
+  "2) ansinnen sein = zumuthen",
+  "3) zusagen."
+ ],
+ "raw_answer": ""
+}

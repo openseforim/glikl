@@ -1,0 +1,62 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 227,
+ "width": 2000,
+ "seconds": 10.0,
+ "cost": 0.018424,
+ "usage": {
+  "prompt_tokens": 2611,
+  "completion_tokens": 399,
+  "total_tokens": 3010,
+  "cost": 0.018424,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018424,
+   "upstream_inference_prompt_cost": 0.010444,
+   "upstream_inference_completions_cost": 0.00798
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 7,
+   "ocr": "ווידר גרישט) לביתי צו ציאין אביר מיט זולכין אילענד אונ'",
+   "fixed": "ווידר גרישט4) לביתי צו ציאין אביר מיט זולכין אילענד אונ'",
+   "conf": "high",
+   "why": "missing footnote number 4 in גרישט4)"
+  },
+  {
+   "line": 11,
+   "ocr": "ווידר העלפין דאש ער ווערט [ווידר] צו רעבט קומין אלזו זענין",
+   "fixed": "ווידר העלפין דאש ער ווערט [ווידר] צו רעכט קומין אלזו זענין",
+   "conf": "high",
+   "why": "רעבט -> רעכט (כ not ב)"
+  },
+  {
+   "line": 24,
+   "ocr": "גידענקין אוג' מיך ניט ביטריבן וואלין אונ' שיינט זולכי גרושי",
+   "fixed": "גידענקין אונ' מיך ניט ביטריבן וואלין אונ' שיינט זולכי גרושי",
+   "conf": "high",
+   "why": "אוג' -> אונ' (נ not ג)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Vgl. Kaufmann, die letzte Vertreibung 215 n. 1",
+  "2) Einwurf oder Darüberwurf, was noch über der Mitgift an Geld gegeben wird",
+  "3) gepreit = eingeladen",
+  "4) gerüstet."
+ ],
+ "raw_answer": ""
+}

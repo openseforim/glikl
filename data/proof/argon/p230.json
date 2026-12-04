@@ -1,0 +1,69 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 230,
+ "width": 2000,
+ "seconds": 21.3,
+ "cost": 0.018984,
+ "usage": {
+  "prompt_tokens": 2601,
+  "completion_tokens": 429,
+  "total_tokens": 3030,
+  "cost": 0.018984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018984,
+   "upstream_inference_prompt_cost": 0.010404,
+   "upstream_inference_completions_cost": 0.00858
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "או ו' מאות ר\"ט סחורות פאר שליסן האב מלכד בין אלי",
+   "fixed": "או ו' מאות ר\"ט סחורות פאר שליסן האב מלבד בין אלי",
+   "conf": "high",
+   "why": "מלבד not מלכד (ב not כ)"
+  },
+  {
+   "line": 8,
+   "ocr": "עם סחורות גיהאט האב מיך אך ניט גישפארט) בין גירייזט",
+   "fixed": "עם סחורות גיהאט האב מיך אך ניט גישפארט1) בין גירייזט",
+   "conf": "high",
+   "why": "missing footnote number 1 before )"
+  },
+  {
+   "line": 18,
+   "ocr": "לאבדון גין אלזו פ\"א) צו אים גיזאגט הער צו איך זיך בעו\"ה",
+   "fixed": "לאבדון גין אלזו פ\"א4) צו אים גיזאגט הער צו איך זיך בעו\"ה",
+   "conf": "high",
+   "why": "missing footnote number 4 before )"
+  },
+  {
+   "line": 24,
+   "ocr": "זער פלייסינ גיוועזין אונ' העט אך גאר וואול קענין צו רעכט",
+   "fixed": "זער פלייסיג גיוועזין אונ' העט אך גאר וואול קענין צו רעכט",
+   "conf": "high",
+   "why": "פלייסיג not פלייסינ (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) gespart = geschont",
+  "2) Credit",
+  "3) Börse",
+  "4) = פעם אחת einmal."
+ ],
+ "raw_answer": ""
+}

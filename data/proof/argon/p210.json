@@ -1,0 +1,62 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 210,
+ "width": 2000,
+ "seconds": 20.0,
+ "cost": 0.017836,
+ "usage": {
+  "prompt_tokens": 2574,
+  "completion_tokens": 377,
+  "total_tokens": 2951,
+  "cost": 0.017836,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017836,
+   "upstream_inference_prompt_cost": 0.010296,
+   "upstream_inference_completions_cost": 0.00754
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "איזט גיסי ר' יוסף סג\"ל מיט מיר נגין האב איך אים אליש",
+   "fixed": "איזט גיסי ר' יוסף סג\"ל מיט מיר גנגין האב איך אים אליש",
+   "conf": "high",
+   "why": "נגין -> גנגין"
+  },
+  {
+   "line": 15,
+   "ocr": "איזט דאך אליש גליקליך אונ' וואול אין גנגין) אונ' ת\"ל ניקש",
+   "fixed": "איזט דאך אליש גליקליך אונ' וואול אין גנגין2) אונ' ת\"ל ניקש",
+   "conf": "high",
+   "why": "missing footnote number 2 in גנגין2)"
+  },
+  {
+   "line": 19,
+   "ocr": "שאפטיר3) גיוועזין על רווחי' פאר לינטי), נון וויא איך שוין",
+   "fixed": "שאפטיר3) גיוועזין על רווחי' פאר לינט4), נון וויא איך שוין",
+   "conf": "high",
+   "why": "לינטי) -> לינט4)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) däucht s. Hildebrand in Zeitschrift für den deutschen Unterricht III, 6, 545 ff.",
+  "2) eingegangen",
+  "3) Barschaften",
+  "4) verlehnt = ausgeliehen."
+ ],
+ "raw_answer": ""
+}

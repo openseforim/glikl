@@ -1,0 +1,61 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 319,
+ "width": 2000,
+ "seconds": 21.1,
+ "cost": 0.01708,
+ "usage": {
+  "prompt_tokens": 2675,
+  "completion_tokens": 319,
+  "total_tokens": 2994,
+  "cost": 0.01708,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01708,
+   "upstream_inference_prompt_cost": 0.0107,
+   "upstream_inference_completions_cost": 0.00638
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "גיאין האב איך מוזין דיב טרעפין אנויף שטייגין וועלכיש מיר",
+   "fixed": "גיאין האב איך מוזין כ\"ב טרעפין אנויף שטייגין וועלכיש מיר",
+   "conf": "high",
+   "why": "כ\"ב not דיב (22 steps)"
+  },
+  {
+   "line": 15,
+   "ocr": "איך עש ניט לענניר קענין אויז שטין איזט איין שנה גאר",
+   "fixed": "איך עש ניט לענגיר קענין אויז שטין איזט איין שנה גאר",
+   "conf": "high",
+   "why": "לענגיר (ג not נ)"
+  },
+  {
+   "line": 29,
+   "ocr": "פורציז) אום קלאק צוועליף עסט, אונ' לאותו זמן זאגט מאן",
+   "fixed": "פורציז3) אום קלאק צוועליף עסט, אונ' לאותו זמן זאגט מאן",
+   "conf": "high",
+   "why": "missing footnote number 3 before )"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Ofen",
+  "2) = Gott beschütze sie",
+  "3) praecis."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,76 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 225,
+ "width": 2000,
+ "seconds": 24.0,
+ "cost": 0.021336,
+ "usage": {
+  "prompt_tokens": 2679,
+  "completion_tokens": 531,
+  "total_tokens": 3210,
+  "cost": 0.021336,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021336,
+   "upstream_inference_prompt_cost": 0.010716,
+   "upstream_inference_completions_cost": 0.01062
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "גיוועזין, לאחר זה איזט הקורפירשט מב\"ב1) להנוביר גיצאנין",
+   "fixed": "גיוועזין, לאחר זה איזט הקורפירשט מב\"ב1) להנוביר גיצאגין",
+   "conf": "high",
+   "why": "גיצאנין -> גיצאגין (ג not נ)"
+  },
+  {
+   "line": 5,
+   "ocr": "יר\"ה איין זאלוויקונדוקטום?) אויז צו ריכטין כדי ער ווידר קאן",
+   "fixed": "יר\"ה איין זאלוויקונדוקטום2) אויז צו ריכטין כדי ער ווידר קאן",
+   "conf": "high",
+   "why": "footnote 2) not ?)"
+  },
+  {
+   "line": 9,
+   "ocr": "מאן וואול גיוואושט ער אום דאז זייניני איזט גיקומין דאש",
+   "fixed": "מאן וואול גיוואושט ער אום דאז זייניגי איזט גיקומין דאש",
+   "conf": "high",
+   "why": "זייניני -> זייניגי (ג not נ)"
+  },
+  {
+   "line": 12,
+   "ocr": "זענין נאך עטליכי קטניס חובות דאר גיוועזין דאר ער האט",
+   "fixed": "זענין נאך עטליכי קטנים חובות דאר גיוועזין דאר ער האט",
+   "conf": "high",
+   "why": "קטניס -> קטנים (ם not ס)"
+  },
+  {
+   "line": 17,
+   "ocr": "ווידר צו קוואקלין) אונ' צו האנדלין איין לאך צו דאז אנדרי",
+   "fixed": "ווידר צו קוואקלין4) אונ' צו האנדלין איין לאך צו דאז אנדרי",
+   "conf": "high",
+   "why": "missing footnote number 4)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Brandenburg",
+  "2) salviconductus",
+  "3) zupfen",
+  "4) quackeln = wackeln."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,71 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 91,
+ "width": 2000,
+ "seconds": 22.8,
+ "cost": 0.02074,
+ "usage": {
+  "prompt_tokens": 2750,
+  "completion_tokens": 487,
+  "total_tokens": 3237,
+  "cost": 0.02074,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02074,
+   "upstream_inference_prompt_cost": 0.011,
+   "upstream_inference_completions_cost": 0.00974
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "צו מוט גיוועזין בעלי זציל גיזאגט איאיר מיר וואז עסין מוז",
+   "fixed": "צו מוט גיוועזין בעלי זצ\"ל גיזאגט איאיר מיר וואז עסין מוז",
+   "conf": "high",
+   "why": "זצ\"ל not זציל"
+  },
+  {
+   "line": 13,
+   "ocr": "מיט גין אונ' בעלי זצ\"ל ג\"כ מיט גנגין, דען ער האט עיה",
+   "fixed": "מיט גין אונ' בעלי זצ\"ל ג\"כ מיט גנגין, דען ער האט ע\"ה",
+   "conf": "high",
+   "why": "ע\"ה not עיה"
+  },
+  {
+   "line": 14,
+   "ocr": "דאז קינד גאר זעהר ליפ ניהאט האט אלז האבין דיא הנובירשי",
+   "fixed": "דאז קינד גאר זעהר ליפ גיהאט האט אלז האבין דיא הנובירשי",
+   "conf": "high",
+   "why": "גיהאט not ניהאט"
+  },
+  {
+   "line": 18,
+   "ocr": "זיא יחדיו גנגין אונ' דאז עסין הנויז ניבראכט אלזו איזט דיא",
+   "fixed": "זיא יחדיו גנגין אונ' דאז עסין הנויז גיבראכט אלזו איזט דיא",
+   "conf": "high",
+   "why": "גיבראכט not ניבראכט"
+  },
+  {
+   "line": 30,
+   "ocr": "נידר גישטעלט אויף דען גראז אונ' דיא מייט מיט אירי—",
+   "fixed": "נידר גישטעלט אויף דען גראז אונ' דיא מייט מיט אירי",
+   "conf": "high",
+   "why": "no dash at end of line"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [],
+ "raw_answer": ""
+}

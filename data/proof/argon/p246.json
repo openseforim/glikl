@@ -1,0 +1,84 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 246,
+ "width": 2000,
+ "seconds": 23.9,
+ "cost": 0.02406,
+ "usage": {
+  "prompt_tokens": 2645,
+  "completion_tokens": 674,
+  "total_tokens": 3319,
+  "cost": 0.02406,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02406,
+   "upstream_inference_prompt_cost": 0.01058,
+   "upstream_inference_completions_cost": 0.01348
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "זיין זאל, אביר דיא פרויא אונ' דינשט מייט זיין פטור ארקענט)",
+   "fixed": "זיין זאל, אביר דיא פרויא אונ' דינשט מייט זיין פטור ארקענט1)",
+   "conf": "high",
+   "why": "missing footnote number 1 before )"
+  },
+  {
+   "line": 13,
+   "ocr": "ארקענין דיא גרושי נסי' ונפלאו' דיא המקו' ב\"ה מיט אונש",
+   "fixed": "ארקענין דיא גרושי נסי' ונפלאו' דיא המקו' ב\"ה מיט אונש",
+   "conf": "high",
+   "why": "check ד/ר: print actually has ריא המקו'"
+  },
+  {
+   "line": 14,
+   "ocr": "ארמי מענשין אלי טאג טוט אלזו איזט דיזוש אליש צו נוטין",
+   "fixed": "ארמי מענשין אלי טאג טוט אלזו איזט דיזוש אליש צו גוטין",
+   "conf": "high",
+   "why": "גוטין not נוטין (ג vs נ)"
+  },
+  {
+   "line": 16,
+   "ocr": "צו פאנגין וואור איך גיהאלטין האבי, בני ר' יוסף סנ\"ל זענין",
+   "fixed": "צו פאנגין וואור איך גיהאלטין האבי, בני ר' יוסף סג\"ל זענין",
+   "conf": "high",
+   "why": "סג\"ל not סנ\"ל (ג vs נ)"
+  },
+  {
+   "line": 17,
+   "ocr": "נון כמה שידוכים גירעט גיווארין וואור מנקיןי) קייניר נגזור",
+   "fixed": "נון כמה שידוכים גירעט גיווארין וואור מנקין4) קייניר נגזור",
+   "conf": "high",
+   "why": "footnote number 4) not י)"
+  },
+  {
+   "line": 27,
+   "ocr": "ובני נתן קיין רימיסיא') מן הקציגי' הנ\"ל גיהאט כדי לשלום",
+   "fixed": "ובני נתן קיין רימיסיא5) מן הקציני' הנ\"ל גיהאט כדי לשלום",
+   "conf": "high",
+   "why": "רימיסיא5) not רימיסיא'); הקציני' not הקציגי'"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) freigesprochen",
+  "2) 3. Mos. 26, 44",
+  "3) ohne",
+  "4) worunter",
+  "5) Rimessen."
+ ],
+ "raw_answer": ""
+}

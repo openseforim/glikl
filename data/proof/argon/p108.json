@@ -1,0 +1,98 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 108,
+ "width": 2000,
+ "seconds": 21.9,
+ "cost": 0.030528,
+ "usage": {
+  "prompt_tokens": 2607,
+  "completion_tokens": 1005,
+  "total_tokens": 3612,
+  "cost": 0.030528,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.030528,
+   "upstream_inference_prompt_cost": 0.010428,
+   "upstream_inference_completions_cost": 0.0201
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "בלייבין דען איך פערכט מיך עש מעכט ח\"ו ערניר מיט מיר",
+   "fixed": "בלייבין דען איך פערכט מיך עש מעכט ח\"ו ערגיר מיט מיר",
+   "conf": "high",
+   "why": "ערניר -> ערגיר"
+  },
+  {
+   "line": 9,
+   "ocr": "ביריד) וויניק צו טוהן איזט קנשטו בחנם מיט קומין אויף",
+   "fixed": "ביריד3) וויניק צו טוהן איזט קנשטו בחנם מיט קומין אויף",
+   "conf": "high",
+   "why": "missing footnote number 3"
+  },
+  {
+   "line": 14,
+   "ocr": "שונט חתנה גיהאט, דען בעלי זצ\"ל חאט נימאכט דאז אים",
+   "fixed": "שונט חתנה גיהאט, דען בעלי זצ\"ל האט גימאכט דאז אים",
+   "conf": "high",
+   "why": "חאט נימאכט -> האט גימאכט"
+  },
+  {
+   "line": 15,
+   "ocr": "אחיו החסיד מהור\"ר שמואל זצ\"ל) האט זיין טאכטיר גיגעבין",
+   "fixed": "אחיו החסיד מהור\"ר שמואל זצ\"ל4) האט זיין טאכטיר גיגעבין",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 16,
+   "ocr": "אונ' אים חמש מאות ר\"ט לנדן גינעבין, אלזו זענין זיא יחדיו",
+   "fixed": "אונ' אים חמש מאות ר\"ט לנדן גיגעבין, אלזו זענין זיא יחדיו",
+   "conf": "high",
+   "why": "גינעבין -> גיגעבין"
+  },
+  {
+   "line": 19,
+   "ocr": "נון מכח גוטי אויף ווארטונג והעיקר סעדי' [.1 סיעת'] דשמיא",
+   "fixed": "נון מכח גוטי אויף ווארטונג והעיקר סעדי' [l. סיעת'] דשמיא",
+   "conf": "high",
+   "why": "האט [l. סיעת'] (Latin l. = lies)"
+  },
+  {
+   "line": 21,
+   "ocr": "ח' יום ויותר גיווארטי) איזט מיר ר' יודא אליש אין אורין",
+   "fixed": "ח' יום ויותר גיווארט5) איזט מיר ר' יודא אליש אין אורין",
+   "conf": "high",
+   "why": "גיווארטי) -> גיווארט5)"
+  },
+  {
+   "line": 22,
+   "ocr": "גילעגין איך זולטי מאכין דאז בעלי זצ\"ל מיט אים חברותי",
+   "fixed": "גילעגין איך זולטי מאכין דאז בעלי זצ\"ל מיט אים חברות'",
+   "conf": "high",
+   "why": "חברותי -> חברות'"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) eine eigene Fuhr",
+  "2) Zahlwoche",
+  "3) ohnehin auf der Messe",
+  "4) Jost Liebmanns erste Frau war Malka, die Tochter Samuels, des Rabbiners von Hildesheim, die Nichte des Chajjim und der Glückel Hameln",
+  "5) gewährt."
+ ],
+ "raw_answer": ""
+}

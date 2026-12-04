@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 215,
+ "width": 2000,
+ "seconds": 22.1,
+ "cost": 0.018856,
+ "usage": {
+  "prompt_tokens": 2599,
+  "completion_tokens": 423,
+  "total_tokens": 3022,
+  "cost": 0.018856,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018856,
+   "upstream_inference_prompt_cost": 0.010396,
+   "upstream_inference_completions_cost": 0.00846
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "גיצאגין אונ' זוא בלדי') מיר לאָמשטארדאם גיקומין זיין אן",
+   "fixed": "גיצאגין אונ' זוא בלדי1) מיר לאמשטארדאם גיקומין זיין אן",
+   "conf": "high",
+   "why": "בלדי1) footnote 1; לאמשטארדאם no kamats"
+  },
+  {
+   "line": 2,
+   "ocr": "שטאלט צור התנה למז\"ט גימאכט אונ' אן שטאט דאז מיר",
+   "fixed": "שטאלט צור חתנה למז\"ט גימאכט אונ' אן שטאט דאז מיר",
+   "conf": "high",
+   "why": "חתנה not התנה (ח not ה)"
+  },
+  {
+   "line": 13,
+   "ocr": "אלי גוטי פריינד גיזונד ניפונדין איך האבי אלי פאשט בריף",
+   "fixed": "אלי גוטי פריינד גיזונד גיפונדין איך האבי אלי פאשט בריף",
+   "conf": "high",
+   "why": "גיפונדין not ניפונדין (ג not נ)"
+  },
+  {
+   "line": 27,
+   "ocr": "ווידר איין ביטריפטין שירוך מברלין גירעט דהיינו איזט לשם",
+   "fixed": "ווידר איין ביטריפטין שידוך מברלין גירעט דהיינו איזט לשם",
+   "conf": "high",
+   "why": "שידוך not שירוך (ד not ר)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) sobald",
+  "2) gerühmt."
+ ],
+ "raw_answer": ""
+}

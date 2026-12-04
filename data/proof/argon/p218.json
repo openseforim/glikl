@@ -1,0 +1,71 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 218,
+ "width": 2000,
+ "seconds": 15.2,
+ "cost": 0.020136,
+ "usage": {
+  "prompt_tokens": 2514,
+  "completion_tokens": 504,
+  "total_tokens": 3018,
+  "cost": 0.020136,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020136,
+   "upstream_inference_prompt_cost": 0.010056,
+   "upstream_inference_completions_cost": 0.01008
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "פרידין געבין, אין ד\"י יום דער נאך איזט איין גוט פריינט",
+   "fixed": "פרידין געבין, אין י\"ד יום דער נאך איזט איין גוט פריינט",
+   "conf": "high",
+   "why": "י\"ד not ד\"י"
+  },
+  {
+   "line": 17,
+   "ocr": "ר' וואלף בנו של אב\"ד מהמבורג מהור\"ר זלמן מירילש) אונ'",
+   "fixed": "ר' וואלף בנו של אב\"ד מהמבורג מהור\"ר זלמן מירילש4) אונ'",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 21,
+   "ocr": "ער זיין מו\"מ עם פולאקין דאז איך ווייס') איזט ער אין קורצים",
+   "fixed": "ער זיין מו\"מ עם פולאקין דאז איך ווייס5) איזט ער אין קורצים",
+   "conf": "high",
+   "why": "footnote number 5 not apostrophe"
+  },
+  {
+   "line": 24,
+   "ocr": "בעו\"ה חליש אויף דער שטאט גיווארין) דער פריינט דער",
+   "fixed": "בעו\"ה חליש אויף דער שטאט גיווארין6) דער פריינט דער",
+   "conf": "high",
+   "why": "missing footnote number 6"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) enthalten = verschweigen",
+  "2) capabel",
+  "3) lässt",
+  "4) Vgl. Kaufmann a. a. O. 219 f. An Wolf Mirels wendet sich noch 1716 nach der Zerstöruug der Gemeinde Posen sein dort wohnender Bruder Dob Beer als Cassier des Hülfswerkes",
+  "5) so viel ich weiss",
+  "6) auf der Stelle ohnmächtig geworden."
+ ],
+ "raw_answer": ""
+}

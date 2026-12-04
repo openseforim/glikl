@@ -1,0 +1,68 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 80,
+ "width": 2000,
+ "seconds": 13.1,
+ "cost": 0.019532,
+ "usage": {
+  "prompt_tokens": 2638,
+  "completion_tokens": 449,
+  "total_tokens": 3087,
+  "cost": 0.019532,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019532,
+   "upstream_inference_prompt_cost": 0.010552,
+   "upstream_inference_completions_cost": 0.00898
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "אלזו איזט ר' יודא זמן מה בדנציק גיוועזין אונ' נוטי מו\"מ",
+   "fixed": "אלזו איזט ר' יודא זמן מה בדנציק גיוועזין אונ' גוטי מו\"מ",
+   "conf": "high",
+   "why": "נוטי -> גוטי"
+  },
+  {
+   "line": 5,
+   "ocr": "נאך ניט זוא גרויש גיוועזין אלש לעיע אונ' מיר זענין נאך",
+   "fixed": "נאך ניט זוא גרויש גיוועזין אלש לע\"ע אונ' מיר זענין נאך",
+   "conf": "high",
+   "why": "לעיע -> לע\"ע"
+  },
+  {
+   "line": 9,
+   "ocr": "עד אין ב' שני' לערך דרינן גיוועזן אונ' ווידר הרויז גיקומן,",
+   "fixed": "ער אין ב' שני' לערך דרינן גיוועזן אונ' ווידר הרויז גיקומן,",
+   "conf": "high",
+   "why": "עד -> ער"
+  },
+  {
+   "line": 23,
+   "ocr": "ארים פאלק ישראל מדחם זיין אונ' אונש ארליזין, אלזו האבין",
+   "fixed": "ארים פאלק ישראל מרחם זיין אונ' אונש ארליזין, אלזו האבין",
+   "conf": "high",
+   "why": "מדחם -> מרחם"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = חלוף כתבים Wechselbriefe",
+  "2) da herum = in dieser Gegend",
+  "3) Gebärstuhl s. Grünbaum a. a. O. 116."
+ ],
+ "raw_answer": ""
+}

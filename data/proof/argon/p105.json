@@ -1,0 +1,89 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 105,
+ "width": 2000,
+ "seconds": 14.4,
+ "cost": 0.025676,
+ "usage": {
+  "prompt_tokens": 2664,
+  "completion_tokens": 751,
+  "total_tokens": 3415,
+  "cost": 0.025676,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025676,
+   "upstream_inference_prompt_cost": 0.010656,
+   "upstream_inference_completions_cost": 0.01502
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "נעביך גיזעסין אין ווינקילכן אונ' גיטאשט?) אליש איין מייזכין,",
+   "fixed": "נעביך גיזעסין אין ווינקילכן אונ' גיטאשט2) אליש איין מייזכין,",
+   "conf": "high",
+   "why": "גיטאשט?) -> גיטאשט2)"
+  },
+  {
+   "line": 5,
+   "ocr": "דען דאז איזט איין שיכור אונ' משוגעה ניוועזין, אונ' איך בין",
+   "fixed": "דען דאז איזט איין שיכור אונ' משוגעה גיוועזין, אונ' איך בין",
+   "conf": "high",
+   "why": "ניוועזין -> גיוועזין"
+  },
+  {
+   "line": 13,
+   "ocr": "שטונד מאג ער אל פאר זאפין זיין, גון דאש האט מיך זער",
+   "fixed": "שטונד מאג ער אל פאר זאפין זיין, נון דאש האט מיך זער",
+   "conf": "high",
+   "why": "גון -> נון"
+  },
+  {
+   "line": 15,
+   "ocr": "ב\"י אוג' איין נפש גיוועזין אונ' בין אליינט גיוועזין, האב דען",
+   "fixed": "ב\"י אונ' איין נפש גיוועזין אונ' בין אליינט גיוועזין, האב דען",
+   "conf": "high",
+   "why": "אוג' -> אונ'"
+  },
+  {
+   "line": 17,
+   "ocr": "זיא אין פינדין אונ' הער ברענגין אלזו זייגין דיא ב' כפרי'",
+   "fixed": "זיא אין פינדין אונ' הער ברענגין אלזו זיינין דיא ב' כפרי'",
+   "conf": "high",
+   "why": "זייגין -> זיינין"
+  },
+  {
+   "line": 25,
+   "ocr": "איך אין האב ווידר צו זעהן ביקומן, האט מיך איבר ו' ר\"ט",
+   "fixed": "איך אין האב ווידר צו זעהן ביקומן, האט מיך איבר ו' ר\"ט",
+   "conf": "low",
+   "why": "ו' or ז' unclear; left as is"
+  },
+  {
+   "line": 27,
+   "ocr": "משרת דער דא האט זאלין אויף מיך אונ' מייני קינדר פאסין\")",
+   "fixed": "משרת דער דא האט זאלין אויף מיך אונ' מייני קינדר פאסין3)",
+   "conf": "high",
+   "why": "פאסין\") -> פאסין3)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) thut seine Verantwortung = vertheidigt sich",
+  "2) getastet? oder geschwiegen",
+  "3) aufpassen."
+ ],
+ "raw_answer": ""
+}

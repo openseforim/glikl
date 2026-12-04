@@ -1,0 +1,84 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 328,
+ "width": 2000,
+ "seconds": 14.3,
+ "cost": 0.023172,
+ "usage": {
+  "prompt_tokens": 2593,
+  "completion_tokens": 640,
+  "total_tokens": 3233,
+  "cost": 0.023172,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023172,
+   "upstream_inference_prompt_cost": 0.010372,
+   "upstream_inference_completions_cost": 0.0128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "תי', וואור ווילשטו הין, והשכתי לי בעו\"ה דאז גיוועלב וויל",
+   "fixed": "תי', וואור ווילשטו הין, והשבתי לי בעו\"ה דאז גיוועלב וויל",
+   "conf": "high",
+   "why": "והשבתי not והשכתי (ב not כ)"
+  },
+  {
+   "line": 12,
+   "ocr": "נישט גוויסט אך מיך גאַר ניט ביוועגט אודיר גירופין אום",
+   "fixed": "נישט גוויסט אך מיך גאר ניט ביוועגט אודיר גירופין אום",
+   "conf": "high",
+   "why": "גאר without patah"
+  },
+  {
+   "line": 14,
+   "ocr": "מוזין נין דיא דאר וואלין דיא נשים אויף דער טרעפף פון",
+   "fixed": "מוזין גין דיא דאר וואלין דיא נשים אויף דער טרעפף פון",
+   "conf": "high",
+   "why": "גין not נין (ג not נ)"
+  },
+  {
+   "line": 22,
+   "ocr": "ביקומין דאז זיא ניט בביתה איזט בין איך ארוימר גילאפין\")",
+   "fixed": "ביקומין דאז זיא ניט בביתה איזט בין איך ארוימר גילאפין3)",
+   "conf": "high",
+   "why": "footnote 3) not \")"
+  },
+  {
+   "line": 26,
+   "ocr": "זיא מיר בבית של גיסה ר' ראובן) וועלכיש ניט ווייט פום",
+   "fixed": "זיא מיר בבית של גיסה ר' ראובן4) וועלכיש ניט ווייט פום",
+   "conf": "high",
+   "why": "missing footnote 4)"
+  },
+  {
+   "line": 27,
+   "ocr": "בית הכנסת וואונט איזט, לאף איך פלוקש') בבית של ראובן",
+   "fixed": "בית הכנסת וואונט איזט, לאף איך פלוקש5) בבית של ראובן",
+   "conf": "high",
+   "why": "footnote 5) not ')"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Ständen = Sitze",
+  "2) zertreten",
+  "3) umhergelaufen",
+  "4) Ruben Grumbachs Vermögen wird bei der Kriegsanleihe von 1711 auf 68 000 L. geschätzt",
+  "5) flugs."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 183,
+ "width": 2000,
+ "seconds": 22.2,
+ "cost": 0.019468,
+ "usage": {
+  "prompt_tokens": 2612,
+  "completion_tokens": 451,
+  "total_tokens": 3063,
+  "cost": 0.019468,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019468,
+   "upstream_inference_prompt_cost": 0.010448,
+   "upstream_inference_completions_cost": 0.00902
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "אונזרי גליקליכי צו זאמין קומשט) ניט וואלין פאר שטערין",
+   "fixed": "אונזרי גליקליכי צו זאמין קומשט1) ניט וואלין פאר שטערין",
+   "conf": "high",
+   "why": "missing footnote number 1 in קומשט1)"
+  },
+  {
+   "line": 10,
+   "ocr": "וויסין, דען איך האב עש אן דיין און מוט פאר מערקיט",
+   "fixed": "ווייסין, דען איך האב עש אן דיין און מוט פאר מערקיט",
+   "conf": "high",
+   "why": "וויסין -> ווייסין (double yod)"
+  },
+  {
+   "line": 21,
+   "ocr": "האבין וואלין עש זאל שקר זיין ובאם כן הוא זוא ביטין מיר",
+   "fixed": "האפין וואלין עש זאל שקר זיין ובאם כן הוא זוא ביטין מיר",
+   "conf": "high",
+   "why": "האבין -> האפין (פ not ב)"
+  },
+  {
+   "line": 26,
+   "ocr": "ווערט אן השובי מתנות אונ' כל הכבוד ניט פעלין, זולטי",
+   "fixed": "ווערט אן חשוהי מתנות אונ' כל הכבוד ניט פעלין, זולטי",
+   "conf": "high",
+   "why": "השובי -> חשוהי (print has חשוהי)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Zusammenkumst = kunft",
+  "2) Jachet oder Agathe Schwab starb nach dem Todtenregister des Metzer h. Vereines am 19. Kislew 470 d. i. Donnerstag den 20. November 1709."
+ ],
+ "raw_answer": ""
+}

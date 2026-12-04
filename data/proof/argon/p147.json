@@ -1,0 +1,79 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 147,
+ "width": 2000,
+ "seconds": 20.0,
+ "cost": 0.022396,
+ "usage": {
+  "prompt_tokens": 2639,
+  "completion_tokens": 592,
+  "total_tokens": 3231,
+  "cost": 0.022396,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022396,
+   "upstream_inference_prompt_cost": 0.010556,
+   "upstream_inference_completions_cost": 0.01184
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "אונטר דיא חופה גיוועזין האט מאן אין דער גרושי מהומ' פאד",
+   "fixed": "אונטר דיא חופה גיוועזין האט מאן אין דער גרושי מהומ' פאר",
+   "conf": "high",
+   "why": "פאד -> פאר (ר not ד)"
+  },
+  {
+   "line": 5,
+   "ocr": "אלי חשובי' מיט דען יונגין [פרינצין] זענין דאר נישטאנדין אונ'",
+   "fixed": "אלי חשובי' מיט דען יונגין [פרינצין] זענין דאר גישטאנדין אונ'",
+   "conf": "high",
+   "why": "נישטאנדין -> גישטאנדין (ג not נ)"
+  },
+  {
+   "line": 6,
+   "ocr": "וואלין צו זעהין אלזו האט דער אב\"ד מהור\"ר מאיר) גיזאגט החתן",
+   "fixed": "וואלין צו זעהין אלזו האט דער אב\"ד מהור\"ר מאיר1) גיזאגט החתן",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 25,
+   "ocr": "פאר שטעלטי איין טויטין טאנץ) גימכט איזט זער ראר)",
+   "fixed": "פאר שטעלטי איין טויטין טאנץ4) גימכט איזט זער ראר5)",
+   "conf": "high",
+   "why": "missing footnote numbers 4 and 5"
+  },
+  {
+   "line": 27,
+   "ocr": "פארטיגיזען וואר מנקין) אייניר] האט גיהיישין מוקאטי7)",
+   "fixed": "פארטיגיזען וואר מנקין6) אייניר] האט גיהיישין מוקאטי7)",
+   "conf": "high",
+   "why": "missing footnote number 6"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) R. Meir Raudnitz, nachmals in Wesel",
+  "2) verkleidet",
+  "3) allerhand Possen",
+  "4) Todtentanz",
+  "5) rar = herrlich",
+  "6) Portugiesen, worunter",
+  "7) Mocatti."
+ ],
+ "raw_answer": ""
+}

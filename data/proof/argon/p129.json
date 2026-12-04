@@ -1,0 +1,92 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 129,
+ "width": 2000,
+ "seconds": 22.4,
+ "cost": 0.027752,
+ "usage": {
+  "prompt_tokens": 2603,
+  "completion_tokens": 867,
+  "total_tokens": 3470,
+  "cost": 0.027752,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.027752,
+   "upstream_inference_prompt_cost": 0.010412,
+   "upstream_inference_completions_cost": 0.01734
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "u",
+   "fixed": "",
+   "conf": "high",
+   "why": "stray OCR artifact before line 2"
+  },
+  {
+   "line": 2,
+   "ocr": "שסילן יאריק אביר אין דעם איש וא אלכיש האבין פאיר",
+   "fixed": "שפילין וואלין אביר אין דעם אליש זיא זולכיש האבין פאר",
+   "conf": "high",
+   "why": "שפילין וואלין ... אליש זיא זולכיש ... פאר"
+  },
+  {
+   "line": 3,
+   "ocr": "ניהאט אונ' זאלכיש מייני לייט צו פאר שטין געבין אונ' ניט",
+   "fixed": "גיהאט אונ' זאלכיש מייני לייט צו פאר שטין געבין אונ' ניט",
+   "conf": "high",
+   "why": "גיהאט (ג not נ)"
+  },
+  {
+   "line": 5,
+   "ocr": "האב איך לבעלי זציל ולאמי שתי' געזאגט איך דיא זעלבי ארצינייא",
+   "fixed": "האב איך לבעלי זצ\"ל ולאמי שתי' געזאגט איך דיא זעלבי ארצינייא",
+   "conf": "high",
+   "why": "זצ\"ל (quote mark, not י)"
+  },
+  {
+   "line": 19,
+   "ocr": "עמי גיוועזין דאז איך ענטליך מייני ווארטירש מייני זאג אם)",
+   "fixed": "עמי גיוועזין דאז איך ענטליך מייני ווארטירש מייני זאג אם4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 21,
+   "ocr": "ד(רוי) (ויר]ף) וואז צו מיינר הויז האלטונג גיהערט עצמו אין",
+   "fixed": "ד(רוי)[ויר]ף5) וואז צו מיינר הויז האלטונג גיהערט עצמו אין",
+   "conf": "high",
+   "why": "ד(רוי)[ויר]ף5) - no space, bracket [, footnote 5"
+  },
+  {
+   "line": 23,
+   "ocr": "דיא גזירה מן המקום ב\"ה איזט נשכחתי כמת מלב') וויא אויז",
+   "fixed": "דיא גזירה מן המקום ב\"ה איזט נשכחתי כמת מלב6) וויא אויז",
+   "conf": "high",
+   "why": "מלב6) - footnote 6 instead of '"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) ist es jedoch ein Rathschluss",
+  "2) honoriren",
+  "3) in die Synagoge gegangen",
+  "4) meine Wärter, meine Säugamme",
+  "5) Nothdurft",
+  "6) Ps. 31, 13 und Pesachim f. 54 b; vgl. Raschi zu 1. Mos. 37, 35."
+ ],
+ "raw_answer": ""
+}

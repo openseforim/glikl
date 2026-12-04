@@ -1,0 +1,90 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 266,
+ "width": 2000,
+ "seconds": 18.8,
+ "cost": 0.02504,
+ "usage": {
+  "prompt_tokens": 2600,
+  "completion_tokens": 732,
+  "total_tokens": 3332,
+  "cost": 0.02504,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02504,
+   "upstream_inference_prompt_cost": 0.0104,
+   "upstream_inference_completions_cost": 0.01464
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "ברחיך געבין אונ' דוא גיאישט לער הין וועק וואור איזט זוא",
+   "fixed": "כרחיך געבין אונ' דוא גיאישט לער הין וועק וואור איזט זוא",
+   "conf": "high",
+   "why": "כרחיך not ברחיך (כ/ב)"
+  },
+  {
+   "line": 4,
+   "ocr": "איין פרעמדי זאך מער ער הערט1) ניווארין וויא וואול דוא",
+   "fixed": "איין פרעמדי זאך מער ער הערט1) גיווארין וויא וואול דוא",
+   "conf": "high",
+   "why": "גיווארין not ניווארין (ג/נ)"
+  },
+  {
+   "line": 7,
+   "ocr": "גידאנקין דען אין הקומץ משביע את הארי) אונ' בוודאי איזט",
+   "fixed": "גידאנקין דען אין הקומץ משביע את הארי2) אונ' בוודאי איזט",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 13,
+   "ocr": "זוייטין וועג האב איך צו גין אונ' וויא וויניג צערונג האב",
+   "fixed": "ווייטין וועג האב איך צו גין אונ' וויא וויניג צערונג האב",
+   "conf": "high",
+   "why": "ווייטין not זוייטין (ו/ז)"
+  },
+  {
+   "line": 18,
+   "ocr": "זוייל דער בן אדם זיך בייא לעבין אונ' פריש אונ' גיזונד'",
+   "fixed": "ווייל דער בן אדם זיך בייא לעבין אונ' פריש אונ' גיזונד",
+   "conf": "high",
+   "why": "ווייל not זוייל (ו/ז); speck in margin after גיזונד is not an apostrophe"
+  },
+  {
+   "line": 20,
+   "ocr": "וועק געבין בי אדם קרוב לעצמו, נון דענק זיך דער בן אדם",
+   "fixed": "וועק געבין כי אדם קרוב לעצמו, נון דענק זיך דער בן אדם",
+   "conf": "high",
+   "why": "כי not בי (כ/ב)"
+  },
+  {
+   "line": 22,
+   "ocr": "טענין בוים) בתורתינו הקדושה דער האט אלזו גיטאן וואז",
+   "fixed": "טענין בוים4) בתורתינו הקדושה דער האט אלזו גיטאן וואז",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) erhört",
+  "2) Berachoth f. 3",
+  "3) f. 67 b",
+  "4) Tannenbäume."
+ ],
+ "raw_answer": ""
+}

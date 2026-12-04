@@ -1,0 +1,53 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 287,
+ "width": 2000,
+ "seconds": 6.6,
+ "cost": 0.0158,
+ "usage": {
+  "prompt_tokens": 2665,
+  "completion_tokens": 257,
+  "total_tokens": 2922,
+  "cost": 0.0158,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0158,
+   "upstream_inference_prompt_cost": 0.01066,
+   "upstream_inference_completions_cost": 0.00514
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 7,
+   "ocr": "דורך איין ווישטינייא ניפלויגן אום זיין לייב צו בישערמין אביר",
+   "fixed": "דורך איין ווישטינייא גיפלויגן אום זיין לייב צו בישערמין אביר",
+   "conf": "high",
+   "why": "ניפלויגן -> גיפלויגן (ג not נ)"
+  },
+  {
+   "line": 9,
+   "ocr": "אלזו איזט דער שטרייט נישטילט גיווארין אביר נימיץ האט",
+   "fixed": "אלזו איזט דער שטרייט גישטילט גיווארין אביר נימיץ האט",
+   "conf": "high",
+   "why": "נישטילט -> גישטילט (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Vertaumelung = Verwirrung",
+  "2) antworten."
+ ],
+ "raw_answer": ""
+}

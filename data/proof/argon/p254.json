@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 254,
+ "width": 2000,
+ "seconds": 12.8,
+ "cost": 0.018508,
+ "usage": {
+  "prompt_tokens": 2632,
+  "completion_tokens": 399,
+  "total_tokens": 3031,
+  "cost": 0.018508,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018508,
+   "upstream_inference_prompt_cost": 0.010528,
+   "upstream_inference_completions_cost": 0.00798
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "ויקמן דאר אך בך הי האב מערשנ ישבש אם מדר",
+   "fixed": "גיקומין דאר איך מיך תכף האב פערטיג גימאכט אום ווידר",
+   "conf": "high",
+   "why": "whole line garbled in OCR"
+  },
+  {
+   "line": 6,
+   "ocr": "ריזלוטציא) גיזאגט זוא אונ' אלזו מוז עש זיין אונ' אנדרשט",
+   "fixed": "ריזלוטציא1) גיזאגט זוא אונ' אלזו מוז עש זיין אונ' אנדרשט",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 9,
+   "ocr": "איך אייך טוט מיר דען גיפאלין אונ' בלייבט היד ביזקין נאך",
+   "fixed": "איך אייך טוט מיר דען גיפאלין אונ' בלייבט היר ביזקין נאך",
+   "conf": "high",
+   "why": "היד -> היר (ר not ד)"
+  },
+  {
+   "line": 16,
+   "ocr": "על איזה פרסאות לכבוד וואלין מיט ציאין, אין מיטילשט?)",
+   "fixed": "על איזה פרסאות לכבוד וואלין מיט ציאין, אין מיטילשט2)",
+   "conf": "high",
+   "why": "footnote number 2 read as ?"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Resolution",
+  "2) mittlerweile."
+ ],
+ "raw_answer": ""
+}

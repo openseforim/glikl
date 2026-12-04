@@ -1,0 +1,85 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 149,
+ "width": 2000,
+ "seconds": 17.9,
+ "cost": 0.023676,
+ "usage": {
+  "prompt_tokens": 2659,
+  "completion_tokens": 652,
+  "total_tokens": 3311,
+  "cost": 0.023676,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023676,
+   "upstream_inference_prompt_cost": 0.010636,
+   "upstream_inference_completions_cost": 0.01304
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "השוב בחור גיוועזין אונ' [גאר] וואול גילערניט אביר בעו\"ה יונג",
+   "fixed": "חשוב בחור גיוועזין אונ' [גאר] וואול גילערניט אביר בעו\"ה יונג",
+   "conf": "high",
+   "why": "השוב -> חשוב (ח with broken left leg)"
+  },
+  {
+   "line": 4,
+   "ocr": "זער בידויארט האבין, נון יו' א' לאחר החתנה האבין מיר",
+   "fixed": "זער בידויארט האבין, נון יו' א' לאחר החתונה האבין מיר",
+   "conf": "high",
+   "why": "החתנה -> החתונה"
+  },
+  {
+   "line": 8,
+   "ocr": "כמו שנאמר וילך למסעיו1), אלזו זענין מיר ווידר ניקומין",
+   "fixed": "כמו שנאמר וילך למסעיו1), אלזו זענין מיר ווידר גיקומין",
+   "conf": "high",
+   "why": "ניקומין -> גיקומין"
+  },
+  {
+   "line": 14,
+   "ocr": "דען איזט גאר איין הולים') אונ' דאז ספינה ווערט זער",
+   "fixed": "דען איזט גאר איין הולים4) אונ' דאז ספינה ווערט זער",
+   "conf": "high",
+   "why": "footnote 4"
+  },
+  {
+   "line": 15,
+   "ocr": "גירומפילטי) אלזו זענין מיר אין דאז ספינה גיקומן אונ' האבין",
+   "fixed": "גירומפילט5) אלזו זענין מיר אין דאז ספינה גיקומן אונ' האבין",
+   "conf": "high",
+   "why": "footnote 5 instead of י"
+  },
+  {
+   "line": 16,
+   "ocr": "אונזיר גזינד אין דען רויף) גילאזין דאז איזט אלזו פיל אלז",
+   "fixed": "אונזיר גזינד אין דען רויף6) גילאזין דאז איזט אלזו פיל אלז",
+   "conf": "high",
+   "why": "footnote 6"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) I. Mos. 13, 3",
+  "2) Delfzÿl",
+  "3) Dollart",
+  "4) Walm = Wasserwirbel",
+  "5) gerüttelt",
+  "6) Roef = Kajüte."
+ ],
+ "raw_answer": ""
+}

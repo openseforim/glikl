@@ -1,0 +1,69 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 199,
+ "width": 2000,
+ "seconds": 22.4,
+ "cost": 0.019552,
+ "usage": {
+  "prompt_tokens": 2613,
+  "completion_tokens": 455,
+  "total_tokens": 3068,
+  "cost": 0.019552,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019552,
+   "upstream_inference_prompt_cost": 0.010452,
+   "upstream_inference_completions_cost": 0.0091
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "ר ער יש דא ד דא פה אל ק א ני",
+   "fixed": "דען ער גימיינט דאז זיך דיא מכה זולט שיקן1) וויא דער",
+   "conf": "high",
+   "why": "entire line garbled in OCR"
+  },
+  {
+   "line": 16,
+   "ocr": "ע\"ה איך וויים ניקש צו ביפעהלין מיין פרא דיא וויים פון",
+   "fixed": "ע\"ה איך ווייס ניקש צו ביפעהלין מיין פרא דיא ווייס פון",
+   "conf": "high",
+   "why": "וויים -> ווייס twice (ס not ם)"
+  },
+  {
+   "line": 21,
+   "ocr": "אן ניפאנגין וויסט איר ניט וואש דער מער איזט לאט מיין",
+   "fixed": "אן גיפאנגין וויסט איר ניט וואש דער מער איזט לאט מיין",
+   "conf": "high",
+   "why": "ניפאנגין -> גיפאנגין (ג not נ)"
+  },
+  {
+   "line": 25,
+   "ocr": "נאך האט ר' פייבש נאך איין אונ' אנדיר') מיט אים רידן",
+   "fixed": "נאך האט ר' פייבש נאך איין אונ' אנדיר4) מיט אים רידן",
+   "conf": "high",
+   "why": "אנדיר') -> אנדיר4) (footnote 4)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) schicken = [zur Operation] eignen",
+  "2) vordem",
+  "3) שני לוחות הברית, das Werk des R. Jesaja Hurwitz",
+  "4) das Eine und das Andere."
+ ],
+ "raw_answer": ""
+}

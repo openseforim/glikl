@@ -8,7 +8,7 @@ SUBTITLE = "The memoirs of a Jewish merchant woman of Hamburg (1691–1719), Wes
 EDITION = "ed. David Kaufmann, Frankfurt am Main 1896"
 SCAN_NAME = "the archive.org scan"
 NOTES_HEAD = "Kaufmann's glosses"
-REST = "Books 3–7"
+REST = ""   # the whole memoir is translated (04-Dec-2026)
 
 # A page file is a printed page (p001 = p. 1). Google scanned the book from the back, so printed page N is
 # PDF page 479 - N; the page images are those made for the Kaggle OCR run (batch 4).
@@ -98,7 +98,7 @@ abridged).</li>
 WORK = {"schema": 1, "slug": "glikl", "order": 40, "kind": "translation",
         "title": "Glikl of Hameln, *Zikhroynes*", "short_title": "*Zikhroynes*", "title_he": TITLE_HE,
         "author": "Glikl bas Leyb of Hameln (1646–1724)",
-        "status_label": "In progress · Books 1–2 (pp. 1–74)",
+        "status_label": "Complete · 7 books, 24 parts",
         "start": "part-01.html", "start_label": "Book 1: Why I write",
         "summary": "The memoirs of a Jewish merchant woman of Hamburg and Metz, the Yiddish original with an English translation.",
         "base_edition": {"label": "ed. Kaufmann, Frankfurt 1896; archive.org scan",

@@ -1,0 +1,98 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 127,
+ "width": 2000,
+ "seconds": 20.2,
+ "cost": 0.026436,
+ "usage": {
+  "prompt_tokens": 2649,
+  "completion_tokens": 792,
+  "total_tokens": 3441,
+  "cost": 0.026436,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026436,
+   "upstream_inference_prompt_cost": 0.010596,
+   "upstream_inference_completions_cost": 0.01584
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "——,—",
+   "fixed": "",
+   "conf": "high",
+   "why": "spurious OCR line before line 1"
+  },
+  {
+   "line": 4,
+   "ocr": "לב מלכים ביר ה''), אונ' דיא מתגות פום מלך בשר ודם",
+   "fixed": "לב מלכים ביר ה'1), אונ' דיא מתנות פום מלך בשר ודם",
+   "conf": "high",
+   "why": "footnote 1) instead of '), מתנות instead of מתגות"
+  },
+  {
+   "line": 8,
+   "ocr": "אונ' נידולדיג אין אייער ליידין אונ' דינט גאט דען אלמעכטיגין",
+   "fixed": "אונ' גידולדיג אין אייער ליידין אונ' דינט גאט דען אלמעכטיגין",
+   "conf": "high",
+   "why": "גידולדיג instead of נידולדיג"
+  },
+  {
+   "line": 19,
+   "ocr": "נאך אונזרי ווערקין זולכיש דארום אך כיט גידולט אויז צו",
+   "fixed": "נאך אונזרי ווערקין זולכיש דארום אך מיט גידולט אויז צו",
+   "conf": "high",
+   "why": "מיט instead of כיט (damaged מ)"
+  },
+  {
+   "line": 20,
+   "ocr": "האלטין כשם שמברכין על הטובה כך מברכין על הרעה),",
+   "fixed": "האלטין כשם שמברכין על הטובה כך מברכין על הרעה4),",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 21,
+   "ocr": "איין גיטרייאר דינר בייא איין מלך בשר. ודם וואגיט לייב",
+   "fixed": "איין גיטרייאר דינר בייא איין מלך בשר ודם וואגיט לייב",
+   "conf": "high",
+   "why": "stray ink mark read as period after בשר"
+  },
+  {
+   "line": 25,
+   "ocr": "דאך ניט וויים וויא לנג עש גיווערט אביר דיא בילונונג פון",
+   "fixed": "דאך ניט ווייס וויא לנג עש גיווערט אביר דיא בילונונג פון",
+   "conf": "high",
+   "why": "ווייס (with ס) instead of וויים (with ם)"
+  },
+  {
+   "line": 26,
+   "ocr": "אונזרן גאט ווארטי) אימיר אונ' איביג אלזו וואול אליש ער",
+   "fixed": "אונזרן גאט ווארט5) אימיר אונ' איביג אלזו וואול אליש ער",
+   "conf": "high",
+   "why": "footnote 5) instead of י)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Prov. 21, 1",
+  "2) denen, die ihnen fürchten",
+  "3) Vergänglichkeit",
+  "4) Berach. IX, 5",
+  "5) währt"
+ ],
+ "raw_answer": ""
+}

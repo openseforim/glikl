@@ -1,0 +1,52 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 151,
+ "width": 2000,
+ "seconds": 20.3,
+ "cost": 0.015084,
+ "usage": {
+  "prompt_tokens": 2676,
+  "completion_tokens": 219,
+  "total_tokens": 2895,
+  "cost": 0.015084,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015084,
+   "upstream_inference_prompt_cost": 0.010704,
+   "upstream_inference_completions_cost": 0.00438
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "מתוודה ניוועזין אונ' אל מיין אן דאכט להמקום ב\"ה גידאכט",
+   "fixed": "מתוודה גיוועזין אונ' אל מיין אן דאכט להמקום ב\"ה גידאכט",
+   "conf": "high",
+   "why": "ניוועזין -> גיוועזין (ג not נ)"
+  },
+  {
+   "line": 28,
+   "ocr": "איזט בעלי זצ\"ל פרוי') גיוועזין דאז מיר נור לינת לילה",
+   "fixed": "איזט בעלי זצ\"ל פרוי1) גיוועזין דאז מיר נור לינת לילה",
+   "conf": "high",
+   "why": "footnote call 1) read as ')"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) froh."
+ ],
+ "raw_answer": ""
+}

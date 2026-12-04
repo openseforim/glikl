@@ -1,0 +1,60 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 175,
+ "width": 2000,
+ "seconds": 8.9,
+ "cost": 0.017276,
+ "usage": {
+  "prompt_tokens": 2709,
+  "completion_tokens": 322,
+  "total_tokens": 3031,
+  "cost": 0.017276,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017276,
+   "upstream_inference_prompt_cost": 0.010836,
+   "upstream_inference_completions_cost": 0.00644
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 5,
+   "ocr": "דיך אין דיינר טויטש נוט2) נפירט וואז האשטו גירעט אונ' זוא",
+   "fixed": "דיך אין דיינר טויטש נוט2) גפירט וואז האשטו גירעט אונ' זוא",
+   "conf": "high",
+   "why": "נפירט -> גפירט"
+  },
+  {
+   "line": 17,
+   "ocr": "נישטארבין עש מויכט מיר אך איין מאלט זוא גין אונ' האט",
+   "fixed": "גישטארבין עש מויכט מיר אך איין מאלט זוא גין אונ' האט",
+   "conf": "high",
+   "why": "נישטארבין -> גישטארבין"
+  },
+  {
+   "line": 18,
+   "ocr": "דען קיניג קרעזיס ווידר ביגנעדינט אונ' אים זיין לעבין אונ'",
+   "fixed": "דען קיניג קרעזיס ווידר ביגנעדיגט אונ' אים זיין לעבין אונ'",
+   "conf": "high",
+   "why": "ביגנעדינט -> ביגנעדיגט"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) allsofort",
+  "2) Todesnoth."
+ ],
+ "raw_answer": ""
+}

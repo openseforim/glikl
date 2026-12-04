@@ -1,0 +1,89 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 275,
+ "width": 2000,
+ "seconds": 17.3,
+ "cost": 0.024852,
+ "usage": {
+  "prompt_tokens": 2633,
+  "completion_tokens": 716,
+  "total_tokens": 3349,
+  "cost": 0.024852,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024852,
+   "upstream_inference_prompt_cost": 0.010532,
+   "upstream_inference_completions_cost": 0.01432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "ניגעבין וויא פולנין ווערט עש איזט זולכיש גישעהין בשנת",
+   "fixed": "גיגעבין וויא פולגין ווערט עש איזט זולכיש גישעהין בשנת",
+   "conf": "high",
+   "why": "גיגעבין not ניגעבין, פולגין not פולנין"
+  },
+  {
+   "line": 6,
+   "ocr": "סיון תניט אונ' דרין גידאכט וויא ר' הירץ לוי איין אלמן",
+   "fixed": "סיון תנ\"ט אונ' דרין גידאכט וויא ר' הירץ לוי איין אלמן",
+   "conf": "high",
+   "why": "תנ\"ט not תניט"
+  },
+  {
+   "line": 10,
+   "ocr": "זעהין ניוועזין איזט אדם יראה לעינים1) והמקום יראה בלב,",
+   "fixed": "זעהין גיוועזין איזט אדם יראה לעינים1) והמקום יראה בלב,",
+   "conf": "high",
+   "why": "גיוועזין not ניוועזין"
+  },
+  {
+   "line": 19,
+   "ocr": "גישריבן איך בין ד\"י שנים אלמנה גיוועזין\") אונ' ניא מאליש",
+   "fixed": "גישריבן איך בין ד\"י שנים אלמנה גיוועזין2) אונ' ניא מאליש",
+   "conf": "high",
+   "why": "footnote 2) not \")"
+  },
+  {
+   "line": 22,
+   "ocr": "אשכנז ביקומין קענין אביר מיך ניא מאלש צו ריזילפירין)",
+   "fixed": "אשכנז ביקומין קענין אביר מיך ניא מאלש צו ריזילפירין3)",
+   "conf": "high",
+   "why": "missing footnote number 3"
+  },
+  {
+   "line": 27,
+   "ocr": "האבן מיר ניט פיל פילפולים מיט גיהאט האב לבעלי גיגעבי",
+   "fixed": "האבן מיר ניט פיל פילפולים מיט גיהאט האב לבעלי גיגעבי'",
+   "conf": "high",
+   "why": "apostrophe at end of גיגעבי'"
+  },
+  {
+   "line": 29,
+   "ocr": "איך ערשט שטערב קריגן מיין יורשים מיין מעות ווידר אונן",
+   "fixed": "איך ערשט שטערב קריגן מיין יורשים מיין מעות ווידר אונ'",
+   "conf": "high",
+   "why": "אונ' not אונן"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) 1. Sam. 16, 7",
+  "2) F.: גיזעסין",
+  "3) dazu resolviren."
+ ],
+ "raw_answer": ""
+}

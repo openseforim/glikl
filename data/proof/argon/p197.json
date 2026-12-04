@@ -1,0 +1,63 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 197,
+ "width": 2000,
+ "seconds": 9.7,
+ "cost": 0.01858,
+ "usage": {
+  "prompt_tokens": 2675,
+  "completion_tokens": 394,
+  "total_tokens": 3069,
+  "cost": 0.01858,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01858,
+   "upstream_inference_prompt_cost": 0.0107,
+   "upstream_inference_completions_cost": 0.00788
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 21,
+   "ocr": "לבעלי זציל גנגין אונ' גיזאגט גיסי ר' יוסף סג\"ל איזט דרויזן",
+   "fixed": "לבעלי זצ\"ל גנגין אונ' גיזאגט גיסי ר' יוסף סג\"ל איזט דרויזן",
+   "conf": "high",
+   "why": "זצ\"ל not זציל"
+  },
+  {
+   "line": 23,
+   "ocr": "ארין קומין וויא ער אין דער שטויב אנין גיקומין האָט ער",
+   "fixed": "ארין קומין וויא ער אין דער שטויב אנין גיקומין האט ער",
+   "conf": "high",
+   "why": "האט has no qamets"
+  },
+  {
+   "line": 26,
+   "ocr": "גרישין אונ' ביטיר אן גיפנגין צו רופין וויא') מיר דאז איך",
+   "fixed": "גרישין אונ' ביטיר אן גיפנגין צו רופין וויא5) מיר דאז איך",
+   "conf": "high",
+   "why": "footnote 5) not ')"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Wohl Abraham de Fonseca, der Verf. von de peste (Leyden 1712)",
+  "2) מקיא = erbrochen",
+  "3) uneins",
+  "4) Stube",
+  "5) weh!"
+ ],
+ "raw_answer": ""
+}

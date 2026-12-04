@@ -1,0 +1,85 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 97,
+ "width": 2000,
+ "seconds": 27.4,
+ "cost": 0.024784,
+ "usage": {
+  "prompt_tokens": 2696,
+  "completion_tokens": 700,
+  "total_tokens": 3396,
+  "cost": 0.024784,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024784,
+   "upstream_inference_prompt_cost": 0.010784,
+   "upstream_inference_completions_cost": 0.014
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "ווייז1) אן דיך גיקומין שטיט צו דיינר פאר אנטווארטוננ אונ'",
+   "fixed": "ווייז1) אן דיך גיקומין שטיט צו דיינר פאר אנטווארטונג אונ'",
+   "conf": "high",
+   "why": "אנטווארטוננ -> אנטווארטונג (ג not נ)"
+  },
+  {
+   "line": 3,
+   "ocr": "זוערשטו נאט דערינטוועגין צו זייניר צייט רעכין שאפט",
+   "fixed": "ווערשטו גאט דערינטוועגין צו זייניר צייט רעכין שאפט",
+   "conf": "high",
+   "why": "זוערשטו -> ווערשטו, נאט -> גאט"
+  },
+  {
+   "line": 8,
+   "ocr": "פיל דיא זיך דעזין גלייכין אונטר שטאנדין פאר דיזין בינעגינט",
+   "fixed": "פיל דיא זיך דעזין גלייכין אונטר שטאנדין פאר דיזין ביגעגינט",
+   "conf": "high",
+   "why": "בינעגינט -> ביגעגינט (ג not נ)"
+  },
+  {
+   "line": 20,
+   "ocr": "לאקנין) וואלט[,] אליש זיא אביר דען אייט גיטאן אונ' אים דיא",
+   "fixed": "לאקנין4) וואלט[,] אליש זיא אביר דען אייט גיטאן אונ' אים דיא",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 21,
+   "ocr": "קייזירליכי שאטץ אלי צו גישטעלט האט לים ער זיא בייא",
+   "fixed": "קייזירליכי שאטץ אלי צו גישטעלט האט ליס ער זיא בייא",
+   "conf": "high",
+   "why": "לים -> ליס (ס not ם)"
+  },
+  {
+   "line": 23,
+   "ocr": "עלענד) פאר ווייזין אונ' אין דער אינזיל ליזיפון) שיקין, דארין",
+   "fixed": "עלענד5) פאר ווייזין אונ' אין דער אינזיל ליזיפון6) שיקין, דארין",
+   "conf": "high",
+   "why": "missing footnote numbers 5 and 6"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) ordentlicher Weise",
+  "2) befördern",
+  "3) Raum — und stattzugeben",
+  "4) verläugnen",
+  "5) in die Fremde",
+  "6) Lesbos."
+ ],
+ "raw_answer": ""
+}

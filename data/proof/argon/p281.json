@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 281,
+ "width": 2000,
+ "seconds": 36.9,
+ "cost": 0.0208,
+ "usage": {
+  "prompt_tokens": 2650,
+  "completion_tokens": 510,
+  "total_tokens": 3160,
+  "cost": 0.0208,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0208,
+   "upstream_inference_prompt_cost": 0.0106,
+   "upstream_inference_completions_cost": 0.0102
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "איך האב אליש ניטאן אונ' גימיינט מיך פון דער קראנקהייט",
+   "fixed": "איך האב אליש גיטאן אונ' גימיינט מיך פון דער קראנקהייט",
+   "conf": "high",
+   "why": "ניטאן -> גיטאן"
+  },
+  {
+   "line": 3,
+   "ocr": "מיין דאז איך מיך וויל פון דער שיני דאניליא אנטפערין) יוא",
+   "fixed": "מיין דאז איך מיך וויל פון דער שיני דאניליא אנטפערין1) יוא",
+   "conf": "high",
+   "why": "missing footnote number 1)"
+  },
+  {
+   "line": 11,
+   "ocr": "דינר דיא א(י)[]ם זיין היימליכקייט ווישינשאפט חאבין אך קיין",
+   "fixed": "דינר דיא א(י)[ו]ם זיין היימליכקייט ווישינשאפט האבין אך קיין",
+   "conf": "high",
+   "why": "א(י)[]ם -> א(י)[ו]ם, חאבין -> האבין"
+  },
+  {
+   "line": 19,
+   "ocr": "אונ' זאנין ראז ער גאר קיין שלאף האט אך קיין אפיטיט",
+   "fixed": "אונ' זאגין ראז ער גאר קיין שלאף האט אך קיין אפיטיט",
+   "conf": "high",
+   "why": "זאנין -> זאגין (note: ראז is printed with resh)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) entfernen",
+  "2) Spargament, ausgesprengtes Gerücht."
+ ],
+ "raw_answer": ""
+}

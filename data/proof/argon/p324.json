@@ -1,0 +1,38 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 324,
+ "width": 2000,
+ "seconds": 8.0,
+ "cost": 0.01218,
+ "usage": {
+  "prompt_tokens": 2505,
+  "completion_tokens": 108,
+  "total_tokens": 2613,
+  "cost": 0.01218,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01218,
+   "upstream_inference_prompt_cost": 0.01002,
+   "upstream_inference_completions_cost": 0.00216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Schudt IV. 3, 81 sagt von ihm: »R. Abraham Brodt /ein langer/ starcker ansehnlicher Mann /der vor etwan 2. Jahr von Metz hieher beruffen worden/ ist bürtig von Pomisla [d. i. Bunzlau], ein Meil oder 4 von Prag in Böhmen gelegen«.",
+  "2) seit."
+ ],
+ "raw_answer": ""
+}

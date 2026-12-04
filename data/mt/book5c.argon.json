@@ -1,0 +1,243 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 141.4,
+ "cost": 0.201256,
+ "usage": {
+  "prompt_tokens": 12839,
+  "completion_tokens": 7495,
+  "total_tokens": 20334,
+  "cost": 0.201256,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.201256,
+   "upstream_inference_prompt_cost": 0.051356,
+   "upstream_inference_completions_cost": 0.1499
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "איאיר אים עם ק' ר\"ט",
+   "en": "could have helped him with a hundred Reichsthalers, let alone with a thousand Reichsthalers. So he spoke with the merchant: \"You can see well enough that there is nothing to be got here. I will travel with you to Hamburg; my mother and brothers will not forsake me, and after all, you can have me arrested in Hamburg too.\" And my son R. Leyb wrote to me at once: \"I will be with you on Friday. I cannot write you the reason; I will tell you everything by word of mouth.\" I received the letter one day before his arrival."
+  },
+  {
+   "start": "קאן מאן וואול דענקין וויא",
+   "en": "You can well imagine how I felt at heart, and that I could picture nothing good to myself, since I knew well that his father-in-law had taken everything from him and that he was in debt in Hamburg and had nothing with which to pay. But I soon came out of my dream. The next day, Friday, a messenger came to me to say that my son R. Leyb Segal was at the merchant's house, and that I or one of my children should come to him. I was frightened beyond measure and bounds; I could not take a single step. My son R. Mordekhai Segal went to him and brought me the bitter, sorrowful news."
+  },
+  {
+   "start": "נון האבי מיך עם גיסי",
+   "en": "Then I took counsel with my brother-in-law R. Yosef Segal and my brother-in-law R. Eliyahu Segal as to what was to be done here; if it dragged on any longer and other creditors got wind of it, he would plainly be lost. In the end it was decided that a thousand Reichsthalers should be taken from the estate to rescue him from the merchant's hands, and that he should stay with the merchant in his house until evening, and afterwards stay with me until Sunday; and on Sunday early in the morning I should send him to Hameln with my brother-in-law R. Shemuel Bonn, to stay for a time with my son-in-law R. Shemuel in Hameln until we saw what to do with him."
+  },
+  {
+   "start": "נון זאלכיש איזט גישעהין האט",
+   "en": "Now this was done, and it again cost me a great deal of money. My son R. Leyb was in Hameln, and before he came to Hameln he had to pass through Hanover. Although my relative by marriage, the prominent R. Yaakov of Hanover, had great pity on him and showed him great compassion, all this took place without any effect or help. True, they wrote to me soothingly from Hanover and consoled me. I answered them as was fitting and thanked them for their consolation, saying that this alone would not do it, and asking whether they would step in and help so that my son might get back on his feet—he was a young man, God could help him again."
+  },
+  {
+   "start": "אביר צור תשובה ביקומן מן",
+   "en": "But I received as an answer from my relative, the prominent R. Yaakov mentioned above, that he would assist him with five hundred Reichsthalers if my son Natan and my son Mordekhai Segal would give him in writing that they would stand surety for this money. So one can see from this, just as from the story \"To see,\" that one should consider no man a friend unless he has been tested. I would have thought that R. Yaakov, who is a close relative of my children, would have done much more for the honor of my husband, may the memory of the righteous be for a blessing, and would have spent thousands for the honor of his uncle;"
+  },
+  {
+   "start": "אביר וויא שוינט גידאכט, נון",
+   "en": "but as has already been said. Now my son R. Leyb Segal was in Hameln for half a year. After this, the Elector of Brandenburg traveled to Hanover. I learned of this at once and wrote to Hanover to my brother-in-law R. Lipman, asking that he might see to obtaining a safe-conduct from the Elector, may his glory be exalted, so that he could come back to Berlin and see to collecting something of his outstanding debts in order to satisfy his creditors as well. For he was very well regarded by Jews and non-Jews alike, and people knew well how he had lost what was his—that wicked and reckless men, may their names be blotted out, had brought him to ruin, and for our many sins he had been far too good-natured and had trusted everyone."
+  },
+  {
+   "start": "עש זענין נאך עטליכי קטנים",
+   "en": "There were still a few small debts left from which he could pluck a little, and he thought the Holy One, blessed be He, would have mercy and help him get back on his feet. But it seems that Heaven was far too angry with us. So my son R. Leyb Segal moved back to Berlin and began to muddle along a bit again and to trade, stopping up one hole and opening another, as is the way with such people, always thinking to help himself."
+  },
+  {
+   "start": "נון וויא גידאכט דאז איך",
+   "en": "Now, as mentioned, I had bound my dear, pious daughter by a penalty clause in Berlin at a time when I thought my son was sitting in prosperity. But at present, when for our many sins things had turned out so unhappily, Berlin had become hateful to me. Moreover, my son R. Leyb told me that the bridegroom did not have as much as they had pledged to him in writing; even though he himself had attested to it, he had already been stuck in his troubles at that time, and the bridegroom's family had assisted him with money—to his ruin, for our many sins—so that he had been forced to write to me whatever they wished."
+  },
+  {
+   "start": "איך האב זאלכיש מיין פריינט",
+   "en": "I made this known to my relatives and to other people, for the time for the sorrowful wedding had arrived. Then they wrote from Berlin that the bridegroom had no more than three thousand five hundred Reichsthalers and his half of a house. Now I did not want to go through with the match, since they had not kept their word to me according to the betrothal articles. Thus the letter-writing and the warnings lasted for more than a year, until—to God be it lamented—I was dragged into it literally by the hair, and in the end had to resolve to travel to Berlin with my daughter and hold the wedding there."
+  },
+  {
+   "start": "בתי ע\"ה איר נדוני' איזט",
+   "en": "The dowry of my daughter, peace be upon her, remained here in Hamburg at interest, and the bridegroom's dowry was likewise placed at interest with trustworthy men in Berlin. Even though I traveled to that sorrowful wedding with little joy—first on account of my son R. Leyb Segal, as I knew that I would find scant pleasure there, and second because the match was altogether hateful to me, and for our many sins its end proved what its beginning had been, as will follow further on—I nevertheless traveled to Berlin with my daughter, peace be upon her, for the wedding, and stayed as a guest with my son R. Leyb."
+  },
+  {
+   "start": "אויב מיר שונט איזט זער",
+   "en": "Even though it pained me greatly, for because of our many sins I had little joy from my son, I overcame my feelings and let nothing show, thinking: I do not want to spoil my child's wedding festivities. Shall I now write of my son's condition? May God have mercy! What is there to write at length? The poor fellow did all he could, running and rushing about. But as I have already said, even though my heart was literally bursting inside me, I did not want to show any visible grief."
+  },
+  {
+   "start": "אלזו איזט החתנה תוך ששון",
+   "en": "And so the wedding was concluded in joy and gladness, with all honor. The prominent R. Yuda Berlin and his wife and all the members of his household did us the honor of attending the wedding, so that the whole world marveled at it, for they had never been to any Viennese wedding. They also gave the bride a handsome gift as a wedding present, and after the wedding they invited us along with the bride and groom and made a very grand banquet."
+  },
+  {
+   "start": "נון וויא דאז פאר בייא",
+   "en": "Now when that was over, we made ready to travel home again, but with such misery and heaviness of heart, because for our many sins I saw the wretched state of my son R. Leyb Segal before my eyes; yet I comforted myself with the sole hope that \"perhaps He will have mercy\" [Lam 3:29]⚠1 and the Omnipresent, blessed be He, would help him again so that he might get back on his feet. So we traveled to Hamburg and left my dear, pious daughter in Berlin, whom for our many sins I was never to see again—even though our sorrowful hearts already foreboded this to both of us."
+  },
+  {
+   "start": "דען עש איזט ניט בישרייבליך",
+   "en": "For the grief that my dear, pious daughter and I suffered together cannot be described; it was just as if it had been decreed before us that we were never to see each other again in this sorrowful, sinful world. And so we parted from one another forever. When I came to Hamburg, with every post I had fairly cheerful letters from my daughter, may she live. Although she had great grief and heartbreak on account of my son R. Leyb Segal, yet like a pious, sensible child she did not want to mention anything of it to me so as not to grieve me, and it seems she took all that great sorrow and grief upon her own pious, dear heart alone."
+  },
+  {
+   "start": "דען חדשים לבקרים אלי יום",
+   "en": "For \"new every morning\" [Lam 3:23], every day brought something new, until for our many sins he could no longer hold out in Berlin and had to flee Berlin again, and came to Altona under the protection of the President. What grief, distress, and heartbreak I endured on account of this and from his creditors—may it be an atonement for our sins! Moreover, every single day it cost me a great deal of money. My son fell mortally ill; every day I sent two doctors from Hamburg to Altona, along with his nurses and his other needs, which again cost me a great deal of money, until at last he recovered."
+  },
+  {
+   "start": "לאחר זה איזט בתי הצנועה",
+   "en": "After this, my modest daughter Hendele, peace be upon her, fell ill in Berlin—an illness for which, for our many sins, she had to pay with her young blood, to the greatest heartache of myself and of all the people who knew her. Oh, my God, what a harsh punishment that was! Such a dear, fine young person, like a fir tree, possessing every grace and piety, such that she could well have taken her place beside our Matriarchs! And what grief all the people in all Berlin showed, and especially her mother-in-law, who loved her dearly, cannot be described. But what does all that help my sorrowful mother's heart? It was seventeen weeks after her wedding. Now I do not wish to dwell on this any longer and tear open my wounds anew."
+  },
+  {
+   "start": "לאחר השבעה ימי' האט בני",
+   "en": "After the seven days of mourning, my son R. Leyb Segal sent to me, asking me to come to him. When I came to him—\"Allon-bakhuth\" [Gen 35:8]! He wept and I wept. My son R. Leyb comforted me as best he could. After that he said to me: \"My dear mother, what will become of my wretched state? I am a young man, going about as an idle laborer. My modest sister, peace be upon her, has died and left no offspring, for our many sins; her husband must return her dowry, which belongs to my brothers. If my brothers would have mercy on me just this once more and help me with that money, so that I could make a settlement with my creditors and be able to come into Hamburg, then I think that with the help of Heaven I could well make a living again.\""
+  },
+  {
+   "start": "מיין ביטריפטיש לב איזט מיר",
+   "en": "My sorrowful heart was heavy and full; I could not answer him for bitter, sorrowful tears. Then I said: \"What wickedness this is of you! You know how much your pious brothers have already lost through you, and for our many sins they literally cannot bear any more. And now, when against their will they receive this bit of sorrowful money, you want to tear that too out of their bitterly grieving hearts!\" So he and I both wailed and cried pitiably for an hour, and neither of us could speak another word to the other. Silently I put on my rain-cloak and went home to Hamburg crying and bitterly lamenting, and said nothing to any of my children."
+  },
+  {
+   "start": "אביר בני ר' ליב ע\"ה",
+   "en": "But my son R. Leyb, peace be upon him, did not let up; he sent to my children and begged them so much that, being the merciful children they already were, they promised to help him with it. This was carried out within a short time: he came to an agreement with his creditors and thus came to me in town. When my relative by marriage R. Hirsh Berliner learned of this, he sent his daughter, R. Leyb's wife, along with a child to me in Hamburg as well, and gave his daughter two Reichsthalers every week for her living expenses. Now what was I to do? I had to put up with it all."
+  },
+  {
+   "start": "איך האב באותו פעם גאר",
+   "en": "At that time I was trading very briskly in goods, so that every month I sold more than five or six hundred Reichsthalers' worth of goods; besides this, I traveled every year to the Brunswick fair, twice each year, taking in several thousands at every fair, so that I could have borne the loss I had suffered with my son R. Leyb if only I had had peace of mind. I traded very well in goods: I had goods brought from Holland, I also bought and resold many goods in Hamburg, and I had my own shop with goods. Nor did I spare myself: I traveled in summer and in winter, and ran about town the whole day long."
+  },
+  {
+   "start": "צו דעם האב איך איין",
+   "en": "In addition, I had a fine trade in seed pearls: I bought them by the ounce from all the Jews, selected and sorted them, and resold them in all the places where I knew they were in demand. I had great credit; if I had wanted to have twenty thousand Reichsthalers Banco at the Exchange during a single Exchange hour, I could have got it. \"Yet all this is worth nothing to me\" [Esth 5:13] when I saw my son R. Leyb Segal before me—a fine young man, a scholar, a pious person—going to ruin like this."
+  },
+  {
+   "start": "אלזו פ\"א צו אים גיזאגט",
+   "en": "So one day I said to him: \"Listen to me. For our many sins, I see no future for you. I am engaged in a large business and it is becoming a bit too heavy for me. Help me in my business, and I will give you two percent of everything I sell.\" Who was happier than my son R. Leyb? He accepted this with great joy and was very diligent, and he could well have got back on his feet if his own good nature had not ruined him. Now through my connections he became very well known among the merchants and had credit with them, and he had almost everything of mine under his hands."
+  },
+  {
+   "start": "בני ר' יוסף סג\"ל איזט",
+   "en": "My son R. Yosef Segal was at that time a boy of fourteen years, a very fine child and very well learned. So I wanted very much to send him away to study, and did not know where I should send him. Now there was a tutor at Itzik Polack's, a fine young man and a great scholar from Lissa. He heard that I wanted to send my son away to study, so he came to me and spoke with me: since he had heard that I wanted to send my son Yosef away to study, I should entrust the boy to him; he did not ask a single penny for board or tuition until two years had passed, and he would train him so that he would read the Talmud with Tosafot perfectly."
+  },
+  {
+   "start": "איך האבי נאך אים גיפראגט",
+   "en": "I inquired about him and everyone advised me to do it. So I drew up a contract with him and sent my son in the name of the God of Israel with his teacher to Lissa. I received letters from him from Lissa about his safe arrival, and indeed had letters almost every week saying that he was well pleased with his teacher and was studying earnestly; I desired nothing more."
+  },
+  {
+   "start": "איין ד\"י יום דאר נאך",
+   "en": "Some fourteen days later, my son R. Yosef Segal wrote and begged me earnestly to send his teacher board money and tuition for a half-year's term: although I was not obliged to do so, there was at present a great dearth in Lissa, so that his teacher had to worry about where to get money, and this hindered them somewhat in their studies; whereas if he did not have this worry, they could study all the more diligently. He had other boys from Hamburg whose parents all sent him money, so I should not hold back either. Now it mattered little to me whether I paid the money early or late, so I remitted his money to him for half a year. Thus everything was fine, and I also heard from travelers passing through that they were studying diligently."
+  },
+  {
+   "start": "אביר וויא דאש חצי שנה",
+   "en": "But when the half-year was nearly over, I received a letter from my son R. Yosef Segal on the eve of the holy Sabbath, just as people were about to go to the synagogue. In the letter it stood word for word as follows: \"My dear mother, you know well that all my days I have been a faithful child to you and have never gone against you; therefore you will surely not withdraw your faithful motherly love from me, and you will surely not allow me to be handed over into the hands of the uncircumcised. For my dear mother must know that the community of Lissa here owes a great deal to the noblemen, and they cannot pay the noblemen either principal or interest; and because the community council knows no way out, they want to hand the German Jews' children over to the noblemen as pledges, since the German Jews will surely have to ransom them."
+  },
+  {
+   "start": "זולכיש האבין דיא פרנסי' בסוד",
+   "en": "The community leaders told this in the strictest secrecy to the teachers who have German Jewish children, and a young man who is my good friend revealed it to me in secret. Therefore I did not write to you myself, but had it done through this young man, for my teacher keeps far too close a watch over me and reads all my letters. Therefore, my dear mother, look to God the Almighty and write to Tockels's son-in-law to give me fifty or sixty Reichsthalers so that I can settle with my teacher and have him send me away in the strictest secrecy, so that I may escape from their hands."
+  },
+  {
+   "start": "אונ' ביט דיך אום גאטיש",
+   "en": "And I beg you for God's sake, do not delay! For if, God forbid, this should be neglected and I should, Heaven forbid, fall into their hands—this is Poland, it would be all over with me, God forbid! And if it should then come down to money, it would cost ten times as much as it does right now. Therefore, my dear, beloved mother, do not forsake your child for the sake of a trifle of money, and do not let them hand me over into their hands, God forbid; afterwards it is hard before one gets free.\""
+  },
+  {
+   "start": "וויא איך דען בריף גילייאיט",
+   "en": "When I read the letter, a faintness came over me. I had my son R. Mordekhai Segal called and gave him the letter; he too wasterribly frightened, and it was the Sabbath. At the conclusion of the Sabbath we decided together that my son R. Mordekhai should travel at once to Lissa and see to bringing my son R. Yosef home with him. So my son R. Mordekhai traveled to Berlin and from there to Frankfurt an der Oder. But just as he was about to drive out through the gate of Frankfurt an der Oder, my son R. Yosef Segal came driving in through the gate of Frankfurt an der Oder in a little Polish wagon!"
+  },
+  {
+   "start": "בני ר' מרדכי סג\"ל ארזיכט",
+   "en": "My son R. Mordekhai Segal caught sight of him and told my son R. Yosef Segal to get down, and they spoke together: how came he here now so unexpectedly, and what sort of letter was this—which he showed him—that he had written to his mother, may she live? My son R. Yosef Segal looked at the letter, read it, and said: \"What sort of letter is this? I know nothing whatever about this letter! Surely my teacher, may his name be blotted out, wrote it, thinking to get a sum of money out of me, even though he has already got much more money from me than was due him."
+  },
+  {
+   "start": "ער האט מיר אל מיין",
+   "en": "He took all my belongings from me, cut my silver buttons off my coat, and pawned everything. When I wanted to have them back from him, he trumped up a false accusation against me, saying that I had spent it all on sweets and gluttony and had pawned the things myself. When I saw that no good could come of this, I begged Tockels's son-in-law, who had to make a settlement with him, gave him thirty Reichsthalers, took me away from him, and sent me here. And thank God that I have got away from that villain, for he taught me nothing anyway!\""
+  },
+  {
+   "start": "נון בני ר' מרדכי סג\"ל",
+   "en": "Now my son R. Mordekhai Segal was glad that he had met him there, and they drove straight back to Hamburg in their coach. I rejoiced greatly, and at once took a respected tutor into my house and had him taught. Around that time a great affair also took place in Hamburg. There was a householder living in Altona named Avraham Metz, may the Lord avenge his blood, who was married to my kinswoman Sarah, the daughter of Eliyahu Kohen, peace be upon him. Before he came to Hamburg, he had lived in Herford and had been married to the daughter of Leyb Herford; two years after his wedding his wife died, and afterwards he came to Hamburg and married the abovementioned Sarah."
+  },
+  {
+   "start": "איזט איין מאן לערך מן",
+   "en": "He was a man worth some three thousand Reichsthalers or more, but he was a stranger in Hamburg and did not know the customs and trade of the place; so he lost his fortune, and within a few years had lost almost all he had. He lived in Altona and worked as a money-changer. One day, the next morning, his wife came walking into town and asked in the houses of all her relatives whether her husband had not stayed with them overnight;"
+  },
+  {
+   "start": "אביר נאך אלין הרוים פראגין",
+   "en": "but after all her inquiring around, she found no one with whom he had spent that night. The woman began to grieve terribly. Some said she had quarreled with him and so he had run away from her. This went on, it seems to me, for three years, during which everyone said whatever pleased him; some spoke much evil of him, which I do not care to write about that martyr, may the Lord avenge his blood. But for our many sins, such is our human weakness that we often speak with our mouths what our eyes have not seen. Thus poor Sarah remained a living widow for more than three years with her sorrowful orphans, having to let people talk and pass judgment at their pleasure about her husband, may the Lord avenge his blood."
+  },
+  {
+   "start": "לאחר זה איזט איין בעל",
+   "en": "After this, there was a householder of the Hamburg community, a very honest man; though not rich, he supported himself, his wife, and his four sons honestly. He was a money-changer. Now the custom is that the poor money-changers run about the whole day long after their livelihood, and when evening approaches, toward the time of the afternoon prayer, each one comes home, goes to the synagogue, and each has his study-circle where he goes to study, and then goes home to his house. Now night had fallen completely; his wife waited for her husband to come home from his study-circle so that they could eat together, but all her waiting was in vain. The poor woman went around to the houses of all her relatives looking for him, but found nothing; and so, for our many sins, he remained lost."
+  },
+  {
+   "start": "למחרת איזט דיא צעקה איבר",
+   "en": "The next day the outcry was everywhere; one person said he had been seen there, another said something else. At midday, people came together at the Exchange and talked about it. Then R. Zanvil, the son of R. Meir Hekscher, said: \"A maidservant came to me yesterday with a bit of gold and asked whether I had six or seven hundred Reichsthalers; if so, I should go with her, as there was a foreign gentleman in his house who had many things of gold and precious stones for sale. But I had no money, so I did not go with her.\"⚠2"
+  },
+  {
+   "start": "אלזו איזט אייניר דער בייא",
+   "en": "Now a man named Lipman was standing by, and he asked what sort of maidservant she was and how she was dressed. R. Zanvil said she was dressed thus and so. Then Lipman said: \"I know that maidservant, and I also know in whose service she is; I do not expect much good of the master whom that maidservant serves.\" With such rumors they left the Exchange, and each went to his house."
+  },
+  {
+   "start": "דער ליפמאן קומט לביתו אונ'",
+   "en": "Lipman came home and said to his wife: \"Do you know what I am going to tell you? The maidservant who serves the son of the innkeeper at the Shippers' Guild was with R. Zanvil Hekscher and wanted him to come along if he had six or seven hundred Reichsthalers with him. I am afraid that the little man who has been lost went with him, and that he has murdered him.\" At this, his wife struck herself on the head and said: \"For our many sins! Now I remember—that maidservant was with me too, and wanted me or you to come along! You know well what a villain and murderer that innkeeper is; surely that worthy, pious little man lost his life in his house!\""
+  },
+  {
+   "start": "זאגט דיא פרא וועלכי איין",
+   "en": "So said the wife, who was a very capable woman: she would neither rest nor repose until it came to light. Her husband said to her: \"Madwoman! Even if it were so, what could one do? This is Hamburg; one would not dare breathe a word of it!\" And so the matter rested for a few days. It was arranged that the City Council had it proclaimed with the beat of a drum that whoever could give any information about the Jew, whether he was alive or dead, should come forward and tell it; he would have a hundred ducats as a reward, and his name would always remain strictly secret. But no one came forward to say anything. And so it was almost forgotten, as is the way of the world: be a matter ever so urgent and weighty, when no effects follow,"
+  }
+ ],
+ "glosses": {
+  "223.2": "verlassen (to forsake, abandon)",
+  "223.3": "einen Tritt (= Schritt) gehen (to take a step)",
+  "224.1": "Probably Moses Jacob, who died in 1697, the son of Liepmann Cohen; see Kaufmann, Samson Wertheimer, p. 86 n. 1",
+  "224.2": "Effect (effect)",
+  "224.3": "in Mittel zu springen = sich in's Mittel legen (to step in, intervene)",
+  "224.4": "assistiren (to assist)",
+  "224.5": "See above, p. 208",
+  "224.6": "Liepmann Cohen was Glikl's brother-in-law",
+  "224.7": "angewendet (spent, expended)",
+  "225.1": "Brandenburg",
+  "225.2": "salviconductus (safe-conduct)",
+  "225.3": "zupfen (to pluck)",
+  "225.4": "quackeln = wackeln (to totter, muddle along)",
+  "226.1": "bei den Haaren (by the hair)",
+  "227.1": "Compare Kaufmann, Die letzte Vertreibung, p. 215 n. 1",
+  "227.2": "Einwurf oder Darüberwurf, was noch über der Mitgift an Geld gegeben wird (an additional gift of money given over and above the dowry)",
+  "227.3": "gepreit = eingeladen (invited)",
+  "227.4": "gerüstet (made ready, prepared)",
+  "228.1": "Tannenbaum (fir tree)",
+  "228.2": "Genesis 35:8",
+  "229.1": "so meine ich (so I think)",
+  "229.2": "Regenkleid, Mantel (rain-cloak, coat)",
+  "230.1": "gespart = geschont (spared)",
+  "230.2": "Credit (credit)",
+  "230.3": "Börse (Exchange)",
+  "230.4": "פעם אחת = einmal (once)",
+  "231.1": "Lehrgeld (tuition fee)",
+  "231.2": "perfect (perfectly)",
+  "231.3": "רבי לון = Lehrgeld (tuition fee)",
+  "232.1": "On the crushing debt burden of the community of Lissa, compare Perles, Geschichte der Juden in Posen, p. 108 n. 1",
+  "232.2": "Plural of ר', the teachers",
+  "232.3": "Perhaps the son-in-law of the patroness of R. Mordekhai b. Abraham, later rabbi in Berlin, who allegedly took the name Tockels after her; see Landshuth, loc. cit., p. 21",
+  "233.1": "Lappalie (trifle)",
+  "233.2": "davon (from it)",
+  "233.3": "Ohnmacht befallen (overcome by faintness)",
+  "233.4": "ersieht (catches sight of)",
+  "233.5": "unvermuthet (unexpectedly)",
+  "233.6": "F reads: בריף (letter)",
+  "234.1": "See Appendix II: the fragment of Sanwel b. Meir Hekscher's account of this event of 1687",
+  "234.2": "den Banquier gespielt, als Wechsler gelebt (acted as a banker, lived as a money-changer)",
+  "235.1": "F reads: גיזעסין (sat, remained)",
+  "235.2": "Gefallniss = Belieben (pleasure, liking)",
+  "235.3": "F reads: גיזאגט (said)",
+  "236.1": "jetzt erinnere ich mich (now I remember)",
+  "236.2": "Haupt (head, fellow)",
+  "236.3": "tüchtige Frau (capable, energetic woman)",
+  "237.1": "100 Ducaten zum Recompense (100 ducats as a reward)",
+  "237.2": "eifrig (urgent, eager)",
+  "237.3": "Effect (effect)"
+ },
+ "notes": {
+  "1": "אולי ירחם: Lamentations 3:29 has אולי יש תקוה ('perhaps there is hope'); she combines the phrasing with ירחם ('He will have mercy', cf. Isaiah 55:7, Amos 5:15).",
+  "2": "מיט איהם: literally 'with him'; the text switches from the feminine pronoun איר ('with her', referring to דאז מענש, 'the maidservant') to the masculine איהם ('with him', referring either to the foreign gentleman or to the maidservant)."
+ },
+ "raw_answer": ""
+}

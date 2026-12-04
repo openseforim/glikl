@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 130,
+ "width": 2000,
+ "seconds": 19.4,
+ "cost": 0.014584,
+ "usage": {
+  "prompt_tokens": 2631,
+  "completion_tokens": 203,
+  "total_tokens": 2834,
+  "cost": 0.014584,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014584,
+   "upstream_inference_prompt_cost": 0.010524,
+   "upstream_inference_completions_cost": 0.00406
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "דר עני עש שש רכי ער רם א",
+   "fixed": "זיך דער זעלבי מענש שונט דיכט1) זער פרום צו זיין אונ'",
+   "conf": "high",
+   "why": "entire line garbled in OCR"
+  },
+  {
+   "line": 17,
+   "ocr": "אונ' ער ביהילטי אויף זיין עלטיר גור איין קליינין זון פון",
+   "fixed": "אונ' ער ביהילטי אויף זיין עלטיר נור איין קליינין זון פון",
+   "conf": "high",
+   "why": "גור -> נור"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) dünkt",
+  "2) wuschen ihr Zeug",
+  "3) sprudelt über und über."
+ ],
+ "raw_answer": ""
+}

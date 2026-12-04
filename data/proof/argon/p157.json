@@ -1,0 +1,98 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 157,
+ "width": 2000,
+ "seconds": 20.5,
+ "cost": 0.029648,
+ "usage": {
+  "prompt_tokens": 2657,
+  "completion_tokens": 951,
+  "total_tokens": 3608,
+  "cost": 0.029648,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029648,
+   "upstream_inference_prompt_cost": 0.010628,
+   "upstream_inference_completions_cost": 0.01902
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 8,
+   "ocr": "וועק גימוזט אלזו איזט ער גיצאגין לפאמריןם) אונ' זיך אויז",
+   "fixed": "וועק גימוזט אלזו איזט ער גיצאגין לפאמרין3) אונ' זיך אויז",
+   "conf": "high",
+   "why": "footnote 3) misread as ם)"
+  },
+  {
+   "line": 9,
+   "ocr": "גריכט שטאטין) צום ישוב אונ' מעכטיגי קיומים') ביקומין",
+   "fixed": "גריכט שטאטין4) צום ישוב אונ' מעכטיגי קיומים5) ביקומין",
+   "conf": "high",
+   "why": "missing footnote numbers 4) and 5)"
+  },
+  {
+   "line": 10,
+   "ocr": "אונ' האט אך דיא מטבע ב(י) שטאטין ביקומין דאש ער אונ' זונשט",
+   "fixed": "אונ' האט אך דיא מטבע ב(י)שטאטין ביקומין דאש ער אונ' זונשט",
+   "conf": "high",
+   "why": "no space in ב(י)שטאטין"
+  },
+  {
+   "line": 11,
+   "ocr": "קייניר ב(י) ש[(טא)טין דארף ניט ליפרין אונ' דרין גישטאנדין וויא",
+   "fixed": "קייניר ב(י)ש[טא]טין דארף ניט ליפרין אונ' דרין גישטאנדין וויא",
+   "conf": "high",
+   "why": "ב(י)ש[טא]טין: no space, brackets [טא]"
+  },
+  {
+   "line": 13,
+   "ocr": "איין קומיסאריום דאריבר גיזעצט ווארין, נון האט דער ר' משה",
+   "fixed": "איין קומיסאריוס דאריבר גיזעצט ווארין, נון האט דער ר' משה",
+   "conf": "high",
+   "why": "קומיסאריוס ends in ס not ם"
+  },
+  {
+   "line": 16,
+   "ocr": "אונ' זייני קיומי' מיט גשיקט אונ' אן גיהאלטין אויב אים",
+   "fixed": "אונ' זייני קיומי' מיט גשיקט אינ' אן גיהאלטין אויב אים",
+   "conf": "high",
+   "why": "printed אינ' (misprint for אונ')"
+  },
+  {
+   "line": 24,
+   "ocr": "אך זיין חשבון גימאכט דאז אן דיא דריטילש דיא ב(י) שטאטין",
+   "fixed": "אך זיין חשבון גימאכט דאז אן דיא דריטילש דיא ב(י)שטאטין",
+   "conf": "high",
+   "why": "no space in ב(י)שטאטין"
+  },
+  {
+   "line": 25,
+   "ocr": "נישלאגין ווערדין היפשין ריווח אן איזט, אונ' ווען מאן מאה",
+   "fixed": "גישלאגין ווערדין היפשין ריווח אן איזט, אונ' ווען מאן מאה",
+   "conf": "high",
+   "why": "גישלאגין not נישלאגין (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Mühe",
+  "2) Hochschule; die Universität von Helmstädt in Braunschweig, gegründet 1576, aufgehoben 1809",
+  "3) Pommern",
+  "4) Stettin",
+  "5) Schutzbriefe."
+ ],
+ "raw_answer": ""
+}

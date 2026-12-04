@@ -1,0 +1,52 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 213,
+ "width": 2000,
+ "seconds": 19.3,
+ "cost": 0.015472,
+ "usage": {
+  "prompt_tokens": 2578,
+  "completion_tokens": 258,
+  "total_tokens": 2836,
+  "cost": 0.015472,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015472,
+   "upstream_inference_prompt_cost": 0.010312,
+   "upstream_inference_completions_cost": 0.00516
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 16,
+   "ocr": "תי' ג\"ב קומין ולשם ווערין זיך חתן וכלה איינר דען אנדרין",
+   "fixed": "תי' ג\"כ קומין ולשם ווערין זיך חתן וכלה איינר דען אנדרין",
+   "conf": "high",
+   "why": "ג\"ב -> ג\"כ (כ not ב)"
+  },
+  {
+   "line": 20,
+   "ocr": "יחדיו בישטימט האבין תוך אמשטארדאם עם בתי הכלה תין",
+   "fixed": "יחדיו בישטימט האבין תוך אמשטארדאם עם בתי הכלה תי'",
+   "conf": "high",
+   "why": "תין -> תי' (apostrophe not ן)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Kossmann Gomperz, damals Buchdrucker in Amsterdam, vgl. Steinschneider in Ersch und Grubers Encyclopädie II, 28 p. 68 n. 77."
+ ],
+ "raw_answer": ""
+}

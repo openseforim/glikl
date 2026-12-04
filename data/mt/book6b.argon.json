@@ -1,0 +1,243 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 114.8,
+ "cost": 0.175312,
+ "usage": {
+  "prompt_tokens": 11283,
+  "completion_tokens": 6509,
+  "total_tokens": 17792,
+  "cost": 0.175312,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.175312,
+   "upstream_inference_prompt_cost": 0.045132,
+   "upstream_inference_completions_cost": 0.13018
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "אוב דער קיניג שונט דיא",
+   "en": "Although the king found out about the matter and was very angry over it, the queen, Amonus's mother, nevertheless brought it so far that the king, because of the great love he had for her, forgave Amonus everything; but the king's son Abdon carried the matter in his heart."
+  },
+  {
+   "start": "נון עש איזט איין צייט",
+   "en": "Now a long time afterwards, Abdon arranged a great hunt and invited all the royal princes, as well as his brother Amonus, to it. When the hunt was over in the evening, he made a costly feast. As they were sitting at their best, eating and drinking, Abdon signalled to his servants, who sprang upon Amonus and took his life."
+  },
+  {
+   "start": "דא האבין זיך אלי קיניגליכי",
+   "en": "Then all the royal princes were terrified and all mounted their horses, and one came to the king who said that Abdon had slain all the king's children, at which the king was greatly terrified and made great lamentation. But the evil counsellor, Amonus's friend, was present, and he said to the king, \"My lord king, do not be so terrified; not all the king's children will have perished. I think that none will have perished except Amonus, for his son Abdon will have avenged himself on account of his sister Danila.\""
+  },
+  {
+   "start": "וויא זיא רידן קומין דאז",
+   "en": "As they were speaking, the king's children all came riding up. But the king's wrath burned fiercely against Abdon, and he had him commanded never again to let himself be seen before the king's eyes. Yet Abdon could not bear to live as an exile, and he plotted against the king's life so that he might obtain the kingdom, for the king had declared his other son to be king after him."
+  },
+  {
+   "start": "אלזו האט דער אבדון יוא",
+   "en": "So Abdon, more and more, drew all the people to himself with good words, and thus stirred up a great rebellion against his father the king, and very few old faithful ones still remained with the king. Then Abdon marched against his father and took the city, and committed great outrage with the king's wives. But the king with his faithful servants made their way out of the city in time to save their lives."
+  },
+  {
+   "start": "עטליכי דינר דיא פאר מאליש",
+   "en": "Several servants who had formerly been with the king and had now gone over to Abdon threw stones after the king and reviled and cursed him. So the king's faithful servants said to the king, \"Shall one look on while these dead dogs so disgrace and blaspheme the king? Let us fall upon them, even if we should be torn to pieces!\" But the pious king would not allow it, and said to his faithful servants, \"Since my own son, who was born of my body, does this to me and seeks my life, why then should others not do it? It is all on account of my sins.\""
+  },
+  {
+   "start": "אלזוא איזט ענטליך דער שטרייט",
+   "en": "Thus in the end the war weighed very heavily upon the king, so that he and his men had to retreat into the forests. Yet the king betook himself into a fortified city, and addressed all his faithful warriors, urging them to go out boldly and chivalrously to meet his son Abdon: \"For if Abdon comes to us in the city, we are all lost.\""
+  },
+  {
+   "start": "דאש קיניגש זיין ראט האבין",
+   "en": "All his warriors approved the king's counsel, and the king armed himself and wanted to go with his people at the head in the vanguard. But the king's faithful colonels and generals opposed the king in this and would not allow it, for they said, \"The king sees full well that the whole war is on the king's account; for if Abdon had slain the king, he would desire no one else, for then he would get the kingdom. Rather, let the king remain in this city in his station and pray to God that He may deliver our enemy into our hands.\""
+  },
+  {
+   "start": "אלזו זאגיט דער קיניג נון",
+   "en": "So the king said, \"Go forth in peace, then; may God be with you.\" Thus all their troops and their colonels marched out of the city before the king, and the king commanded the colonels and all the commanders and begged them earnestly to spare Abdon. So the king's warriors marched against Abdon with joyful courage, relying upon God and their just cause, even though they were only half as strong as Abdon with his army."
+  },
+  {
+   "start": "אביר גאט דער שיקיט אייני",
+   "en": "But God sent a great confusion into Abdon's host, so that they were all beaten and put to flight by the king's warriors, and a great fear fell upon them; for the fear of God and His vengeance confounded Abdon and his troops. And Abdon himself also fled through a wilderness to save his life, but he was stabbed to death with spears by the king's warriors."
+  },
+  {
+   "start": "אלזו איזט דער שטרייט גישטילט",
+   "en": "Thus the battle was ended. But no one wanted to tell the king that his son Abdon had been killed. And the king asked, \"Is Abdon still alive?\" No one, however, wanted to answer the king, and they all stole away from the king as if they had lost the battle."
+  },
+  {
+   "start": "דאש האבין דאש קיניגש גיטרייאי",
+   "en": "The king's faithful colonels saw this and came to the king: \"What is the king doing there, letting down all his people who have so chivalrously risked their lives for the king and his whole house? Now we see full well that if only Abdon were alive and we were all murdered, the king would not care at all. We swear to him: if he does not place himself at the gate and speak kindly with his people so that they lead him back into his kingdom, much worse will befall him than has ever befallen him in all the days of his life.\""
+  },
+  {
+   "start": "אלזו האט דער קיניג זיין",
+   "en": "So the king heeded his colonels, and placed himself at the gates and spoke kindly to everyone. And all the king's friends and enemies came to the king, and he forgave them everything, all that they had done against him. And thus friends and enemies led him back into his kingdom with great shouts of jubilation and with drums and trumpets."
+  },
+  {
+   "start": "אונ' דער פרומי קיניג האט",
+   "en": "And the pious king had it proclaimed throughout his whole land that all who had become fugitives and feared the king's displeasure should all come back and would be received into grace; for the king said, \"It is just as if I had been made king today; therefore everyone shall receive my grace.\" Thus the king ruled his kingdom in security, peace, and honour, most gloriously until his end, and while still alive anointed and crowned his son Friedlieb as king in his stead."
+  },
+  {
+   "start": "נון היר אויז צו זעהן",
+   "en": "Now from this one may see that although God's punishment is slow, it does not fail to come, and God repays everything. Amonus, because he committed such wickedness against his sister, had to perish so disgracefully in the flower of his youth by the hand of his brother Abdon."
+  },
+  {
+   "start": "דער קיניג וועלכר זיין זון",
+   "en": "The king, who had looked on at many outrages,wilfulness, and evil deeds of his son Abdon and because of his great love had not punished him, had to flee before him and endure very much disgrace, harm, and tribulation; and had it not been for his great, penitent heart, for which God specially preserved him, who knows what more evil would have befallen him, and he might have been miserably murdered by him. Abdon, who committed so much evil and so many murders, sought the life and limb of his pious father the king, and defiled his father's concubines, also had to meet such a miserable, disgraceful death."
+  },
+  {
+   "start": "זולכיש זאל זיך איין אידריר",
+   "en": "Everyone should take this to heart, for God the righteous Judge repays everything, though as I have already often mentioned, we human beings cannot judge whom God punishes or to whom He gives much good. God strikes and God heals again; praised be His name at all times."
+  },
+  {
+   "start": "ווידר צו אונזרין צוועק צו",
+   "en": "To come back to our purpose where we left off, and how I thought by taking a husband to place myself and my children in a peaceful state—yet the contrary happened, as I have already mentioned and will mention further. Our betrothal in Metz took place in Sivan 459 [May/June 1699] through my son-in-law Moses and my relative by marriage Reb Abraham Krumbach and his wife. Now what shall I write of these people? Certainly I judge them favourably, that they did everything for the sake of Heaven, for they thought I would be very well settled, as indeed it had every appearance of being; yet for our many sins it turned out otherwise in fact, as will follow further."
+  },
+  {
+   "start": "הזמן חתנה איזט גישטעלט גיווארין",
+   "en": "The time of the wedding was set for Lag ba-Omer 460 [7 May 1700]. Everything was kept quiet, for the reason I have stated above. Meanwhile, I turned my property into cash so that I should remain owing nothing, and sent the bills of exchange to the prominent leader, our teacher Rabbi Gabriel in Fürth, to collect the money for them and hold it until our arrival. Meanwhile, I exchanged letters with my husband, and he too wrote his letters amply, so that I and others who read them found every assurance and satisfaction in them, and for our many sins could perceive nothing in them of such a great trouble in which for our many sins I have landed and which now cannot be changed, that lay hidden therein."
+  },
+  {
+   "start": "לערך טבת ת\"ס דאז איך",
+   "en": "Around Tevet 460 [December 1699 / January 1700], when I was about to set out on the road with my son Reb Moses Segal to celebrate his wedding and travel from his wedding to Metz, the Omnipresent, blessed be He, sent me—may it not come upon you—an illness which kept me bedridden for six weeks, of which my husband learned through a merchant. Now the comforting letters that he wrote to me, and also to my brother-in-law Reb Joseph, and with what great solicitude he commended me to him, cannot be described; but with what intention this was done is known to the Omnipresent, blessed be He—whether it was aimed at my bit of money, I cannot know."
+  },
+  {
+   "start": "נון וויא מיר המקום ב\"ה",
+   "en": "Now when the Omnipresent, blessed be He, helped me back to my full health, I travelled from Hamburg with my son Reb Moses Segal and my orphaned daughter Miriam to Brunswick, for there was a fair there, and I also had some remnant of goods left which I sold there. After the fair, I travelled in good company to Baiersdorf with my aforementioned children, intending to celebrate the wedding of my son Reb Moses Segal on the New Moon of Nisan. I spent Purim in Bamberg, and immediately after Purim my son Reb Zanvil of blessed memory travelled with me to Baiersdorf."
+  },
+  {
+   "start": "מיר זענין תוך פייארשדארף תוך",
+   "en": "In Baiersdorf we put up at the inn right across from my relative by marriage, the prominent Reb Samson, for the new house of my aforementioned relative by marriage was not yet finished and his old house was too cramped. However, every day three times a day we were fetched to eat with my prominent relative by marriage with all honour and were treated like princes. Yet \"all this is worth nothing to me\" [Esth 5:13], so that I said to my aforementioned relative by marriage and his wife, \"True, I have no cause to hurry away from here, yet I also have my reason why I would gladly have the wedding of my son—may he live—take place on the New Moon of Nisan; for my betrothal is known to you, that I must be in Metz by the coming Lag ba-Omer, and the man already has my money in his hands\"—as was indeed the truth, for my bad luck had demanded it so."
+  },
+  {
+   "start": "אביר איזט פיל גירעט גיווארין",
+   "en": "Much was said and much was proposed; my aforementioned relative by marriage said I might do what I liked, it was impossible for him to hold the wedding any earlier than the coming Shavuot; I should travel to Metz to hold my wedding and take my children along for company, and he would give me a hundred Reichsthaler towards expenses. Now I did not want to do this, nor did it suit me; so I resolved to accept with patience what cannot be changed."
+  },
+  {
+   "start": "אונ' אויב מיר שונט אייניגי",
+   "en": "And although we had some disagreements on both sides over the dowry—how it might best be secured after the wedding—nevertheless it was all settled in all goodness and honour. So I spent ten weeks of my time in Baiersdorf, from Purim until Shavuot 460."
+  },
+  {
+   "start": "אלזו החתנה תוך סיון ת\"ס",
+   "en": "Thus the wedding took place in Sivan 460 [May/June 1700] with all the honour in the world, and very many fine countrymen came from both sides, so that the wedding, praise be to God, passed off with satisfaction. May the Omnipresent, blessed be He and blessed be His great name, give them good fortune and blessing, so that they may spend their days in wealth and honour until the coming of the Redeemer, and give them worthy offspring who occupy themselves with the Torah of the Lord; and in their days and in ours may the Omnipresent, blessed be He, save us and send our righteous Messiah, Amen."
+  },
+  {
+   "start": "לאחר החתנה האב איך מיין",
+   "en": "After the wedding I too took my way to Metz, where I thought in my old age to betake myself into a good, peaceful state, and in such a holy community to do good to my soul; but my God and Creator, \"Where shall I go from Your spirit, and where shall I flee from Your presence?\" [Ps 139:7]. So in Baiersdorf I hired a man named Koppel, who was the beadle there, to travel with me as far as the holy community of Frankfurt; for I had letters in Baiersdorf from my husband saying that he would send someone from Metz to meet me in the holy community of Frankfurt, who should accompany me as far as Metz."
+  },
+  {
+   "start": "אלזו האב איך מיין רייז",
+   "en": "So I set out on my journey to Bamberg with my daughter Miriam—may she live—and this Koppel. My son Reb Moses Segal wanted to come with me as far as Bamberg, but I would not allow it, since it was still right in his wedding week. So we took leave of each other very painfully, and there was great weeping on both sides. True, I was in joy that I had led my son with honour to the wedding canopy and saw that, praise be to God, I had settled him well—and it was truly \"an eye weeping and a heart rejoicing\"; nature cannot make it otherwise."
+  },
+  {
+   "start": "אלזו בין לבאמבערג קומין אונ'",
+   "en": "So I came to Bamberg and stayed there only one night. The next day I took a coach which I had ordered long beforehand in Bamberg, and set out on my way to the holy community of Frankfurt. However, I could not prevent my son Reb Zanvil, peace be upon him, from riding with me as far as Würzburg; and at Würzburg we took an eternal leave of each other, as will follow further. And for our many sins it lay upon both our heavy hearts, his and mine, that we would never see each other again in this world, as will be mentioned in its place."
+  },
+  {
+   "start": "אלזו בין מייניש וועגיש גיצאגין",
+   "en": "So I went on my way and arrived safely on Friday, the eve of the holy Sabbath, 24 Sivan 460 [11 June 1700], in the holy community of Frankfurt, and found there a householder from the holy community of Metz named Leser, and a letter from my husband; and he sent us gingerbread and other delicacies for the road, and wrote so courteously that I never dreamed of my great impending misfortune."
+  },
+  {
+   "start": "מאן האט מיר תוך ק\"ק",
+   "en": "In the holy community of Frankfurt they showed me all the honour in the world that one can possibly show a woman, just as along the whole way wherever I travelled they showed me all the honour in the world, more than I was worth—especially in the holy community of Fürth, what honour and kindness I enjoyed there! For Fürth is only three parasangs from Baiersdorf; so my son Nathan Segal had delivered the money from the dowry of my son Reb Moses Segal, and the bit of money—which was very little—that I still had left over, to the holy community of Fürth into the hands of the prominent leader and head, our teacher Rabbi Gabriel."
+  },
+  {
+   "start": "זאל איך נון שרייבין כל",
+   "en": "Were I now to write all the honour that I received from him and from his whole house, I could not write enough of it. Not only did these honest people have great trouble on my account in collecting the money for the bills of exchange, giving part of it to me and sending part of it according to my order to other places—for before his wedding I lent out my son Reb Moses's money at interest to various people: my relative by marriage Reb Moses Bamberg did me the favour of taking a thousand Reichsthaler at interest, the eminent head of the rabbinical court, our teacher Rabbi Mendel Rothschild, likewise took a thousand Reichsthaler, and Löb Biber of Bamberg also a thousand Reichsthaler; the rest we lent out for him in Baiersdorf."
+  },
+  {
+   "start": "לאחר זה האב איך עם",
+   "en": "After this I settled accounts with the prominent our teacher Rabbi Gabriel and wanted to pay him his commission as was proper, but he would not take a single penny, and said, \"This is not money from business; this is a religious duty and an act of lovingkindness.\" True, I gave him many reasons, but to no avail—not even the postage for the accounts would he take. May the Holy One, blessed be He, repay him for it!"
+  },
+  {
+   "start": "נון ווידר צו אונזיר רייז",
+   "en": "Now to come back to our journey: on Monday early in the morning I set out from the holy community of Frankfurt with my escort Leser. In the holy community of Frankfurt I had found Reb Liebermann of Halberstadt, who was travelling from Halberstadt to Metz to visit his aged father, the leader and head Reb Abraham Speier, and also Reb Hirz the physician, who travelled with me in company to Metz; so we had a very pleasant journey."
+  },
+  {
+   "start": "ב' פרסאות איאיר מיר למיץ",
+   "en": "Two parasangs before we reached Metz, my husband sent his clerk on horseback, and he rode beside our wagon until we came to the inn. There he had with him all kinds of food and drink, as much as he had been able to bring along on his horse. This clerk, Lämmle Wimpfen, paid his compliments to me on behalf of my husband. After we had eaten and drunk, we travelled on for about two or three hours more, and the envoy Lämmle stayed with us for the night; but before we were about to betake ourselves to rest, he took leave of us, saying he had to be in Metz in good time—and the place where we lodged was not five hours from Metz."
+  },
+  {
+   "start": "דאז איזט המקו' ב\"ה ביוואושט",
+   "en": "This is known to the Omnipresent, blessed be He: although I saw everything splendid and good before me, and to all appearances wealth, and especially as the letters from my husband were written full of fear of God and satisfaction, yet I was not without a heavy heart—whether my saddened heart foretold the end to me, or whether it pained me after all that I was about to give myself again to another husband. But reflection was far too late; so I had to force my dejection and anxious heart greatly in order to conceal it."
+  },
+  {
+   "start": "אליש מיר נון יו' ו'",
+   "en": "When now on Friday, the eve of the holy Sabbath, 22 Sivan 460⚠1, we came within one hour of Metz, we saw the clerk Lämmle Wimpfen come riding up again, and another man with him, beside a coach in which sat the esteemed lady, the wife of the rabbi of Metz, and the esteemed lady the Rebbetzin, wife of the head of the rabbinical court our teacher Rabbi Aaron, and the prominent lady, my relative by marriage Jachet, who received me there in the most agreeable manner with all honour; and I had to sit in their coach, and thus we drove to Metz."
+  },
+  {
+   "start": "דיזוש איזט צווארין איין גרוישר",
+   "en": "This was indeed a great honour, that three such esteemed women came out to meet a lowly woman like me, yet this honour turned very bitter for me. Now when I came not far from the holy community of Metz, my modest daughter Esther—may she live—came to meet us; she was far advanced in pregnancy, and in honour of her mother had herself carried out in a sedan chair to meet me."
+  },
+  {
+   "start": "אלזו בין איך בבית של",
+   "en": "So I alighted at the house of my son-in-law Moses—may he live. He was living at that time in the house of Bela Krumbach; my son-in-law—may he live—was not at home, as he was in Paris. Then the aforementioned esteemed women who had driven out to meet me went home again, with polite apologies that it was close to the holy Sabbath."
+  },
+  {
+   "start": "איך האב מיין דאנקזאגונג פאר",
+   "en": "I offered them my thanks for such great honour and trouble, as best I could and as the honest German manner had taught me. After this my daughter—may she live—made me some soup so that I should eat; but, as is known to the Most High, my heart was so heavy within me that I myself did not know what was lacking to me."
+  }
+ ],
+ "glosses": {
+  "284.1": "Jagd — hunt",
+  "284.2": "geladen — invited",
+  "285.1": "Verbannter — exile, banished man",
+  "286.1": "Generalspersonen — generals",
+  "287.1": "Vertaumelung = Verwirrung — confusion,rout",
+  "287.2": "antworten — to answer",
+  "288.1": "Posaunen — trumpets, trombones",
+  "288.2": "glorwürdig — glorious, gloriously",
+  "288.3": "gesalbt — anointed",
+  "288.4": "langsam — slow",
+  "288.5": "Uebelthaten — evil deeds, misdeeds",
+  "288.6": "bussfertiges — penitent",
+  "288.7": "ermordet — murdered",
+  "288.8": "Mordthaten — murders, murderous deeds",
+  "289.1": "Ansehniss = Ansehen — appearance",
+  "289.2": "in der That — in fact, in deed",
+  "289.3": "Freitag den 7. Mai 1700 — Friday, 7 May 1700",
+  "289.4": "s. oben p. 275 — see above, p. 275",
+  "289.5": "Ueber Gabriel Levi ... — On Gabriel Levi, founder of the Talmud-Klause of Fürth, who died on 26 June 1710 (Wolf IV, 1176), and father-in-law of R. Moses Brandeis, see Kaufmann in Monatsschrift 37, 385, 389",
+  "289.6": "gelesen — read",
+  "290.1": "= לא עליכם — may it not come upon you",
+  "290.2": "Fürsorge — solicitude, care",
+  "290.3": "völligen — full, complete",
+  "290.4": "Baiersdorf — Baiersdorf",
+  "290.5": "gegenüber — across from, opposite",
+  "290.6": "Raison = Grund — reason",
+  "291.1": "F: אלזו — F reads: אלזו (thus, so)",
+  "291.2": "Metz — Metz",
+  "292.1": "accompagniren — to accompany",
+  "292.2": "Abschied — leave, farewell",
+  "292.3": "längstes = längst — long beforehand, long since",
+  "292.4": "Freitag den 11. Juni 1700 — Friday, 11 June 1700",
+  "292.5": "Lebkuchen — gingerbread, honey cake",
+  "293.1": "vor = bevorstehendes — impending, forthcoming",
+  "293.2": "חלוף בריף Wechselbriefe — bills of exchange",
+  "293.3": "Ordnung = Ordre — order, instruction",
+  "293.4": "verlehnt = verliehen — lent out",
+  "293.5": "Provision — commission",
+  "293.6": "Postgeld — postage",
+  "294.1": "Ueber Abraham Speier in Metz ... — On Abraham Speier in Metz, see REJ 19, 118 n. 3, 119",
+  "294.2": "d. i. Naftali Hirz Wallich ... — i.e. Naftali Hirz Wallich, the competitor of Dr. Salomon Gomperz of Lippstadt; see Carmoly, Histoire des médecins juifs p. 200 and Cahen in REJ 8, 259, who mistakenly made Lippschitz out of Lippstadt",
+  "294.3": "Pferd — horse",
+  "294.4": "1711 wird sein Vermögen auf 18000 L. geschätzt (s. p. 314 n. 7) — In 1711 his fortune is estimated at 18,000 livres (see p. 314 n. 7)",
+  "295.1": "Ueber R. Ahron Worms ... — On R. Aaron Worms, formerly rabbi in Neu-Breisach and Mannheim, where in 1684 he gave an approbation to Zera Avraham (Sulzbach 1685), see Cahen in REJ 8, 267 ff. and Kaufmann, Samson Wertheimer p. 90 n. 1. Perhaps the unnamed Rebbetzin was Rösel, the widow of R. Gershon Ashkenazi who died in Metz on 19 Iyyar, i.e. 15 May 1713 (see Kaufmann, Die letzte Vertreibung p. 228 n. 1), but probably she was the wife of R. Gabriel Eskeles, the rabbi of Metz",
+  "295.2": "d. i. Agathe, die Gattin Abraham Schwabs — i.e. Agathe, the wife of Abraham Schwab",
+  "295.3": "Sänfte — sedan chair, litter",
+  "295.4": "Paris — Paris",
+  "295.5": "es wäre nemlich — namely that it was",
+  "296.1": "die aufrichtige deutsche Art, im Gegensatz zu dem französischen Metz — the honest German manner, in contrast to French Metz",
+  "296.2": "Suppe — soup"
+ },
+ "notes": {
+  "1": "יו' ו' עש\"ק כב' סיון ת\"ס: The text prints 22 Sivan 460 for the Friday a week after she arrived in Frankfurt (on p. 292 she arrived in Frankfurt on Friday 20 [emended in the text to 24] Sivan 460 = 11 June 1700, and left on Monday)."
+ },
+ "raw_answer": ""
+}

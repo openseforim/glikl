@@ -1,0 +1,79 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 238,
+ "width": 2000,
+ "seconds": 12.1,
+ "cost": 0.020788,
+ "usage": {
+  "prompt_tokens": 2597,
+  "completion_tokens": 520,
+  "total_tokens": 3117,
+  "cost": 0.020788,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020788,
+   "upstream_inference_prompt_cost": 0.010388,
+   "upstream_inference_completions_cost": 0.0104
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "1",
+   "fixed": "",
+   "conf": "high",
+   "why": "spurious line (speck on page)"
+  },
+  {
+   "line": 4,
+   "ocr": "גישטעלט דען זיא האט גיוואונט אויף דען עלרין שטיין ווענ)",
+   "fixed": "גישטעלט דען זיא האט גיוואונט אויף דען עלרין שטיין וועג2)",
+   "conf": "high",
+   "why": "ווענ) -> וועג2)"
+  },
+  {
+   "line": 9,
+   "ocr": "גיקיפילט) וואש דאש פאר איין לעבין איזט זיא ווערט זיך",
+   "fixed": "גיקיפילט4) וואש דאש פאר איין לעבין איזט זיא ווערט זיך",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 11,
+   "ocr": "ניקש העלפין זוא לנג אלש קיין נקמה גישעך) קענט זיא זיך",
+   "fixed": "ניקש העלפין זוא לנג אלש קיין נקמה גישעך5) קענט זיא זיך",
+   "conf": "high",
+   "why": "missing footnote number 5"
+  },
+  {
+   "line": 20,
+   "ocr": "פאר גניגין זיין אונ' לאפיט תכף אונ' ראפיטי) איר שורץ אונ'",
+   "fixed": "פאר גניגין זיין אונ' לאפיט תכף אונ' ראפיט6) איר שורץ אונ'",
+   "conf": "high",
+   "why": "ראפיטי) -> ראפיט6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Aus der jüdisch-deutschen Uebersetzung von Salomo Ibn Verga's שבט יהודה S. 16",
+  "2) älteren Steinweg",
+  "3) Passage",
+  "4) gekiffelt = gezankt s. Sanders WB. I, 890 a",
+  "5) geschehe",
+  "6) rafft",
+  "7) hervor."
+ ],
+ "raw_answer": ""
+}

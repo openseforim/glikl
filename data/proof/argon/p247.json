@@ -1,0 +1,73 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 247,
+ "width": 2000,
+ "seconds": 18.6,
+ "cost": 0.019212,
+ "usage": {
+  "prompt_tokens": 2658,
+  "completion_tokens": 429,
+  "total_tokens": 3087,
+  "cost": 0.019212,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019212,
+   "upstream_inference_prompt_cost": 0.010632,
+   "upstream_inference_completions_cost": 0.00858
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "כתב' מהם ניהאט מפני מה שלא שלחו הרמיסיא נון בני",
+   "fixed": "כתבי' מהם גיהאט מפני מה שלא שלחו הרמיסיא נון בני",
+   "conf": "high",
+   "why": "כתבי' (missing י), גיהאט (ג not נ)"
+  },
+  {
+   "line": 13,
+   "ocr": "אונ' זענין אך גליקליך לקאפין האגין ניקומין, וויא איך תוך",
+   "fixed": "אונ' זענין אך גליקליך לקאפין האגין גיקומין, וויא איך תוך",
+   "conf": "high",
+   "why": "גיקומין (ג not נ)"
+  },
+  {
+   "line": 20,
+   "ocr": "זה קיין דאגה האבין זולטי מיך נור לושטיג על חתנות של",
+   "fixed": "זה קיין דאגה האבין זולטי מיך נור לושטיג על חתנות של",
+   "conf": "low",
+   "why": ""
+  },
+  {
+   "line": 29,
+   "ocr": "ד' מענדלי גשיקט האט גוטי רימיסיא אונ' כמה אלפי' יותר",
+   "fixed": "ר' מענדלי גשיקט האט גוטי רימיסיא אונ' כמה אלפי' יותר",
+   "conf": "high",
+   "why": "ר' (ר not ד)"
+  },
+  {
+   "line": 30,
+   "ocr": "יידאט .F (1",
+   "fixed": "",
+   "conf": "high",
+   "why": "line 30 is the footnote, not main text"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) F.: גיהאט."
+ ],
+ "raw_answer": ""
+}

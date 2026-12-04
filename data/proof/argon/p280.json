@@ -1,0 +1,68 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 280,
+ "width": 2000,
+ "seconds": 21.2,
+ "cost": 0.019164,
+ "usage": {
+  "prompt_tokens": 2626,
+  "completion_tokens": 433,
+  "total_tokens": 3059,
+  "cost": 0.019164,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019164,
+   "upstream_inference_prompt_cost": 0.010504,
+   "upstream_inference_completions_cost": 0.00866
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "אים גישפירט אונ' עמוניש זולכיר גישטאלט אן נישפראכין",
+   "fixed": "אים גישפירט אונ' עמוניש זולכיר גישטאלט אן גישפראכין",
+   "conf": "high",
+   "why": "נישפראכין -> גישפראכין (ג not נ)"
+  },
+  {
+   "line": 8,
+   "ocr": "אן אים דאז אים זיין פריידיקייט אונ' אלי' גיזעלשאפטין בייא",
+   "fixed": "אן אים דאז אים זיין פריידיקייט אונ' אלי גיזעלשאפטין בייא",
+   "conf": "high",
+   "why": "אלי' -> אלי (stray apostrophe in OCR)"
+  },
+  {
+   "line": 9,
+   "ocr": "לייטין איזט פאר גאנגין ער זזכט אלי אפ גילעגיני אורטיר",
+   "fixed": "לייטין איזט פאר גאנגין ער זוכט אלי אפ גילעגיני אורטיר",
+   "conf": "high",
+   "why": "זזכט -> זוכט (ו not ז)"
+  },
+  {
+   "line": 11,
+   "ocr": "ענדירט וואש מאג דען קיניגליכן פרינצין עמוניש דאך שאדין(),",
+   "fixed": "ענדירט וואש מאג דען קיניגליכן פרינצין עמוניש דאך שאדין1),",
+   "conf": "high",
+   "why": "שאדין(), -> שאדין1), (footnote 1)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = fehlen",
+  "2) Ehre",
+  "3) seltsame."
+ ],
+ "raw_answer": ""
+}

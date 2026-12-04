@@ -1,0 +1,61 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 126,
+ "width": 2000,
+ "seconds": 10.2,
+ "cost": 0.017088,
+ "usage": {
+  "prompt_tokens": 2637,
+  "completion_tokens": 327,
+  "total_tokens": 2964,
+  "cost": 0.017088,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017088,
+   "upstream_inference_prompt_cost": 0.010548,
+   "upstream_inference_completions_cost": 0.00654
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 11,
+   "ocr": "דאז ער קאן אן קומין אוס צו ערלאנגין דאז מלך זיין גינאד",
+   "fixed": "דאז ער קאן אן קומין אום צו ערלאנגין דאז מלך זיין גינאד",
+   "conf": "high",
+   "why": "אוס -> אום (ם not ס)"
+  },
+  {
+   "line": 12,
+   "ocr": "דער דאך ניקסן מער איזט אליש בשר ודם שהיום כאן ומחר",
+   "fixed": "דער דאך ניקס מער איזט אליש בשר ודם שהיום כאן ומחר",
+   "conf": "high",
+   "why": "ניקסן -> ניקס (extra ן)"
+  },
+  {
+   "line": 22,
+   "ocr": "ניקש, כי אין שלטון ביום המות אונ' דער מענש וויים דאז",
+   "fixed": "ניקש, כי אין שלטון ביום המות אונ' דער מענש ווייס דאז",
+   "conf": "high",
+   "why": "וויים -> ווייס (ס not ם)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) ausbündig fromme",
+  "2) Lehm",
+  "3) furchtbaren."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,47 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 128,
+ "width": 2000,
+ "seconds": 8.4,
+ "cost": 0.014168,
+ "usage": {
+  "prompt_tokens": 2662,
+  "completion_tokens": 176,
+  "total_tokens": 2838,
+  "cost": 0.014168,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014168,
+   "upstream_inference_prompt_cost": 0.010648,
+   "upstream_inference_completions_cost": 0.00352
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 19,
+   "ocr": "נאך גרעשרי שטראף זענין פאר חאנדין וויא איך אין מיין",
+   "fixed": "נאך גרעשרי שטראף זענין פאר האנדין וויא איך אין מיין",
+   "conf": "high",
+   "why": "חאנדין -> האנדין (ה not ח)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) urplötzlich",
+  "2) Wiederaufkommen",
+  "3) desperat."
+ ],
+ "raw_answer": ""
+}

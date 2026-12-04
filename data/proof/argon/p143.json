@@ -1,0 +1,57 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 143,
+ "width": 2000,
+ "seconds": 10.4,
+ "cost": 0.017468,
+ "usage": {
+  "prompt_tokens": 2767,
+  "completion_tokens": 320,
+  "total_tokens": 3087,
+  "cost": 0.017468,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017468,
+   "upstream_inference_prompt_cost": 0.011068,
+   "upstream_inference_completions_cost": 0.0064
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "להילדסום גיצאגין איך האב בני ר' מרדכי סגיל גיזייגט איזט",
+   "fixed": "להילדסום גיצאגין איך האב בני ר' מרדכי סג\"ל גיזייגט איזט",
+   "conf": "high",
+   "why": "סגיל -> סג\"ל"
+  },
+  {
+   "line": 12,
+   "ocr": "וואז מיר גימיינט האבין דאז איין כיבוד בהילדסוס איזט",
+   "fixed": "וואז מיר גימיינט האבין דאז איין כיבוד בהילדסום איזט",
+   "conf": "high",
+   "why": "בהילדסוס -> בהילדסום (ם not ס)"
+  },
+  {
+   "line": 26,
+   "ocr": "עש מון קענין אודיר ניט אלזו זענין מיר ווידר לביתי קומין",
+   "fixed": "עש טון קענין אודיר ניט אלזו זענין מיר ווידר לביתי קומין",
+   "conf": "high",
+   "why": "מון -> טון (ט not מ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [],
+ "raw_answer": ""
+}

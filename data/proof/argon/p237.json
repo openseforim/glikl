@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 237,
+ "width": 2000,
+ "seconds": 21.0,
+ "cost": 0.015532,
+ "usage": {
+  "prompt_tokens": 2583,
+  "completion_tokens": 260,
+  "total_tokens": 2843,
+  "cost": 0.015532,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015532,
+   "upstream_inference_prompt_cost": 0.010332,
+   "upstream_inference_completions_cost": 0.0052
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "זאנין, אלזו איזט עש עטליכי יום דאר בייא גיבליבין, מאן",
+   "fixed": "זאגין, אלזו איזט עש עטליכי יום דאר בייא גיבליבין, מאן",
+   "conf": "high",
+   "why": "זאגין not זאנין (ג vs נ)"
+  },
+  {
+   "line": 5,
+   "ocr": "האט אויז גריכט [דאש] דיא עצה האט לאזין מיט איין טרימיל",
+   "fixed": "האט אויז גריכט [דאש] דיא עצה האט לאזין מיט איין טרומיל",
+   "conf": "high",
+   "why": "טרומיל not טרימיל (ו vs י)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) 100 Ducaten zum Recompense",
+  "2) eifrig",
+  "3) Effect."
+ ],
+ "raw_answer": ""
+}

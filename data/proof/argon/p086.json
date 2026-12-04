@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 86,
+ "width": 2000,
+ "seconds": 24.8,
+ "cost": 0.021788,
+ "usage": {
+  "prompt_tokens": 2697,
+  "completion_tokens": 550,
+  "total_tokens": 3247,
+  "cost": 0.021788,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021788,
+   "upstream_inference_prompt_cost": 0.010788,
+   "upstream_inference_completions_cost": 0.011
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "ביזיש נידאכט דיא מייט גיט אין דער שול אונ' פראניט",
+   "fixed": "ביזיש גידאכט דיא מייט גיט אין דער שול אונ' פראגיט",
+   "conf": "high",
+   "why": "נידאכט->גידאכט, פראניט->פראגיט"
+  },
+  {
+   "line": 3,
+   "ocr": "בעלי זצ\"ל וואור דער באלביריר וואונט זאגט ער עיה וואור",
+   "fixed": "בעלי זצ\"ל וואור דער באלביריר וואונט זאגט ער ע\"ה וואור",
+   "conf": "high",
+   "why": "עיה->ע\"ה"
+  },
+  {
+   "line": 6,
+   "ocr": "גין זיצט גיסתי יענטה סולקה אסתר ע\"ה תוך ב\"ה אונ' פראנין",
+   "fixed": "גין זיצט גיסתי יענטה סולקה אסתר ע\"ה תוך ב\"ה אונ' פראגין",
+   "conf": "high",
+   "why": "פראנין->פראגין"
+  },
+  {
+   "line": 17,
+   "ocr": "אלטי פלעקין) דיא הערט גיכ דיא שמועה אונ' זיכט דאז זיך",
+   "fixed": "אלטי פלעקין2) דיא הערט ג\"כ דיא שמועה אונ' זיכט דאז זיך",
+   "conf": "high",
+   "why": "פלעקין)->פלעקין2), גיכ->ג\"כ"
+  },
+  {
+   "line": 20,
+   "ocr": "ך' שני' מיט זאלכי עסקים אום גאנגין ווען איר עש האבין",
+   "fixed": "ד' שני' מיט זאלכי עסקים אום גאנגין ווען איר עש האבין",
+   "conf": "high",
+   "why": "ך'->ד'"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) ohnehin",
+  "2) Polakin",
+  "3) hervor."
+ ],
+ "raw_answer": ""
+}

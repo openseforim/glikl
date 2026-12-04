@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 255,
+ "width": 2000,
+ "seconds": 13.3,
+ "cost": 0.0171,
+ "usage": {
+  "prompt_tokens": 2620,
+  "completion_tokens": 331,
+  "total_tokens": 2951,
+  "cost": 0.0171,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0171,
+   "upstream_inference_prompt_cost": 0.01048,
+   "upstream_inference_completions_cost": 0.00662
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "דען בניו של ר' שמשין בייארשדארף ויערין לשם אונ' וואלטין",
+   "fixed": "דען בניו של ר' שמשין בייארשדארף ווערין לשם אונ' וואלטין",
+   "conf": "high",
+   "why": "ויערין -> ווערין (וו not וי)"
+  },
+  {
+   "line": 14,
+   "ocr": "גיצאנין נאך ב\"ב האט קיין שעה גיווארט איזט בייא אונש",
+   "fixed": "גיצאגין נאך ב\"ב האט קיין שעה גיווארט איזט בייא אונש",
+   "conf": "high",
+   "why": "גיצאנין -> גיצאגין (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Seht",
+  "2) Menachem Mendel b. Salomo Salman Rothschild, gestorben 1731 als Rabbiner von Worms s. Lewysohn נפשות צדיקים Nr. 41",
+  "3) Bayreuth."
+ ],
+ "raw_answer": ""
+}

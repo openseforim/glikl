@@ -1,0 +1,121 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 122,
+ "width": 2000,
+ "seconds": 28.2,
+ "cost": 0.034576,
+ "usage": {
+  "prompt_tokens": 2569,
+  "completion_tokens": 1215,
+  "total_tokens": 3784,
+  "cost": 0.034576,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.034576,
+   "upstream_inference_prompt_cost": 0.010276,
+   "upstream_inference_completions_cost": 0.0243
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "מענכים דיא לאג ניט אופים קאפף גיקומן) אונ' ווער דער",
+   "fixed": "מענכים דיא לאג ניט אופים קאפף גיקומן1) אונ' ווער דער",
+   "conf": "high",
+   "why": "missing footnote number 1 in גיקומן1)"
+  },
+  {
+   "line": 5,
+   "ocr": "היפשי פארטזיאין אן אונטצין מרגליות עמו גיטאן ער איזט",
+   "fixed": "היפשי פארטיאין אן אונטצין מרגליות עמו גיטאן ער איזט",
+   "conf": "high",
+   "why": "פארטזיאין -> פארטיאין (י not ז)"
+  },
+  {
+   "line": 9,
+   "ocr": "זה נאמר שלה לחמך על פני המים ברוב ימי' תמצאינה2),",
+   "fixed": "זה נאמר שלח לחמך על פני המים ברוב ימי' תמצאינה2),",
+   "conf": "high",
+   "why": "שלה -> שלח (ח not ה)"
+  },
+  {
+   "line": 10,
+   "ocr": "לקצר מיר האבן עבין אך קיין גרושי רווחי' אן(3) גיהאט אביר",
+   "fixed": "לקצר מיר האבן עבין אך קיין גרושי רווחי' אן3) גיהאט אביר",
+   "conf": "high",
+   "why": "אן(3) -> אן3) (no opening parenthesis)"
+  },
+  {
+   "line": 11,
+   "ocr": "דאך אין אלין גוטן פון אזאמין קומין) אונ' ווערין אך נאך",
+   "fixed": "דאך אין אלין גוטן פון אזאמין קומין4) אונ' ווערין אך נאך",
+   "conf": "high",
+   "why": "missing footnote number 4 in קומין4)"
+  },
+  {
+   "line": 13,
+   "ocr": "מהמבורג אונ' האט זיך ביזעצט על שאטלאנד) זעלבי איזט",
+   "fixed": "מהמבורג אונ' האט זיך ביזעצט על שאטלאנד5) זעלבי איזט",
+   "conf": "high",
+   "why": "missing footnote number 5 in שאטלאנד5)"
+  },
+  {
+   "line": 16,
+   "ocr": "שונט גידאכט) פאר איין יונגין בייא אונז גדינט זיך ערליך",
+   "fixed": "שונט גידאכט6) פאר איין יונגין בייא אונז גדינט זיך ערליך",
+   "conf": "high",
+   "why": "missing footnote number 6 in גידאכט6)"
+  },
+  {
+   "line": 20,
+   "ocr": "הברות' יותר עמו גיהאט וויא דער מאמר ניט איזט ער היינט",
+   "fixed": "חברות' יותר עמו גיהאט וויא דער מאמר גיט איזט ער היינט",
+   "conf": "high",
+   "why": "הברות' -> חברות' (ח not ה), ניט -> גיט (ג not נ)"
+  },
+  {
+   "line": 21,
+   "ocr": "איין מאן מן ט\"ו אלפי' ר\"ט אונ' זיצט אין זיין גוטין מוימ",
+   "fixed": "איין מאן מן ט\"ו אלפי' ר\"ט אונ' זיצט אין זיין גוטין מו\"מ",
+   "conf": "high",
+   "why": "מוימ -> מו\"מ"
+  },
+  {
+   "line": 22,
+   "ocr": "ניביט זייני קינדר אלפים נאך ווער פיל פון צו שרייבן וואש",
+   "fixed": "גיביט זייני קינדר אלפים נאך ווער פיל פון צו שרייבן וואש",
+   "conf": "high",
+   "why": "ניביט -> גיביט (ג not נ)"
+  },
+  {
+   "line": 25,
+   "ocr": "איין יונגיר מאן גיוזעזין אונ' ליב בישערי האבין זיא עם",
+   "fixed": "איין יונגיר מאן גיוועזין אונ' ליב בישערי האבין זיא עם",
+   "conf": "high",
+   "why": "גיוזעזין -> גיוועזין (ו not ז)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = getroffen",
+  "2) Kohel. 11, 1",
+  "3) daran",
+  "4) auseinandergekommen",
+  "5) Schottland bei Danzig auf dem Gebiete des Bischofs von Cujavien; vgl. Frankel'sche Monatsschrift VI (1857), 242",
+  "6) s. oben S. 73 f.",
+  "7) Geschöpfe."
+ ],
+ "raw_answer": ""
+}

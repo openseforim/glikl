@@ -1,0 +1,53 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 229,
+ "width": 2000,
+ "seconds": 7.5,
+ "cost": 0.015572,
+ "usage": {
+  "prompt_tokens": 2658,
+  "completion_tokens": 247,
+  "total_tokens": 2905,
+  "cost": 0.015572,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015572,
+   "upstream_inference_prompt_cost": 0.010632,
+   "upstream_inference_completions_cost": 0.00494
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 15,
+   "ocr": "דען אנדרין רידן קענין אונ' מיין רעגין קלייט) שטיל שווייגינד",
+   "fixed": "דען אנדרין רידן קענין אונ' מיין רעגין קלייט2) שטיל שווייגינד",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 23,
+   "ocr": "מקום גיקומין, זולכיש האט מחו' ר' הירש ברלינד גיוואר",
+   "fixed": "מקום גיקומין, זולכיש האט מחו' ר' הירש ברלינר גיוואר",
+   "conf": "high",
+   "why": "ברלינר not ברלינד (ר/ד)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) so meine ich",
+  "2) Regenkleid, Mantel."
+ ],
+ "raw_answer": ""
+}

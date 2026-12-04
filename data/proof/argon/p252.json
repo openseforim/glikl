@@ -1,0 +1,52 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 252,
+ "width": 2000,
+ "seconds": 12.2,
+ "cost": 0.015156,
+ "usage": {
+  "prompt_tokens": 2559,
+  "completion_tokens": 246,
+  "total_tokens": 2805,
+  "cost": 0.015156,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015156,
+   "upstream_inference_prompt_cost": 0.010236,
+   "upstream_inference_completions_cost": 0.00492
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 8,
+   "ocr": "לעיע האט מחו' הקצין ר' משה ב\"ב פיל אנדרשטיר צו",
+   "fixed": "לע\"ע האט מחו' הקצין ר' משה ב\"ב פיל אנדרשטיר צו",
+   "conf": "high",
+   "why": "לעיע -> לע\"ע"
+  },
+  {
+   "line": 17,
+   "ocr": "זענין אך גיקומין דאז איך רעכט האב אלזו איזט החתגה",
+   "fixed": "זענין אך גיקומין דאז איך רעכט האב אלזו איזט החתנה",
+   "conf": "high",
+   "why": "החתגה -> החתנה"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Ueber Samson aus Baiersdorf, den Hofjuden des Markgrafen von Bayreuth s. Haenle, Geschichte der Juden im ehemaligen Fürstenthum Ansbach 80."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,91 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 309,
+ "width": 2000,
+ "seconds": 25.5,
+ "cost": 0.025128,
+ "usage": {
+  "prompt_tokens": 2572,
+  "completion_tokens": 742,
+  "total_tokens": 3314,
+  "cost": 0.025128,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025128,
+   "upstream_inference_prompt_cost": 0.010288,
+   "upstream_inference_completions_cost": 0.01484
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 5,
+   "ocr": "איך פיל דאר פון נידענקין האב שוין דאר פון גינוגין גידאכט,",
+   "fixed": "איך פיל דאר פון גידענקין האב שוין דאר פון גינוגין גידאכט,",
+   "conf": "high",
+   "why": "נידענקין -> גידענקין (ג not נ)"
+  },
+  {
+   "line": 10,
+   "ocr": "אונ' אונש פירין) בארץ הקדושה ועינינו לראות בבנין ב\"ה",
+   "fixed": "אונ' אונש פירין2) בארץ הקדושה ועינינו לראות בבנין ב\"ה",
+   "conf": "high",
+   "why": "missing footnote number 2: פירין2)"
+  },
+  {
+   "line": 12,
+   "ocr": "טהורים וכו\"3).",
+   "fixed": "טהורים וכו'3).",
+   "conf": "high",
+   "why": "וכו\"3) -> וכו'3) (single apostrophe, not double quote)"
+  },
+  {
+   "line": 18,
+   "ocr": "בוך אן פננין גאט זאל געבין דאז איך דאך ווייטיר קיין צער",
+   "fixed": "בוך אן פנגין גאט זאל געבין דאז איך דאך ווייטיר קיין צער",
+   "conf": "high",
+   "why": "פננין -> פנגין (ג not נ)"
+  },
+  {
+   "line": 21,
+   "ocr": "מאג נון למעלה גידאכטי) וויא איך מבני ר' זנוויל עיה איין",
+   "fixed": "מאג נון למעלה גידאכט5) וויא איך מבני ר' זנוויל ע\"ה איין",
+   "conf": "high",
+   "why": "גידאכטי) -> גידאכט5) (footnote 5); עיה -> ע\"ה"
+  },
+  {
+   "line": 24,
+   "ocr": "בין קיין ב' שנים כאן צו מיץ ניוועזין אליש איך בעו\"ה",
+   "fixed": "בין קיין ב' שנים כאן צו מיץ גיוועזין אליש איך בעו\"ה",
+   "conf": "high",
+   "why": "ניוועזין -> גיוועזין (ג not נ)"
+  },
+  {
+   "line": 26,
+   "ocr": "אונ' אין דאש איביני גאנגין איזט, וואז מיר דאש פאר צער",
+   "fixed": "אונ' אין דאש איביגי גאנגין איזט, וואז מיר דאש פאר צער",
+   "conf": "high",
+   "why": "איביני -> איביגי (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Jesaja 57, 1",
+  "2) führen",
+  "3) Ezech. 36, 25",
+  "4) F.: מיט",
+  "5) oben p. 292."
+ ],
+ "raw_answer": ""
+}

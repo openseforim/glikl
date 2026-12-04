@@ -1,0 +1,76 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 222,
+ "width": 2000,
+ "seconds": 22.8,
+ "cost": 0.021904,
+ "usage": {
+  "prompt_tokens": 2626,
+  "completion_tokens": 570,
+  "total_tokens": 3196,
+  "cost": 0.021904,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021904,
+   "upstream_inference_prompt_cost": 0.010504,
+   "upstream_inference_completions_cost": 0.0114
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 9,
+   "ocr": "ניחאט זענין אונש וויניק נוטץ גיוועזין האבין זיא מחו' ר'",
+   "fixed": "גיהאט זענין אונש וויניק נוטץ גיוועזין האבין זיא מחו' ר'",
+   "conf": "high",
+   "why": "גיהאט not ניחאט (ג/נ, ה/ח)"
+  },
+  {
+   "line": 17,
+   "ocr": "הח\"ב געבין, נון זענין מיר אהיים גיצאגין מיט טרויארינין",
+   "fixed": "הח\"ב געבין, נון זענין מיר אהיים גיצאגין מיט טרויאריגין",
+   "conf": "high",
+   "why": "טרויאריגין not טרויארינין (ג/נ)"
+  },
+  {
+   "line": 18,
+   "ocr": "פאר ביטירטין גימיט איך האב קום) דיא נשמה אין מיר גיהאט",
+   "fixed": "פאר ביטירטין גימיט איך האב קום3) דיא נשמה אין מיר גיהאט",
+   "conf": "high",
+   "why": "missing footnote number 3 on קום3)"
+  },
+  {
+   "line": 24,
+   "ocr": "משם אנטזאטץ) ביקומין, אביר אן שטאט דעסין איזט עם",
+   "fixed": "משם אנטזאטץ4) ביקומין, אביר אן שטאט דעסין איזט עם",
+   "conf": "high",
+   "why": "missing footnote number 4 on אנטזאטץ4)"
+  },
+  {
+   "line": 26,
+   "ocr": "לא די אל זיין סחורות אל זיין ח\"כ דיא ב' פעקביר עם",
+   "fixed": "לא די אל זיין סחורות אל זיין ח\"כ דיא ב' פעקכיר עם",
+   "conf": "high",
+   "why": "פעקכיר not פעקביר (כ/ב)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) חלוף בריף = Wechselbrief",
+  "2) תקיעת כף = Hand schlag",
+  "3) kaum",
+  "4) Entsatz."
+ ],
+ "raw_answer": ""
+}

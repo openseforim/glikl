@@ -1,0 +1,85 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 172,
+ "width": 2000,
+ "seconds": 19.7,
+ "cost": 0.022856,
+ "usage": {
+  "prompt_tokens": 2639,
+  "completion_tokens": 615,
+  "total_tokens": 3254,
+  "cost": 0.022856,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022856,
+   "upstream_inference_prompt_cost": 0.010556,
+   "upstream_inference_completions_cost": 0.0123
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "נאר פיל גיהאלטין וויא דער זעלבי אך באמת איין גרושיר",
+   "fixed": "גאר פיל גיהאלטין וויא דער זעלבי אך באמת איין גרושיר",
+   "conf": "high",
+   "why": "נאר -> גאר"
+  },
+  {
+   "line": 13,
+   "ocr": "אך וואל אפזורפירט) אל אונזיר עושר אונ' כבוד אונ' זאלכי",
+   "fixed": "אך וואל אפזורפירט3) אל אונזיר עושר אונ' כבוד אונ' זאלכי",
+   "conf": "high",
+   "why": "missing footnote number 3"
+  },
+  {
+   "line": 15,
+   "ocr": "גליקליכירין מענשין גיזעהן אליש איך בין זוא זאניט דער",
+   "fixed": "גליקליכירין מענשין גיזעהן אליש איך בין זוא זאגיט דער",
+   "conf": "high",
+   "why": "זאניט -> זאגיט"
+  },
+  {
+   "line": 23,
+   "ocr": "דאז זיך דער בורגיר צו אטען האט אין גרושי אישטימציא)",
+   "fixed": "דאז זיך דער בורגיר צו אטען האט אין גרושי אישטימציא4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 25,
+   "ocr": "הויכי עלטיר אין גרוישן הערליכקייט אונ' רייכטום אונ' ערי)",
+   "fixed": "הויכי עלטיר אין גרוישן הערליכקייט אונ' רייכטום אונ' ער5)",
+   "conf": "high",
+   "why": "ערי) -> ער5)"
+  },
+  {
+   "line": 26,
+   "ocr": "גיזעהין אונ' אלזו גליקליך גישטארבין דען זעלבין שאטץ) איך",
+   "fixed": "גיזעהין אונ' אלזו גליקליך גישטארבין דען זעלבין שאטץ6) איך",
+   "conf": "high",
+   "why": "missing footnote number 6"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Solon",
+  "2) Crösus",
+  "3) observirt",
+  "4) Aestimation",
+  "5) Ehre",
+  "6) schätze."
+ ],
+ "raw_answer": ""
+}

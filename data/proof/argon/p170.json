@@ -1,0 +1,83 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 170,
+ "width": 2000,
+ "seconds": 13.4,
+ "cost": 0.0261,
+ "usage": {
+  "prompt_tokens": 2595,
+  "completion_tokens": 786,
+  "total_tokens": 3381,
+  "cost": 0.0261,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0261,
+   "upstream_inference_prompt_cost": 0.01038,
+   "upstream_inference_completions_cost": 0.01572
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "חשוב גיוועזין איזט ואשתו פעסלי2) הצגועה אשר אין דוגמתה",
+   "fixed": "חשוב גיוועזין איזט ואשתו פעסלי2) הצנועה אשר אין דוגמתה",
+   "conf": "high",
+   "why": "הצגועה -> הצנועה (נ not ג)"
+  },
+  {
+   "line": 9,
+   "ocr": "דען הקצין מהור\"ר מאדיל איזט אלי צייט איין בעטליגדיגיר",
+   "fixed": "דען הקצין מהור\"ר מאדיל איזט אלי צייט איין בעטליגריגיר",
+   "conf": "high",
+   "why": "בעטליגדיגיר -> בעטליגריגיר (ר not ד)"
+  },
+  {
+   "line": 13,
+   "ocr": "הקורפירשט יר\"ה מבראניבורגי) וועלכר פעם א' גיזאגט באם",
+   "fixed": "הקורפירשט יר\"ה מבראניבורג4) וועלכר פעם א' גיזאגט באם",
+   "conf": "high",
+   "why": "מבראניבורגי) -> מבראניבורג4) (footnote 4 not י)"
+  },
+  {
+   "line": 15,
+   "ocr": "עד קיין גלייכינש, ער אונ' זיא זענין תוך ברלין תוך עושר",
+   "fixed": "ער קיין גלייכינש, ער אונ' זיא זענין תוך ברלין תוך עושר",
+   "conf": "high",
+   "why": "עד -> ער (ר not ד)"
+  },
+  {
+   "line": 22,
+   "ocr": "ניקראגין בנו של גיסי ר' ליב בון וועלכיר ע\"ה גאר איין",
+   "fixed": "גיקראגין בנו של גיסי ר' ליב בון וועלכיר ע\"ה גאר איין",
+   "conf": "high",
+   "why": "ניקראגין -> גיקראגין (ג not נ)"
+  },
+  {
+   "line": 23,
+   "ocr": "וואקדיר מאן גיוועזין אונ' כמה שנים פרנס תוך המדינה",
+   "fixed": "וואקריר מאן גיוועזין אונ' כמה שנים פרנס תוך המדינה",
+   "conf": "high",
+   "why": "וואקדיר -> וואקריר (ר not ד)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) s. Kaufmann, die letzte Vertreibung 211",
+  "2) Ib. 212 n. 2.",
+  "3) Vor der Vertreibung von 1670 s. ib. 87 n. 2.",
+  "4) Ib. 211."
+ ],
+ "raw_answer": ""
+}

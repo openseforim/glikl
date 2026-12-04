@@ -1,0 +1,99 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 124,
+ "width": 2000,
+ "seconds": 21.3,
+ "cost": 0.027452,
+ "usage": {
+  "prompt_tokens": 2633,
+  "completion_tokens": 846,
+  "total_tokens": 3479,
+  "cost": 0.027452,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.027452,
+   "upstream_inference_prompt_cost": 0.010532,
+   "upstream_inference_completions_cost": 0.01692
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "מני כער אמבי עני לים רא את שרין טבר ביה",
+   "fixed": "מייני קינדר זולכי יונגי לייט דיא אירן פרומן פאטיר בעו\"ה",
+   "conf": "high",
+   "why": "whole line garbled"
+  },
+  {
+   "line": 4,
+   "ocr": "גאט ארבארמין גראד דאז ווידר שפיל), הלוואי מיר מויכטין",
+   "fixed": "גאט ארבארמין גראד דאז ווידר שפיל1), הלוואי מיר מויכטין",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 11,
+   "ocr": "אונ' רעדליך גיקאפט האט מאן אים דאך וואלין קיין מנוחה",
+   "fixed": "אונ' רעדליך גיקאפט האט מאן אים דאך וואלין קיין מנוחה",
+   "conf": "high",
+   "why": "wait - וואלין in print is וואלין"
+  },
+  {
+   "line": 19,
+   "ocr": "גידאנקין אויף2) האב ניט בישולדיגין דען איך ווייס זייני גידאנקין",
+   "fixed": "גידאנקין אויף2) האב ניט בישולדיגין דען איך וויים זייני גידאנקין",
+   "conf": "high",
+   "why": "וויים printed with final mem"
+  },
+  {
+   "line": 20,
+   "ocr": "ניט אדם יראה לעיני וכו', אביר דאז וויים איך וואול מיין",
+   "fixed": "ניט אדם יראה לעיני' וכו', אביר דאז וויים איך וואול מיין",
+   "conf": "high",
+   "why": "לעיני' has apostrophe"
+  },
+  {
+   "line": 24,
+   "ocr": "נאך דער בערש צייט3) ווידר קומין אונ' נאך מיין גידונקין)",
+   "fixed": "נאך דער בערש צייט3) ווידר קומין אונ' נאך מיין גידונקין4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 26,
+   "ocr": "גיהאלטין) אביר דאר מיין קינדר נאך דער בערש צייט להסוחר",
+   "fixed": "גיהאלטין5) אביר דאר מיין קינדר נאך דער בערש צייט להסוחר",
+   "conf": "high",
+   "why": "missing footnote number 5"
+  },
+  {
+   "line": 27,
+   "ocr": "צו גין אונ' מיר מעות גגד גוטי ה\"כ עם גוטי אטיזמענטין)",
+   "fixed": "צו גין אונ' מיר מעות גגד גוטי ח\"כ עם גוטי אטיזמענטין6)",
+   "conf": "high",
+   "why": "ה\"כ -> ח\"כ, missing footnote number 6"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) gerade das Gegentheil!",
+  "2) auf den",
+  "3) Börsezeit",
+  "4) Bedünken",
+  "5) auf den er sehr viel gehalten",
+  "6) Endossements."
+ ],
+ "raw_answer": ""
+}

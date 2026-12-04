@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 75,
+ "width": 2000,
+ "seconds": 24.1,
+ "cost": 0.021288,
+ "usage": {
+  "prompt_tokens": 2687,
+  "completion_tokens": 527,
+  "total_tokens": 3214,
+  "cost": 0.021288,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021288,
+   "upstream_inference_prompt_cost": 0.010748,
+   "upstream_inference_completions_cost": 0.01054
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "זיך יחדיו אונש ברעט) האבין, באותו זמן איזט איין יונגיר",
+   "fixed": "זיך יחדיו אונש ברעט1) האבין, באותו זמן איזט איין יונגיר",
+   "conf": "high",
+   "why": "missing footnote number 1 in ברעט1)"
+  },
+  {
+   "line": 4,
+   "ocr": "גיוועזין צתוך הנוביר בשמו מרדכי הי\"ד איזט אצל גיסי ר'",
+   "fixed": "גיוועזין תוך הנוביר בשמו מרדכי הי\"ד איזט אצל גיסי ר'",
+   "conf": "high",
+   "why": "תוך not צתוך (smudge before ת)"
+  },
+  {
+   "line": 10,
+   "ocr": "אונ' גאר נוט פולניש גירעט אלזו איזט ער גיצאגין לדנציק,",
+   "fixed": "אונ' גאר גוט פולניש גירעט אלזו איזט ער גיצאגין לדנציק,",
+   "conf": "high",
+   "why": "גוט not נוט (ג/נ)"
+  },
+  {
+   "line": 19,
+   "ocr": "מן אונטצין מרגליות גיהאגגין דאז מאן קיין מו\"מ זונשט",
+   "fixed": "מן אונטצין מרגליות גיהאנגין דאז מאן קיין מו\"מ זונשט",
+   "conf": "high",
+   "why": "גיהאנגין not גיהאגגין (נ/ג)"
+  },
+  {
+   "line": 24,
+   "ocr": "ניט לענניר וואלין תוך דנציק בלייבין האט וואלין איין",
+   "fixed": "ניט לענגיר וואלין תוך דנציק בלייבין האט וואלין איין",
+   "conf": "high",
+   "why": "לענגיר not לענניר (ג/נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) besprochen",
+  "2) Unzen",
+  "3) Creditbrief."
+ ],
+ "raw_answer": ""
+}

@@ -21,7 +21,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 PROOF, MT, HE, EN = ROOT / "data" / "proof", ROOT / "data" / "mt", ROOT / "data" / "he", ROOT / "data" / "en"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from books import BOOKS  # noqa: E402
+from books import BOOKS, SEAM_FIX  # noqa: E402
 
 if len(sys.argv) != 2 or not sys.argv[1].isdigit() or int(sys.argv[1]) not in BOOKS:
     sys.exit(__doc__)
@@ -34,6 +34,7 @@ CALL = re.compile(r"(?<=[א-ת׳״'\")\].])\s?(\d{1,2})\)")
 
 # English at each join: (text cut from the end of the earlier row, text it becomes), (prefix cut from the later row)
 SEAMS = SPEC.get("seams", {})
+SEAM_LOG = []
 EXTRA_GLOSSES = SPEC.get("extra_glosses", {})
 
 
@@ -46,6 +47,28 @@ def load():
         jnotes = d.get("notes", {})
         for r in jr:   # keep each ⚠ note with its row, renumbered later
             r["warn"] = {k: jnotes.get(k, "") for k in re.findall(r"⚠(\d+)", r["en"])}
+        mid_start = next(p[5] for p in SPEC["pieces"] if p[0] == job)
+        if mid_start and job not in SEAMS and rows and jr:
+            # automatic seam (Book 3 on): the piece before ended after a comma, this one goes on with the clause
+            prev, first = rows[-1], jr.pop(0)
+            first["en"] = re.sub(r"⚠(\d+)", lambda m: f"⚠{int(m.group(1)) + 1000}", first["en"])
+            first["warn"] = {str(int(k) + 1000): v for k, v in first["warn"].items()}
+            tail, head = prev["en"].rstrip(), first["en"].lstrip()
+            (t_old, t_new), (h_old, h_new) = SEAM_FIX.get(job, [("", ""), ("", "")])
+            if t_old:
+                if not tail.endswith(t_old):
+                    sys.exit(f"{job}: seam fix not at the end of the row: {tail[-80:]}")
+                tail = tail[:-len(t_old)] + t_new
+            if h_old:
+                if not head.startswith(h_old):
+                    sys.exit(f"{job}: seam fix not at the start of the row: {head[:80]}")
+                head = h_new + head[len(h_old):]
+            if tail.endswith(",") and head[:1].isupper() and not re.match(r"(I\b|God|[A-Z][a-z]+ [A-Z])", head):
+                head = head[0].lower() + head[1:]
+            prev["en"] = tail + " " + head
+            prev["warn"].update(first["warn"])
+            prev["joined"] = True
+            SEAM_LOG.append(f"{job}: ...{tail[-70:]} | {head[:70]}...")
         if job in SEAMS:
             (old_end, new_end), cut = SEAMS[job]
             prev = rows[-1]
@@ -234,6 +257,8 @@ def main():
             f3.write_text(head_en + "\n\n" + e3[len(head_en) + 1:], encoding="utf-8")
     print("\n".join(report) or "all calls placed after their word")
     print(f"{len([x for x in report if 'position' in x])} calls placed by position")
+    if SEAM_LOG:
+        print("joined rows (check the English at the join):\n  " + "\n  ".join(SEAM_LOG))
 
 
 def strip_calls(s):

@@ -1,0 +1,78 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 160,
+ "width": 2000,
+ "seconds": 13.8,
+ "cost": 0.022932,
+ "usage": {
+  "prompt_tokens": 2728,
+  "completion_tokens": 601,
+  "total_tokens": 3329,
+  "cost": 0.022932,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022932,
+   "upstream_inference_prompt_cost": 0.010912,
+   "upstream_inference_completions_cost": 0.01202
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 5,
+   "ocr": "ארוויזין דאז מאג איך ניט שרייבין, גון גישעהני דינגין זיין",
+   "fixed": "ארוויזין דאז מאג איך ניט שרייבין, נון גישעהני דינגין זיין",
+   "conf": "high",
+   "why": "גון -> נון"
+  },
+  {
+   "line": 6,
+   "ocr": "ניט. צו ענדרין מיר זיינין דאך מיט אונזרין שידוך גנץ וואול",
+   "fixed": "ניט צו ענדרין מיר זיינין דאך מיט אונזרין שידוך גנץ וואול",
+   "conf": "medium",
+   "why": "ink speck after ניט, not a period"
+  },
+  {
+   "line": 9,
+   "ocr": "גיוועזין דער מנקין נימולים ואינם נימולים איזט זער פאר",
+   "fixed": "גיוועזין דער מנקין נימולים ואינם נימולים איזט זער פאר",
+   "conf": "low",
+   "why": "print has מנקין (misprint for מן קין)"
+  },
+  {
+   "line": 23,
+   "ocr": "מצידי צדדי' נישעהן איין ד\"י יום דאר נאך איזט בני החתן",
+   "fixed": "מצידי צדדי' גישעהן איין ד\"י יום דאר נאך איזט בני החתן",
+   "conf": "high",
+   "why": "נישעהן -> גישעהן"
+  },
+  {
+   "line": 24,
+   "ocr": "ווידר לשטאטין גיצאנין מיר האבין אליש פורט ניהאנדילט עם",
+   "fixed": "ווידר לשטאטין גיצאגין מיר האבין אליש פורט גיהאנדילט עם",
+   "conf": "high",
+   "why": "גיצאנין -> גיצאגין, ניהאנדילט -> גיהאנדילט"
+  },
+  {
+   "line": 27,
+   "ocr": "חאטשי עש מאנ אינין גיהערין אודיר ניט ווען זיא נור",
+   "fixed": "חאטשי עש מאג אינין גיהערין אודיר ניט ווען זיא נור",
+   "conf": "high",
+   "why": "מאנ -> מאג"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [],
+ "raw_answer": ""
+}

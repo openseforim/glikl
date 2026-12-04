@@ -1,0 +1,91 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 88,
+ "width": 2000,
+ "seconds": 14.4,
+ "cost": 0.026084,
+ "usage": {
+  "prompt_tokens": 2661,
+  "completion_tokens": 772,
+  "total_tokens": 3433,
+  "cost": 0.026084,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026084,
+   "upstream_inference_prompt_cost": 0.010644,
+   "upstream_inference_completions_cost": 0.01544
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "הלז געבין ווען דאז קינד ניט וואש ביז') אן זיך האט, וואש",
+   "fixed": "הלז געבין ווען דאז קינד ניט וואש ביז1) אן זיך האט, וואש",
+   "conf": "high",
+   "why": "footnote number 1) instead of ')"
+  },
+  {
+   "line": 14,
+   "ocr": "גיהיישן פייאין האלטץ), אונ' זאלין זיך אין איין כפרי בית) אין",
+   "fixed": "גיהיישן פייאין האלטץ2), אונ' זאלין זיך אין איין כפרי בית3) אין",
+   "conf": "high",
+   "why": "missing footnote numbers 2 and 3"
+  },
+  {
+   "line": 15,
+   "ocr": "געבין אונ' זאלין זאנין, דאש דיא יהודי' בהנוביר יום טוב ניט",
+   "fixed": "געבין אונ' זאלין זאגין, דאש דיא יהודי' בהנוביר יום טוב ניט",
+   "conf": "high",
+   "why": "זאגין with ג, not נ"
+  },
+  {
+   "line": 16,
+   "ocr": "האבין וואלין ביהערבי(גר) ([רג]ין, ווייל זיא שוינט זוא פיל ארמי",
+   "fixed": "האבין וואלין ביהערבי(גר)[רג]ין, ווייל זיא שוינט זוא פיל ארמי",
+   "conf": "high",
+   "why": "no extra ( before [רג]ין"
+  },
+  {
+   "line": 19,
+   "ocr": "האלטין) בייא אינין בלייבין אונ' אינין פאר איד מיא ביצאלין,",
+   "fixed": "האלטין4) בייא אינין בלייבין אונ' אינין פאר איר מיא ביצאלין,",
+   "conf": "high",
+   "why": "missing footnote number 4; איר with ר, not ד"
+  },
+  {
+   "line": 25,
+   "ocr": "ימי' בייא זיא בלייבין ביזקין מאן זיכט וויא עש אפלאפטי),",
+   "fixed": "ימי' בייא זיא בלייבין ביזקין מאן זיכט וויא עש אפלאפט5),",
+   "conf": "high",
+   "why": "footnote number 5) instead of י)"
+  },
+  {
+   "line": 27,
+   "ocr": "זאל אינין ל'ר\"ט מעות געבין דאז זיא זיך אין זוא אייניר סכנה",
+   "fixed": "זאל אינין ל' ר\"ט מעות געבין דאז זיא זיך אין זוא אייניר סכנה",
+   "conf": "high",
+   "why": "space between ל' and ר\"ט"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) etwas Böses",
+  "2) Peinholz",
+  "3) Bauernhaus",
+  "4) halten = also",
+  "5) abläuft."
+ ],
+ "raw_answer": ""
+}

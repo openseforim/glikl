@@ -1,0 +1,108 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 288,
+ "width": 2000,
+ "seconds": 20.8,
+ "cost": 0.030056,
+ "usage": {
+  "prompt_tokens": 2654,
+  "completion_tokens": 972,
+  "total_tokens": 3626,
+  "cost": 0.030056,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.030056,
+   "upstream_inference_prompt_cost": 0.010616,
+   "upstream_inference_completions_cost": 0.01944
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "מיט פוקין אונ' פיזונין) ווידר אין זיין קיניגרייך גפירט אונ'",
+   "fixed": "מיט פוקין אונ' פיזונין1) ווידר אין זיין קיניגרייך גפירט אונ'",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 4,
+   "ocr": "דאז קיניגש און גינאד זולין אלי ווידרוס קומין אונ' זאלין",
+   "fixed": "דאז קיניגש און גינאד זולין אלי ווידרום קומין אונ' זאלין",
+   "conf": "high",
+   "why": "ווידרוס -> ווידרום (final mem)"
+  },
+  {
+   "line": 7,
+   "ocr": "וואדין דרום זאל אידיר מאן מיין גינאד עמפפאנגין אלזו האט",
+   "fixed": "ווארין דרום זאל אידיר מאן מיין גינאד עמפפאנגין אלזו האט",
+   "conf": "high",
+   "why": "וואדין -> ווארין (resh not dalet)"
+  },
+  {
+   "line": 10,
+   "ocr": "לעבין זיינין זון פריד ליב אן זייני שטאט צוס קיניג גיזאלפט3)",
+   "fixed": "לעבין זיינין זון פריד ליב אן זייני שטאט צום קיניג גיזאלפט3)",
+   "conf": "high",
+   "why": "צוס -> צום (final mem)"
+  },
+  {
+   "line": 12,
+   "ocr": "שטראף לאנצים) אביר בלייבט דאך ניט אויז אונ' גאט",
+   "fixed": "שטראף לאנצים4) אביר בלייבט דאך ניט אויז אונ' גאט",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 20,
+   "ocr": "ווער ניט גיוועזין זיין גרויש ביז פערטיגש') הערץ דאש אים",
+   "fixed": "ווער ניט גיוועזין זיין גרויש ביז פערטיגש6) הערץ דאש אים",
+   "conf": "high",
+   "why": "footnote number 6 instead of '"
+  },
+  {
+   "line": 21,
+   "ocr": "גאט ביזונדירליך ביוואריט העט ווער ווייס וואש ביזיש איס",
+   "fixed": "גאט ביזונדירליך ביוואריט העט ווער ווייס וואש ביזיש אים",
+   "conf": "high",
+   "why": "איס -> אים (final mem)"
+  },
+  {
+   "line": 23,
+   "ocr": "ארמארט') גיווארין, אבדון דער זוא פיל ביזיש אונ' מארט",
+   "fixed": "ארמארט7) גיווארין, אבדון דער זוא פיל ביזיש אונ' מארט",
+   "conf": "high",
+   "why": "footnote number 7 instead of '"
+  },
+  {
+   "line": 24,
+   "ocr": "דאטין) גיטאן זיינין פרומין פאטיר דען קיניג אויף לייב אונ'",
+   "fixed": "דאטין8) גיטאן זיינין פרומין פאטיר דען קיניג אויף לייב אונ'",
+   "conf": "high",
+   "why": "missing footnote number 8"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Posaunen",
+  "2) glorwürdig",
+  "3) gesalbt",
+  "4) langsam",
+  "5) Uebelthaten",
+  "6) bussfertiges",
+  "7) ermordet",
+  "8) Mordthaten."
+ ],
+ "raw_answer": ""
+}

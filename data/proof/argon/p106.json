@@ -1,0 +1,62 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 106,
+ "width": 2000,
+ "seconds": 8.7,
+ "cost": 0.018164,
+ "usage": {
+  "prompt_tokens": 2681,
+  "completion_tokens": 372,
+  "total_tokens": 3053,
+  "cost": 0.018164,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018164,
+   "upstream_inference_prompt_cost": 0.010724,
+   "upstream_inference_completions_cost": 0.00744
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "ומשרת צו וואגין גיזעצט אונ' צו מייגין יאקב גיזאגט ער זולט",
+   "fixed": "ומשרת צו וואגין גיזעצט אונ' צו מיינין יאקב גיזאגט ער זולט",
+   "conf": "high",
+   "why": "מייגין -> מיינין (ג/נ)"
+  },
+  {
+   "line": 10,
+   "ocr": "אבין אראפיר), איך האבי דיא פוהר לייט הנין גשיקט זיא",
+   "fixed": "אבין אראפיר1), איך האבי דיא פוהר לייט הנין גשיקט זיא",
+   "conf": "high",
+   "why": "אראפיר) -> אראפיר1) (footnote number)"
+  },
+  {
+   "line": 27,
+   "ocr": "וויניק הייזיר פון ב\"י מטמא גיווארין וויילי) איך בין אויזן",
+   "fixed": "וויניק הייזיר פון ב\"י מטמא גיווארין ווייל4) איך בין אויזן",
+   "conf": "high",
+   "why": "וויילי) -> ווייל4) (footnote number)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) von oben herab = von Neuem",
+  "2) Herr",
+  "3) Harburg",
+  "4) während."
+ ],
+ "raw_answer": ""
+}

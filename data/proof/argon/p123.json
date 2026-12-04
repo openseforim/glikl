@@ -1,0 +1,62 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 123,
+ "width": 2000,
+ "seconds": 22.4,
+ "cost": 0.017836,
+ "usage": {
+  "prompt_tokens": 2609,
+  "completion_tokens": 370,
+  "total_tokens": 2979,
+  "cost": 0.017836,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017836,
+   "upstream_inference_prompt_cost": 0.010436,
+   "upstream_inference_completions_cost": 0.0074
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 12,
+   "ocr": "האט אים בעלי זציל תכף גרושין קורדיט געבן אונ' אים ענטליך",
+   "fixed": "האט אים בעלי זצ\"ל תכף גרושין קורדיט געבן אונ' אים ענטליך",
+   "conf": "high",
+   "why": "זציל -> זצ\"ל"
+  },
+  {
+   "line": 14,
+   "ocr": "פיל היזיגי ב\"ב דיא לע\"ע עיקורים) ממש זענין האבין גאט",
+   "fixed": "פיל היזיגי ב\"ב דיא לע\"ע עיקורים4) ממש זענין האבין גאט",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 18,
+   "ocr": "האמיל זציל גיטאן האשט אן כל עולם אונ' גערין איין אידריר",
+   "fixed": "האמיל זצ\"ל גיטאן האשט אן כל עולם אונ' גערין איין אידריר",
+   "conf": "high",
+   "why": "זציל -> זצ\"ל"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Creditbriefe",
+  "2) Brabant",
+  "3) Elia Ries in Berlin, s. Kaufmann, die letzte Vertreibung der Juden aus Wien p. 211",
+  "4) Hauptmitglieder der Gemeinde."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,53 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 176,
+ "width": 2000,
+ "seconds": 20.8,
+ "cost": 0.015688,
+ "usage": {
+  "prompt_tokens": 2657,
+  "completion_tokens": 253,
+  "total_tokens": 2910,
+  "cost": 0.015688,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015688,
+   "upstream_inference_prompt_cost": 0.010628,
+   "upstream_inference_completions_cost": 0.00506
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 22,
+   "ocr": "ליב גאשליר) אלזוא וויא היריד אויז איזט גיוועזין אלזו האבין",
+   "fixed": "ליב גאשליר2) אלזוא וויא היריד אויז איזט גיוועזין אלזו האבין",
+   "conf": "high",
+   "why": "missing footnote number 2 before )"
+  },
+  {
+   "line": 25,
+   "ocr": "אונ' אין ד' ה' ימים גישטארבין בעלי זציל אונ' ר' מענדלי",
+   "fixed": "אונ' אין ד' ה' ימים גישטארבין בעלי זצ\"ל אונ' ר' מענדלי",
+   "conf": "high",
+   "why": "זציל -> זצ\"ל"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Samuel, Sohn des Abraham Hameln",
+  "2) Ueber die Familie Goslar in Halberstadt vgl. Auerbach, Geschichte der isr. Gemeinde H. 100 f."
+ ],
+ "raw_answer": ""
+}

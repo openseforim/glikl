@@ -1,0 +1,63 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 194,
+ "width": 2000,
+ "seconds": 9.8,
+ "cost": 0.016416,
+ "usage": {
+  "prompt_tokens": 2509,
+  "completion_tokens": 319,
+  "total_tokens": 2828,
+  "cost": 0.016416,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016416,
+   "upstream_inference_prompt_cost": 0.010036,
+   "upstream_inference_completions_cost": 0.00638
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "פט",
+   "fixed": "",
+   "conf": "high",
+   "why": "spurious OCR of page number 194"
+  },
+  {
+   "line": 12,
+   "ocr": "קיגן דען גרוישן לושט') ניקש צו רעכנין גיוועזין נון וואלין",
+   "fixed": "קיגן דען גרוישן לושט4) ניקש צו רעכנין גיוועזין נון וואלין",
+   "conf": "high",
+   "why": "footnote number 4) not ')"
+  },
+  {
+   "line": 18,
+   "ocr": "גרוישין ביטריפטונישי) מיין הערצי ליבה קינדר נון וויל איך",
+   "fixed": "גרוישין ביטריפטוניש5) מיין הערצי ליבה קינדר נון וויל איך",
+   "conf": "high",
+   "why": "footnote number 5) not י)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) S. oben p. 172",
+  "2) ordentlich",
+  "3) Buch der Wehklagen",
+  "4) Lust = Verlust s. Grimm VII, 1327",
+  "5) Betrübniss."
+ ],
+ "raw_answer": ""
+}

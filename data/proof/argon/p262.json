@@ -1,0 +1,50 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 262,
+ "width": 2000,
+ "seconds": 12.0,
+ "cost": 0.01494,
+ "usage": {
+  "prompt_tokens": 2645,
+  "completion_tokens": 218,
+  "total_tokens": 2863,
+  "cost": 0.01494,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01494,
+   "upstream_inference_prompt_cost": 0.01058,
+   "upstream_inference_completions_cost": 0.00436
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "בער כהן שונט לענגשטיז זיין הערטץ על בת של ר' טעבלי",
+   "fixed": "בער פהן שונט לענגשטיז זיין הערטץ על בת של ר' טעבלי",
+   "conf": "high",
+   "why": "print has misprint פהן (פ for כ)"
+  },
+  {
+   "line": 20,
+   "ocr": "אונ' שטראקם טוט גיוועזין מאן קאן וואול גידענקין וואש",
+   "fixed": "אונ' שטראקס טוט גיוועזין מאן קאן וואול גידענקין וואש",
+   "conf": "high",
+   "why": "שטראקס: ס not ם"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [],
+ "raw_answer": ""
+}

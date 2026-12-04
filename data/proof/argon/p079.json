@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 79,
+ "width": 2000,
+ "seconds": 9.9,
+ "cost": 0.016912,
+ "usage": {
+  "prompt_tokens": 2493,
+  "completion_tokens": 347,
+  "total_tokens": 2840,
+  "cost": 0.016912,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016912,
+   "upstream_inference_prompt_cost": 0.009972,
+   "upstream_inference_completions_cost": 0.00694
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "פנחם הארבורג, נון זאלכיש איזט יוא מן המקום ב\"ה ניט",
+   "fixed": "פנחס הארבורג, נון זאלכיש איזט יוא מן המקום ב\"ה ניט",
+   "conf": "high",
+   "why": "פנחם -> פנחס"
+  },
+  {
+   "line": 8,
+   "ocr": "גיפאלין איזט איין היפשיר ידעון) גיוועזין אונ' אך היפש אין",
+   "fixed": "גיפאלין איזט איין היפשיר ידען2) גיוועזין אונ' אך היפש אין",
+   "conf": "high",
+   "why": "ידעון) -> ידען2)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Jost Liebmann, der Hofjuwelier des grossen Kurfürsten, war der Vetter des hannöverischen Kammeragenten Leffmann Behrens, d. i. Liepman Cohen, da Lea, Liepmans Mutter, eine Schwester von Josts Vater Elieser Liepman aus Göttingen war, s. Landshuth תולדות אנשי השם p. 2.",
+  "2) über das Lehrhaus, das nachmals Jost Liebmann in Berlin erhielt, s. Kaufmann, die letzte Vertreibung 217 n. 2",
+  "3) däucht."
+ ],
+ "raw_answer": ""
+}

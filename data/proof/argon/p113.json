@@ -1,0 +1,90 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 113,
+ "width": 2000,
+ "seconds": 13.7,
+ "cost": 0.025028,
+ "usage": {
+  "prompt_tokens": 2622,
+  "completion_tokens": 727,
+  "total_tokens": 3349,
+  "cost": 0.025028,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025028,
+   "upstream_inference_prompt_cost": 0.010488,
+   "upstream_inference_completions_cost": 0.01454
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "האב אונ' גיזאנט וויא דער אמת איזט ר' יודא איזט איין",
+   "fixed": "האב אונ' גיזאגט וויא דער אמת איזט ר' יודא איזט איין",
+   "conf": "high",
+   "why": "גיזאנט -> גיזאגט (ג not נ)"
+  },
+  {
+   "line": 7,
+   "ocr": "דיכטין) ער העט גאר ניקש אונ' מאן שיקט אים כמקדמות",
+   "fixed": "דיכטין1) ער העט גאר ניקש אונ' מאן שיקט אים כמקדמות",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 14,
+   "ocr": "אך לקצת פאר דינט וויא ער אונש כל פעס גישריבן אביר",
+   "fixed": "אך לקצת פאר דינט וויא ער אונש כל פעם גישריבן אביר",
+   "conf": "high",
+   "why": "פעס -> פעם (ם not ס)"
+  },
+  {
+   "line": 15,
+   "ocr": "אין הקומץ משביע את הארי) לקצר מה לי להאריך דאז שנה",
+   "fixed": "אין הקומץ משביע את הארי2) לקצר מה לי להאריך דאז שנה",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 19,
+   "ocr": "שוויינין דען3) ב' הויז האלטונג ענטליך לאחר השנה משותפות",
+   "fixed": "שווייגין דען3) ב' הויז האלטונג ענטליך לאחר השנה משותפות",
+   "conf": "high",
+   "why": "שוויינין -> שווייגין (ג not נ)"
+  },
+  {
+   "line": 20,
+   "ocr": "איזט בעלי זצ\"ל להילדסום גיצאנין אונ' מיט ר' יודא גיחשבונת",
+   "fixed": "איזט בעלי זצ\"ל להילדסום גיצאגין אונ' מיט ר' יודא גיחשבונת",
+   "conf": "high",
+   "why": "גיצאנין -> גיצאגין (ג not נ)"
+  },
+  {
+   "line": 21,
+   "ocr": "אונ' כנ\"ל גיפונדין דאז זיא בידי ניט בישטין) קענין אלזו",
+   "fixed": "אונ' כנ\"ל גיפונדין דאז זיא בידי ניט בישטין4) קענין אלזו",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) dünken",
+  "2) Berach. f. 3 b",
+  "3) geschweige denn",
+  "4) bestehen."
+ ],
+ "raw_answer": ""
+}

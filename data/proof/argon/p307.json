@@ -1,0 +1,56 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 307,
+ "width": 2000,
+ "seconds": 14.8,
+ "cost": 0.015816,
+ "usage": {
+  "prompt_tokens": 2594,
+  "completion_tokens": 272,
+  "total_tokens": 2866,
+  "cost": 0.015816,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015816,
+   "upstream_inference_prompt_cost": 0.010376,
+   "upstream_inference_completions_cost": 0.00544
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 20,
+   "ocr": "דאז איך פאר דיין צארין רוט) ניט הין וועקלאפין קאן אנא",
+   "fixed": "דאז איך פאר דיין צארין רוט4) ניט הין וועקלאפין קאן אנא",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 26,
+   "ocr": "נאך בייא אל מיין צרות אונ' פורענות נאך מענשין גלייך)",
+   "fixed": "נאך בייא אל מיין צרות אונ' פורענות נאך מענשין גלייך5)",
+   "conf": "high",
+   "why": "missing footnote number 5"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) bereicht = bereichert",
+  "2) bringt Profit",
+  "3) Succa f. 53 a; Sota f. 46 b",
+  "4) Zornesruthe",
+  "5) menschenfreundlich = ähnlich."
+ ],
+ "raw_answer": ""
+}

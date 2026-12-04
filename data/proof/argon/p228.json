@@ -1,0 +1,74 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 228,
+ "width": 2000,
+ "seconds": 30.6,
+ "cost": 0.01894,
+ "usage": {
+  "prompt_tokens": 2610,
+  "completion_tokens": 425,
+  "total_tokens": 3035,
+  "cost": 0.01894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01894,
+   "upstream_inference_prompt_cost": 0.01044,
+   "upstream_inference_completions_cost": 0.0085
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "]",
+   "fixed": "",
+   "conf": "high",
+   "why": "spurious OCR line"
+  },
+  {
+   "line": 2,
+   "ocr": "האלטין קענין אונ' פון ברלין ווידר ווייכין מוזין אוג' איזט",
+   "fixed": "האלטין קענין אונ' פון ברלין ווידר ווייכין מוזין אונ' איזט",
+   "conf": "high",
+   "why": "אוג' -> אונ'"
+  },
+  {
+   "line": 21,
+   "ocr": "שבועות לאחר חתנותה גיוועזין, נון מאג מיך גיט לענגיר",
+   "fixed": "שבועות לאחר חתנותה גיוועזין, נון מאג מיך ניט לענגיר",
+   "conf": "high",
+   "why": "גיט -> ניט"
+  },
+  {
+   "line": 24,
+   "ocr": "מיר גשיקט איך מויכט צו איס קומין, וויא איך נון בין אצלו",
+   "fixed": "מיר גשיקט איך מויכט צו אים קומין, וויא איך נון בין אצלו",
+   "conf": "high",
+   "why": "איס -> אים"
+  },
+  {
+   "line": 25,
+   "ocr": "קומין אלון בכות) ער גיהיילט איך גיהיילט בני ר' ליב מיך",
+   "fixed": "קומין אלון בכות2) ער גיהיילט איך גיהיילט בני ר' ליב מיך",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Tannenbaum",
+  "2) 1. Mos, 35, 8."
+ ],
+ "raw_answer": ""
+}

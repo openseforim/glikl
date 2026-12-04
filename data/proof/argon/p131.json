@@ -1,0 +1,89 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 131,
+ "width": 2000,
+ "seconds": 21.0,
+ "cost": 0.025336,
+ "usage": {
+  "prompt_tokens": 2589,
+  "completion_tokens": 749,
+  "total_tokens": 3338,
+  "cost": 0.025336,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025336,
+   "upstream_inference_prompt_cost": 0.010356,
+   "upstream_inference_completions_cost": 0.01498
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "שלאגיט זיין קאפף ווידר דיא וואנד אננ' ער ליף אין דאז",
+   "fixed": "שלאגיט זיין קאפף ווידר דיא וואנד אונ' ער ליף אין דאז",
+   "conf": "high",
+   "why": "אננ' -> אונ'"
+  },
+  {
+   "line": 14,
+   "ocr": "מיין ליבי קינדר ווען דאז דען פרומין חשובין ד' יוהנן ע\"ה",
+   "fixed": "מיין ליבי קינדר ווען דאז דען פרומין חשובין ר' יוחנן ע\"ה",
+   "conf": "high",
+   "why": "ד' יוהנן -> ר' יוחנן"
+  },
+  {
+   "line": 15,
+   "ocr": "איזט נישעהן וואז זאל איינים אנדרין ערשט גישעהין, דען",
+   "fixed": "איזט גישעהן וואז זאל איינים אנדרין ערשט גישעהין, דען",
+   "conf": "high",
+   "why": "נישעהן -> גישעהן"
+  },
+  {
+   "line": 19,
+   "ocr": "שידים וואר איין גרוישר בעל קבלה, פאר שטונר וואז דאר",
+   "fixed": "שידים וואר איין גרוישר בעל קבלה, פאר שטונד וואז דאר",
+   "conf": "high",
+   "why": "שטונר -> שטונד"
+  },
+  {
+   "line": 20,
+   "ocr": "אויז ווייזין דיא שטערין אים הימל אך פאר שטונד עד וואז",
+   "fixed": "אויז ווייזין דיא שטערין אים הימל אך פאר שטונד ער וואז",
+   "conf": "high",
+   "why": "עד -> ער"
+  },
+  {
+   "line": 21,
+   "ocr": "דאר ביטייט דאז פאר וואגלין פון דיא בלעטירצ) פון דיא",
+   "fixed": "דאר ביטייט דאז פאר וואגלין פון דיא בלעטיר3) פון דיא",
+   "conf": "high",
+   "why": "בלעטירצ) -> בלעטיר3)"
+  },
+  {
+   "line": 24,
+   "ocr": "אלזו מיין הערציגי קינדיר איך וויים עש וואול דאז עטליכי",
+   "fixed": "אלזו מיין הערציגי קינדיר איך ווייס עש וואול דאז עטליכי",
+   "conf": "high",
+   "why": "וויים -> ווייס"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) schon zerkocht",
+  "2) Berach. f. 5 b; vgl. R. Nissim מפתח ed. Goldenthal und Juchassin ed. Filipowski p. 151 a",
+  "3) das Schwanken der Blätter = שיחת דקלין (was sich die Bäume erzählen)."
+ ],
+ "raw_answer": ""
+}

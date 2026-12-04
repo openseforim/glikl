@@ -1,0 +1,53 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 190,
+ "width": 2000,
+ "seconds": 23.1,
+ "cost": 0.016224,
+ "usage": {
+  "prompt_tokens": 2656,
+  "completion_tokens": 280,
+  "total_tokens": 2936,
+  "cost": 0.016224,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016224,
+   "upstream_inference_prompt_cost": 0.010624,
+   "upstream_inference_completions_cost": 0.0056
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "גיוועזין זוא האכי איך ב\"מ ל\"ע איין קדחת ביקומין וועלכיש",
+   "fixed": "גיוועזין זוא האבי איך ב\"מ ל\"ע איין קדחת ביקומין וועלכיש",
+   "conf": "high",
+   "why": "האכי -> האבי (כ/ב)"
+  },
+  {
+   "line": 17,
+   "ocr": "ווארטירין וואלין דיך פירין אלזו חאבי איך מיך איבר רידן",
+   "fixed": "ווארטירין וואלין דיך פירין אלזו האבי איך מיך איבר רידן",
+   "conf": "high",
+   "why": "חאבי -> האבי (ח/ה)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) divertiren",
+  "2) die Scheere, Name des Gasthauses?"
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,10 @@
+p. 178
+   1 [high] spurious line before text
+     OCR:   -
+     Argon: 
+   2 [high] זוא has no apostrophe (speck); missing footnote number 1 before )
+     OCR:   ניט אונ' יששכר האט בעלי זצ"ל זוא' לנג גימיצרט) דאז ער
+     Argon: ניט אונ' יששכר האט בעלי זצ"ל זוא לנג גימיצרט1) דאז ער
+  27 [high] missing footnote number 2 before )
+     OCR:   זענין אויף) גופארין, בייא אים אין זיינין וואגין איזט ניקש
+     Argon: זענין אויף2) גופארין, בייא אים אין זיינין וואגין איזט ניקש

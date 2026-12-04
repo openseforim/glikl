@@ -1,0 +1,68 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 133,
+ "width": 2000,
+ "seconds": 14.3,
+ "cost": 0.020084,
+ "usage": {
+  "prompt_tokens": 2716,
+  "completion_tokens": 461,
+  "total_tokens": 3177,
+  "cost": 0.020084,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020084,
+   "upstream_inference_prompt_cost": 0.010864,
+   "upstream_inference_completions_cost": 0.00922
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "ער אויף גישטאנדין אויז זייניר עש) אונ' זיך לאזין וואשיר",
+   "fixed": "ער אויף גישטאנדין אויז זייניר עש1) אונ' זיך לאזין וואשיר",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 15,
+   "ocr": "איזט נאך קראנק גילענין אונ' דיא נשמה נאך אין זיך גיהאט,",
+   "fixed": "איזט נאך קראנק גילעגין אונ' דיא נשמה נאך אין זיך גיהאט,",
+   "conf": "high",
+   "why": "גילענין -> גילעגין (נ -> ג)"
+  },
+  {
+   "line": 22,
+   "ocr": "עיה האט נוהג גיוועזין2) דאר פון זאלין מיר לערנין אונ' אליש",
+   "fixed": "ע\"ה האט נוהג גיוועזין2) דאר פון זאלין מיר לערנין אונ' אליש",
+   "conf": "high",
+   "why": "עיה -> ע\"ה"
+  },
+  {
+   "line": 23,
+   "ocr": "דען ליבין גאט אהיי' שטעלין) אלזו האבין מיר בעו\"ה גרושי",
+   "fixed": "דען ליבין גאט אהיי' שטעלין3) אלזו האבין מיר בעו\"ה גרושי",
+   "conf": "high",
+   "why": "missing footnote number 3"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Asche",
+  "2) II. Sam. 12, 16—24",
+  "3) anheimstellen."
+ ],
+ "raw_answer": ""
+}

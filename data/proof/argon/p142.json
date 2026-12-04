@@ -1,0 +1,68 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 142,
+ "width": 2000,
+ "seconds": 12.5,
+ "cost": 0.020304,
+ "usage": {
+  "prompt_tokens": 2661,
+  "completion_tokens": 483,
+  "total_tokens": 3144,
+  "cost": 0.020304,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020304,
+   "upstream_inference_prompt_cost": 0.010644,
+   "upstream_inference_completions_cost": 0.00966
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 9,
+   "ocr": "ניקש הינדרין לאזין אין זיינר תורה אלזו מאכט דער נוטי אלעזר",
+   "fixed": "ניקש הינדרין לאזין אין זיינר תורה אלזו מאכט דער גוטי אלעזר",
+   "conf": "high",
+   "why": "נוטי -> גוטי (ג not נ)"
+  },
+  {
+   "line": 14,
+   "ocr": "ומי יתן דאז סופתו [.שיבתו] אלזו גליקליך אונ' וואול ווער כמו",
+   "fixed": "ומי יתן דאז סופתו [l. שיבתו] אלזו גליקליך אונ' וואול ווער כמו",
+   "conf": "high",
+   "why": "missing Latin 'l' in [l. שיבתו]"
+  },
+  {
+   "line": 17,
+   "ocr": "גישריבן(3) פון ווענין דער גאולה דאז מיר אויף גיהויפט האבין",
+   "fixed": "גישריבן3) פון וועגין דער גאולה דאז מיר אויף גיהויפט האבין",
+   "conf": "high",
+   "why": "גישריבן(3) -> גישריבן3), ווענין -> וועגין (ג not נ)"
+  },
+  {
+   "line": 25,
+   "ocr": "זצ\"ל זיין עלטירן גאר זער גיליבט אונ' גאר בכבוד גיהאלטן",
+   "fixed": "זצ\"ל זייני עלטירן גאר זער גיליבט אונ' גאר בכבוד גיהאלטן",
+   "conf": "high",
+   "why": "זיין -> זייני"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) gehen",
+  "2) 5. Mos. 18, 13.",
+  "3) s. oben S. 82."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 211,
+ "width": 2000,
+ "seconds": 21.8,
+ "cost": 0.0192,
+ "usage": {
+  "prompt_tokens": 2595,
+  "completion_tokens": 441,
+  "total_tokens": 3036,
+  "cost": 0.0192,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0192,
+   "upstream_inference_prompt_cost": 0.01038,
+   "upstream_inference_completions_cost": 0.00882
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 5,
+   "ocr": "אימיץ פון מייני פריינט למיץ שיקין אונ' ההתן ביזעהין לאזין",
+   "fixed": "אימיץ פון מייני פריינט למיץ שיקין אונ' החתן ביזעהין לאזין",
+   "conf": "high",
+   "why": "החתן not ההתן (ח not ה)"
+  },
+  {
+   "line": 15,
+   "ocr": "חישק גיהאט צו השידוך לברלין וועלכיש בעו\"ה מיין אוני",
+   "fixed": "חישק גיהאט צו השידוך לברלין וועלכיש בעו\"ה מיין אונ'",
+   "conf": "high",
+   "why": "אונ' not אוני (apostrophe not י)"
+  },
+  {
+   "line": 19,
+   "ocr": "וועק גינומין כדי ער ניקש ביזוש אונ' קיין און פאל אן זייני",
+   "fixed": "וועק גינומין כדי ער ניקש ביזיש אונ' קיין און פאל אן זייני",
+   "conf": "high",
+   "why": "ביזיש not ביזוש (י not ו)"
+  },
+  {
+   "line": 26,
+   "ocr": "דעם איך מיך כאן גיב\"), דיא לייט זענין גרושי בעל מו\"מ",
+   "fixed": "דעם איך מיך כאן גיב2), דיא לייט זענין גרושי בעל מו\"מ",
+   "conf": "high",
+   "why": "footnote call 2) not \")"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Niemand",
+  "2) = an wen ich mich hier auch wende, so sind es grosse Kaufleute."
+ ],
+ "raw_answer": ""
+}

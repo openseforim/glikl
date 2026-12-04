@@ -1,0 +1,68 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 279,
+ "width": 2000,
+ "seconds": 13.4,
+ "cost": 0.020116,
+ "usage": {
+  "prompt_tokens": 2619,
+  "completion_tokens": 482,
+  "total_tokens": 3101,
+  "cost": 0.020116,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020116,
+   "upstream_inference_prompt_cost": 0.010476,
+   "upstream_inference_completions_cost": 0.00964
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 5,
+   "ocr": "דאז המעשה אמת, דאר ווייל דער עזלם גערין וואש נייאיש",
+   "fixed": "דאז המעשה אמת, דאר ווייל דער עולם גערין וואש נייאיש",
+   "conf": "high",
+   "why": "עזלם -> עולם (ו not ז)"
+  },
+  {
+   "line": 11,
+   "ocr": "לענדיר איין מעכלטיגיר מלך האט ניהיישין ידידיה דער זעלביגי",
+   "fixed": "לענדיר איין מעכ[ט]יגיר מלך האט גיהיישין ידידיה דער זעלביגי",
+   "conf": "high",
+   "why": "מעכלטיגיר -> מעכ[ט]יגיר, ניהיישין -> גיהיישין"
+  },
+  {
+   "line": 19,
+   "ocr": "גיליבט אונ' דערינט וועגין3) אים פיל מוטווילין אונ' ניקש",
+   "fixed": "גיליבט אונ' דערינט ווענין3) אים פיל מוטווילין אונ' ניקש",
+   "conf": "high",
+   "why": "וועגין -> ווענין (printed with נ)"
+  },
+  {
+   "line": 20,
+   "ocr": "ווירדיקייט איבר זעהן דאר הער פיל ביזיש פון גיקומין וויא",
+   "fixed": "ווירדיקייט איבר זעהן דאד הער פיל ביזיש פון גיקומין וויא",
+   "conf": "high",
+   "why": "דאר -> דאד (printed with ד)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Ps. 90 15",
+  "2) vgl. 2. Sam. c. 13",
+  "3) derentwegen."
+ ],
+ "raw_answer": ""
+}

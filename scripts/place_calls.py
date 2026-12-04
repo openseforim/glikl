@@ -2,6 +2,7 @@
 
   py -3.13 scripts/assemble.py 3              -> data/mt/book3_rows.json (Yiddish with ⟦n⟧, English without calls)
   py -3.13 scripts/place_calls.py run 3 4 ... -> data/mt/bookN_calls.argon.json; then run assemble.py N again
+  (run it again for a book that has the file: only the parts that got no answer are sent, and merged in)
 
 The model gets each row's Yiddish, where ⟦n⟧ follows the word that footnote n explains, and the English, and returns
 the English with {n} put right after the English word or phrase that renders that Yiddish word. It must not change
@@ -71,25 +72,34 @@ def run_part(part, rows, key):
 
 
 def main():
-    books = sys.argv[2:]
+    books = [a for a in sys.argv[2:] if not a.startswith("--")]
     if sys.argv[1:2] != ["run"] or not books or not all(b.isdigit() for b in books):
         sys.exit(__doc__)
     key = KEY_FILE.read_text(encoding="utf-8").strip()
-    todo = []    # (book, part, rows) of every book not done yet
+    todo = []    # (book, part, rows) of every part not done yet
+    old = {}     # book -> calls file already there; only its parts with no answer (402 etc.) are run again
     for b in books:
-        if (MT / f"book{b}_calls.argon.json").exists():
-            print(f"book {b}: book{b}_calls.argon.json exists; delete it to run again")
-            continue
         rows = json.loads((MT / f"book{b}_rows.json").read_text(encoding="utf-8"))
+        f = MT / f"book{b}_calls.argon.json"
+        if f.exists():
+            old[b] = json.loads(f.read_text(encoding="utf-8"))
+            redo = [p for p in rows if not old[b]["placed"].get(p) and any(r["calls"] for r in rows[p])]
+            print(f"book {b}: book{b}_calls.argon.json exists; parts with no answer: {redo or 'none'}")
+            todo += [(b, p, rows[p]) for p in redo]
+            continue
         todo += [(b, p, rows[p]) for p in rows]
     if not todo:
         return
-    with ThreadPoolExecutor(min(12, len(todo))) as ex:
+    workers = next((int(a[10:]) for a in sys.argv if a.startswith("--workers=")), 3)
+    with ThreadPoolExecutor(min(workers, len(todo))) as ex:   # many at once can exceed the in-flight budget (402)
         res = list(ex.map(lambda t: (t[0],) + run_part(t[1], t[2], key), todo))
     for b in sorted({r[0] for r in res}):
         mine = [r for r in res if r[0] == b]
         placed = {p: a for _, p, a, _ in mine}
         cost = sum(c for *_, c in mine)
+        if b in old:   # merge into the earlier run
+            placed = {**old[b]["placed"], **{p: a for p, a in placed.items() if a}}
+            cost += old[b]["cost"]
         out = MT / f"book{b}_calls.argon.json"
         out.write_text(json.dumps({"model": MODEL, "cost": cost, "placed": placed}, ensure_ascii=False, indent=1),
                        encoding="utf-8")

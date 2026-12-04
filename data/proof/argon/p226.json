@@ -1,0 +1,66 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 226,
+ "width": 2000,
+ "seconds": 13.8,
+ "cost": 0.0194,
+ "usage": {
+  "prompt_tokens": 2650,
+  "completion_tokens": 440,
+  "total_tokens": 3090,
+  "cost": 0.0194,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0194,
+   "upstream_inference_prompt_cost": 0.0106,
+   "upstream_inference_completions_cost": 0.0088
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "מאכין, בתי ע\"ה איר נדוגי' איזט כאן המבורג גיבליבן על",
+   "fixed": "מאכין, בתי ע\"ה איר נדוני' איזט כאן המבורג גיבליבן על",
+   "conf": "high",
+   "why": "נדוגי' -> נדוני' (ג/נ)"
+  },
+  {
+   "line": 13,
+   "ocr": "שמהה צו דער ביטריפטי חתנה גיצאגין בין פון בגי ר' ליב",
+   "fixed": "שמחה צו דער ביטריפטי חתנה גיצאגין בין פון בני ר' ליב",
+   "conf": "high",
+   "why": "שמהה -> שמחה (ה/ח), בגי -> בני (ג/נ)"
+  },
+  {
+   "line": 15,
+   "ocr": "גניגליכקייט לשם פינדין ווער צוס אנדרין דאש] מיר השידוך גאר",
+   "fixed": "גניגליכקייט לשם פינדין ווער צום אנדרין דאש] מיר השידוך גאר",
+   "conf": "high",
+   "why": "צוס -> צום (ס/ם)"
+  },
+  {
+   "line": 18,
+   "ocr": "לברלין גיצאגין אונ' בין אצל בני ריל גאשט גיוועזין, אויב",
+   "fixed": "לברלין גיצאגין אונ' בין אצל בני ר\"ל גאשט גיוועזין, אויב",
+   "conf": "high",
+   "why": "ריל -> ר\"ל"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) bei den Haaren."
+ ],
+ "raw_answer": ""
+}

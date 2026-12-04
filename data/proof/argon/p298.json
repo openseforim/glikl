@@ -1,0 +1,79 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 298,
+ "width": 2000,
+ "seconds": 14.7,
+ "cost": 0.02432,
+ "usage": {
+  "prompt_tokens": 2605,
+  "completion_tokens": 695,
+  "total_tokens": 3300,
+  "cost": 0.02432,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02432,
+   "upstream_inference_prompt_cost": 0.01042,
+   "upstream_inference_completions_cost": 0.0139
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "אורט] אליש פאלגין ווערט, חתני שי' גימיינט אפשר ער גאר",
+   "fixed": "אור[ט] אליש פאלגין ווערט, חתני שי' גימיינט אפשר ער גאר",
+   "conf": "high",
+   "why": "אורט] -> אור[ט]"
+  },
+  {
+   "line": 17,
+   "ocr": "מיט איין חשוב ט\"ק) מן א' אונץ הרבנית בריינלי והקצינה",
+   "fixed": "מיט איין חשוב ט\"ק4) מן א' אונץ הרבנית בריינלי והקצינה",
+   "conf": "high",
+   "why": "ט\"ק) -> ט\"ק4)"
+  },
+  {
+   "line": 19,
+   "ocr": "אונזרין זומיר היפכיקי) נאך דער חופה האט מאן מיך גפירט אין",
+   "fixed": "אונזרין זומיר היפכין5) נאך דער חופה האט מאן מיך גפירט אין",
+   "conf": "high",
+   "why": "היפכיקי) -> היפכין5)"
+  },
+  {
+   "line": 20,
+   "ocr": "אונזיר קאמיר פאר דען קאבינע') וועלכי נאר שין איזט מאבלירט",
+   "fixed": "אונזיר קאמיר פאר דען קאבינע6) וועלכי גאר שין איזט מאבלירט",
+   "conf": "high",
+   "why": "קאבינע') -> קאבינע6), נאר -> גאר"
+  },
+  {
+   "line": 22,
+   "ocr": "שאליטכי') וויא עש תוך אשכנז הסידר איזט אויב איך צווארין",
+   "fixed": "שאליטכי7) וויא עש תוך אשכנז הסידר איזט אויב איך צווארין",
+   "conf": "high",
+   "why": "שאליטכי') -> שאליטכי7)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Recommandation, Ermahnung",
+  "2) Schir Haschirim 2, 17",
+  "3) wohl ankommen = glücklich werden",
+  "4) = טבעת קדושין Trauring",
+  "5) Sommerhöfchen",
+  "6) Cabinet",
+  "7) Schaletchen."
+ ],
+ "raw_answer": ""
+}

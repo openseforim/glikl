@@ -1,0 +1,97 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 244,
+ "width": 2000,
+ "seconds": 16.9,
+ "cost": 0.029692,
+ "usage": {
+  "prompt_tokens": 2648,
+  "completion_tokens": 955,
+  "total_tokens": 3603,
+  "cost": 0.029692,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029692,
+   "upstream_inference_prompt_cost": 0.010592,
+   "upstream_inference_completions_cost": 0.0191
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "שרה נעביך נאך איין אלמנה חייה גיוועזין גלייך איך גישריבן",
+   "fixed": "שרה נעביך נאך איין אלמנה חייה גיוועזין גלייך איך גישריבן1)",
+   "conf": "high",
+   "why": "גישריבן -> גישריבן1) (missing footnote 1)"
+  },
+  {
+   "line": 7,
+   "ocr": "דען אלטין שראנגין האט ער צו פארין בבית של אביו ניוואונט",
+   "fixed": "דען אלטין שראנגין האט ער צו פארין בבית של אביו גיוואונט",
+   "conf": "high",
+   "why": "ניוואונט -> גיוואונט (נ/ג)"
+  },
+  {
+   "line": 14,
+   "ocr": "גיקומין דאש דער זון דער רוצח איזט אונ' דער שרה איר",
+   "fixed": "גיקומין דאש דער זון דער רוצח איזט אונ' דער שרה איר",
+   "conf": "low",
+   "why": "print actually has ראש with ר (keep print)"
+  },
+  {
+   "line": 14,
+   "ocr": "גיקומין דאש דער זון דער רוצח איזט אונ' דער שרה איר",
+   "fixed": "גיקומין ראש דער זון דער רוצח איזט אונ' דער שרה איר",
+   "conf": "high",
+   "why": "דאש -> ראש (print has ר for ד)"
+  },
+  {
+   "line": 18,
+   "ocr": "פאר נעמ ווירטץ הויז אלזו האט דיא שרה וואול גוויסט",
+   "fixed": "פאר נעם ווירטץ הויז אלזו האט דיא שרה וואול גוויסט",
+   "conf": "high",
+   "why": "נעמ -> נעם"
+  },
+  {
+   "line": 21,
+   "ocr": "פאר איזחו שני' זוא איזט פאר לארין גנגין) אונ' איזט דיזיז",
+   "fixed": "פאר איזהו שני' זוא איזט פאר לארין גנגין4) אונ' איזט דיזיז",
+   "conf": "high",
+   "why": "איזחו -> איזהו (ח/ה); גנגין) -> גנגין4)"
+  },
+  {
+   "line": 25,
+   "ocr": "ווערט מאן [גיוואר] דאז בעלי זצ\"ל ג\"כ על ידו איזט אומש",
+   "fixed": "ווערט מאן [גיוואר] ראז בעלי זצ\"ל ג\"כ על ידו איזט אומש",
+   "conf": "high",
+   "why": "דאז -> ראז (print has ר for ד)"
+  },
+  {
+   "line": 27,
+   "ocr": "אים זולכיש פיר גיהאלטין דער פריזידענט האט דען רוצה",
+   "fixed": "אים זולכיש פיר גיהאלטין דער פריזידענט האט דען רוצח",
+   "conf": "high",
+   "why": "רוצה -> רוצח (ה/ח)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) s. oben p. 35",
+  "2) Nichts",
+  "3) Gerede",
+  "4) F.: גיווארין."
+ ],
+ "raw_answer": ""
+}

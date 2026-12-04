@@ -1,0 +1,251 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 154.4,
+ "cost": 0.217292,
+ "usage": {
+  "prompt_tokens": 14108,
+  "completion_tokens": 8043,
+  "total_tokens": 22151,
+  "cost": 0.217292,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.217292,
+   "upstream_inference_prompt_cost": 0.056432,
+   "upstream_inference_completions_cost": 0.16086
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "אונזיר בורר האט ניט פארט",
+   "en": "Our arbitrator could not get anywhere, for he was alone and had two against him. And R. Asher also would not let himself be forced into agreeing to an unjust ruling, and he knew that if he did not come to terms with them he would be imprisoned, or at least threatened with it. So my good R. Asher secretly left Hildesheim, though he left behind and wrote long responsa in favour of my husband, of blessed memory; but all this was of no avail. In short, the head of the rabbinical court of Hildesheim and one warden—though I do not wish to name anyone, they are all in the world of truth—stood by R. Yuda body and soul, and wanted by force to make my husband, of blessed memory, come to a settlement, and such a settlement as was too hard for my husband, of blessed memory."
+  },
+  {
+   "start": "נון בעלי זצ\"ל האט זאלכיש",
+   "en": "Now my husband, of blessed memory, did not want to agree to this, and it would have gone to great lengths in their courts. But my father-in-law, of blessed memory, was living in Hildesheim at that time—as shall also be mentioned in its proper place how he came to live there—and so my father-in-law, of blessed memory, begged my husband, of blessed memory, with weeping eyes, and said: \"My dear son, you see very well what is going on here. I beg you for God's sake, do not enter into any further protracted dispute. Be patient and make a settlement as best you can. The Holy One, blessed be He, will grant it back to you\"—as indeed happened, and will follow further."
+  },
+  {
+   "start": "וואש האט בעלי זצ\"ל טון",
+   "en": "What was my husband, of blessed memory, to do? R. Yuda had his property in his hands, and it was hard to extract it, so against his will he had to make a settlement. Now one can well imagine what sort of settlement came out of it! This however is known: that we did not get twice as much of our own back as it cost us in all. I do not blame R. Yuda as much as those who helped him to it, for \"a man does not see his own fault\" [Shabbat 119a]."
+  },
+  {
+   "start": "נון לקצר איזט פאר בייא",
+   "en": "Now, in short, it is past. We forgave them all, both R. Yuda and his helpers, and we bear no grievance or ill-will against R. Yuda, for he certainly thought he was right and that it was due to him from us; otherwise he might perhaps not have done it. Now it did indeed hurt my husband, of blessed memory, very much, but who could help him? \"He who cries out over what is past, behold, this is a vain prayer\" [Berakhot 9:3]. ⚠1"
+  },
+  {
+   "start": "דער ליבי גאט אביר דער",
+   "en": "The dear God, however, who looked upon our innocence, granted us a business deal before four weeks had passed, so that we almost recovered our loss. And after that my husband, of blessed memory, lived with R. Yuda in good harmony and trust, just as I shall also yet relate, when I was in Berlin, what honour was shown me by R. Yuda and his wife. And he also constantly did business with my children, so that we have no particular reason to complain of him; if only the business had gone on with good profits, I do not think we would have had anything untoward between us."
+  },
+  {
+   "start": "אביר דיזוש שיינט צו זיין",
+   "en": "But this seems to have been Issachar's ascendant, that we had to break off with R. Yuda and Issachar's fortune began to blossom, just as will soon be related. Even though nothing depends on this matter—just as with my whole book—yet this is done to pass my idle, melancholy thoughts away when troubled thoughts so plague me. And from this too one may see how all human affairs turn around with time, and the Omnipresent, blessed be He, \"makes ladders: this one He brings low and that one He lifts up\" [Genesis Rabbah 68:4]."
+  },
+  {
+   "start": "ר' יודא איזט צו אונש",
+   "en": "R. Yuda came to us and had literally nothing at all, and the Omnipresent, blessed be He, helped him, so that I truly believe that today he could not be bought out with a hundred thousand Reichsthalers banco, and he still sits in such business and esteem with the Elector, may his glory be exalted, that I believe if he goes on so and the Omnipresent, blessed be He, is not against him, he will die, when his time comes, the richest man in all Germany."
+  },
+  {
+   "start": "איזט אך צו זעהן וויא",
+   "en": "One can also see how we—with God's help first!—helped many a person onto his feet, and all who did business with us became rich as kings, though most of them without repaying it, as is the way of the world. On the contrary, several to whom we did every kindness repaid us or our children with evil. God the Almighty is just; we sinful mortals can say nothing, and we do not even know what is good or bad for us. A person often thinks, when something adverse befalls him, that it is very bad for him; yet it may be that the very thing we think to be so bad is actually for our good. Now if the honest, upright Mordecai, may the Lord avenge his blood, had remained alive, perhaps the blow would not have fallen on the head of many a one, and he too would surely have become a great man."
+  },
+  {
+   "start": "דאר נאך האבין מיר גרין",
+   "en": "Afterwards we had Green Moses. With him we did not, to be sure, do so much business, yet, as already mentioned, we did some tidy parcels of ounce-pearls with him. He travelled to very distant parts and had his wife and children here, so we had to support his wife and children while we did not even know whether the profits would leave that much over; of this it is said, \"Cast your bread upon the waters, for after many days you shall find it\" [Eccl 11:1]. In short, we did not have any great profits from it either, yet we parted on entirely good terms, and would have remained together longer still had he not moved away from Hamburg and settled in Schottland, which is close by Danzig; he did not fare badly there, and things went very well for him."
+  },
+  {
+   "start": "אברהם קנטור מקאפין האגין וועלכין",
+   "en": "Abraham Kantor of Copenhagen, whom I have already mentioned, served with us as a lad and conducted himself honestly and well. After that we sent him several times to Copenhagen, and there he grew rich. Then after that he moved there to live with his wife and children, and thereafter we had no further partnership with him. As the saying goes, today he is a man of fifteen thousand Reichsthalers and sits in his good business and gives his children thousands. There would still be much to write about what we did for him, but who acknowledges it? We mortals are ungrateful creatures."
+  },
+  {
+   "start": "ש\"ב מרדכי כהן איזט איין",
+   "en": "My kinsman Mordecai Cohen was a young man, and he and Löb Bescher ⚠2 formed a partnership with my husband, of blessed memory. And my husband, of blessed memory, sent them to England and gave them letters of credit as well as cash along with them. But the journey did not go through, for they could not get to England because of the war; so their journey to England was dropped, yet they invested a sum of money in Amsterdam with good profits. From that time on, my kinsman Mordecai Cohen travelled to Holland and Brabant and made very good profits, and this journey was his first beginning in business and wealth."
+  },
+  {
+   "start": "הקצין ר' יודא האבי שונט",
+   "en": "Of the prominent R. Yuda I have already mentioned that with the help of Heaven he became a made man through us. My brother-in-law R. Elijah Segal was a young and inexperienced ⚠3 man and understood nothing of business; my husband, of blessed memory, at once gave him large credit, and finally sent him to Amsterdam and gave him credit for twenty thousand Reichsthalers. Many local householders, who at the present time are veritable pillars of the community, thanked God when we gave them credit. I could name many more, but it all avails me nothing."
+  },
+  {
+   "start": "אביר וואור איזט החסד דאז",
+   "en": "But where is the kindness that you, honest, valiant man, R. Ḥayim Hameln, of blessed memory, did to all the world, gladly helping everyone along and doing kindness to everyone—sometimes with profit, sometimes with loss, and sometimes when he, peace be upon him, knew that no profit at all could arise for him, and yet did true lovingkindness? Now here are your dear, pious children: when they meet with some setback, and are yet so honest that they would rather die than wrong anyone, all those to whom we did great good do not remember any of it, when at times they could help my children along a little—such young people, who for our many sins lost their pious father so early and are now \"like sheep without a shepherd\" [Num 27:17, 1 Kgs 22:17]!"
+  },
+  {
+   "start": "יוא דאז זיך זאל גאט",
+   "en": "Yes—may God have mercy—quite the opposite! Would that we had neither good nor evil from them! On the contrary, they have cost my children thousands, and brought it about that the money of my child, my son R. Mordecai, had to pass among the common crowd. Where the leading advisers and the whole court declared that it was an honest business and that there was no need to give the merchants any of their goods back, since he had bought them honestly and uprightly, yet people would not leave him any peace, and because of this he had to literally throw his own away and make a settlement with the merchants, from which, for our many sins, his utter ruin came about. How he and I felt at heart, may the great God take note of it, and may it be an atonement for our sins!"
+  },
+  {
+   "start": "נון איזט זאלכיש לשם שמים",
+   "en": "Now if this was done for the sake of Heaven, that my son was so pressed—\"the Lord will repay them according to their deeds\" [2 Sam 3:39]! I cannot accuse that man whom I have in mind, for I do not know his thoughts: \"man looks on the outward appearance\" [1 Sam 16:7] and so forth. But this I know well: my children were young people and needed a little credit, in the ordinary course of business, so that they wanted to discount some bills of exchange; and merchants took the bills from them and told them to come back after exchange-time. And in my opinion, that merchant asked a householder, of whom he thought very highly; and when my children came to the merchant after exchange-time in order to receive money in bank against good bills with good endorsements, the merchant gave them back the bills, and because of this they often did not know how to help themselves."
+  },
+  {
+   "start": "נון דוא גרושיר איינציגר גאט",
+   "en": "Now You great, only God, I beg You from the bottom of my heart, may You forgive me for it, for it may be that I have wronged the one on whom my thoughts have been fixed, and it may well be that what he did was all for the sake of Heaven. So one must commend everything to the great God, and bear in mind that this vain world soon passes away—although You, great God, You know how I spend my time in great worries and sadness of heart."
+  },
+  {
+   "start": "איך בין איין פרא גיוועזין",
+   "en": "I was a woman who for so long stood in great esteem with my pious husband, and was held by him \"as the apple of his eye\" [Deut 32:10, Ps 17:8]; but with his passing my wealth, my honour, all went away with him, which I have to lament and bewail all my days and years. Although I know well—and must confess my weakness and that I commit a great fault in spending my time in such misery and lamentation—it would be much better if I fell on my knees every day and praised and thanked the great, gracious God for the great kindness He shows to unworthy me. I still sit to this day at my own table, eat what I please, lie down in the evening in my own bed, and still have a shilling to spend so long as it pleases the great God."
+  },
+  {
+   "start": "איך האבי מיין ליבי קינדר",
+   "en": "I have my dear children; if at times things do not go for one or another as they should go, yet we live and acknowledge our Creator. How many people there are in this world who are better, more pious, more righteous, and more truthful than I, and have much less—not even food for a single meal—and whom I myself know to be exceptionally pious people! How could I sufficiently praise and thank my Creator for all the kindnesses He does to us without any merit of ours, as already written? If only we poor sinful mortals might recognise the great mercy, that the great Creator made us into human beings out of a lump of clay, and gave us to know His great, awesome, holy Name, so that we should serve our Creator with all our heart!"
+  },
+  {
+   "start": "דען מיין ליבין קינדר זעכט",
+   "en": "For, my dear children, just see what a sinful mortal does when he can manage to obtain the king's grace—who is after all nothing more than flesh and blood, \"who is here today and tomorrow in the grave\" [Berakhot 28b]—and we do not know how long the king of flesh and blood from whom one receives favours will live, or how long the person who gets the favours will live. And what sort of favours is it that he receives from a king of flesh and blood? He can make him prominent, he can cause him to get much money; but that is all for a time and nothing forever. Even if he has everything in his hand until the day of death, it is still all nothing, for bitter death makes everything forgotten, and all his wealth and honour avail him nothing, for \"there is no power on the day of death\" [Eccl 8:8]."
+  },
+  {
+   "start": "אונ' דער מענש ווייס דאז",
+   "en": "And a person knows all this, and yet he strives to serve the king of flesh and blood well so that he may get what is temporal. How much more and more ought we to ponder day and night how we ought to serve the Holy One, blessed be He, the King of kings of kings, who is living and enduring! For He is the One from whom all the favours we have from a king of flesh and blood come, and the Omnipresent, blessed be He, is the very One who gives everything to kings and puts it into a king's heart to do good to whomever it is His holy will, for \"the heart of kings is in the hand of the Lord\" [Prov 21:1]. And the gifts from a king of flesh and blood are all nothing compared with what the Omnipresent, blessed be He, gives to those who fear Him: that is eternity, which has neither measure nor limit nor passing away."
+  },
+  {
+   "start": "אלזו מיין הערטציליבה קינדיר זייט",
+   "en": "Therefore, my dearly beloved children, be comforted and patient in your sufferings, and serve God the Almighty with all your heart, whether things go badly for you—God forbid!—or well. For even though we think that what the great God lays upon us is far too heavy, so that we can scarcely bear it, yet we must know that the great Lord lays no more upon His servant than we can bear. And happy is the man to whom God sends something, whether upon himself or upon his children, if he accepts everything kindly and with patience—for which I too pray to my Creator, that He may only give me patience. And everything that goes against us in this world happens according to our deeds; therefore we must endure it too with patience: \"Just as one blesses over the good, so one blesses over the bad\" [Berakhot 9:5]."
+  },
+  {
+   "start": "איין גיטרייאר דינר בייא איין",
+   "en": "A faithful servant to a king of flesh and blood risks body and life for his lord's sake, even though his lord can reward him only with wealth and prosperous goods in this fleeting time, when, as already mentioned, one does not even know how long it lasts; whereas the reward from our God endures forever and ever. Just as He is living and enduring, so too is His great mercy. Now let us commend everything to God, and begin again where I left off."
+  },
+  {
+   "start": "בתי מטה ע\"ה איזט נון",
+   "en": "My daughter Mate, peace be upon her, was now going on her third year. No prettier, cleverer child had ever been seen; not only did we love her dearly, but all people who merely saw and heard the child took a delight in the dear child. But the dear God loved her still more. And as she entered her third year, the child's hands and feet suddenly swelled up. Although we had many physicians and used all kinds of medicines, yet it so pleased the dear God that after she had spent some four weeks in her illness with great distress and suffering, the Omnipresent, blessed be He, took her to Himself—took His share to Himself, and left our share lying before us to our great grief and heartache."
+  },
+  {
+   "start": "וואור איבר מיר זיך אהן",
+   "en": "Over this we grieved indescribably, both my husband, of blessed memory, and I; and I greatly fear that I sinned gravely against the Most High God, and did not consider the story of R. Yoḥanan that will follow below, and that still greater punishments exist—as I, for my part, God have mercy, was indeed to learn. And my husband, of blessed memory, and I grieved so much that both of us endured great illnesses for a long time; that is what we accomplished with our grief. I was pregnant, and was brought to childbed with my daughter Ḥannah, may she live; and because of the great grief over the dear, blessed child, over whom I could not be consoled, I fell into a dangerous illness throughout the entire lying-in, so that all the physicians despaired of my recovery and wanted to try desperate measures with me."
+  },
+  {
+   "start": "אביר אין דעם אליש זיא",
+   "en": "But while they were planning this and giving my people to understand it, not thinking that I knew or understood anything of it, I told my husband, of blessed memory, and my mother, may she live, that I would not take that medicine, which they told the doctors. Now although the doctors did their best in hoping to persuade me to take it, all their talking was of no avail, and I said: \"They may say what they like, I am taking nothing more at all now. If the faithful God wills to help me, He can do so without medicine; and if it is a decree from the great God, what good do all medicines do?\" In short, I begged my husband, of blessed memory, to dismiss all the doctors and pay them off, which was also done."
+  },
+  {
+   "start": "אונ' הש\"י ב\"ה מיר דיא",
+   "en": "And the Holy One, blessed be He, gave me the strength so that five weeks after I came to childbed I went to synagogue—though very feebly; yet, my God be praised and thanked, things went a little better with me every day, so that I finally dismissed my nurses, my wet-nurse, and all, and with the help of the Most High attended myself to what was needed for my household, and finally had to forget the dear child, as the decree from the Omnipresent, blessed be He, is: \"I am forgotten like a dead man from the heart\" [Ps 31:13, Pesaḥim 54b]."
+  },
+  {
+   "start": "וויא אויז פולגינדיז מעשה לראות",
+   "en": "As may be seen from the following story of what happened to great pious men, it is right that one should be patient in all things and moderate oneself in all one's sorrow when, God forbid, a trouble comes upon a human being, whether in children, in body, or in wealth. And even if that person thinks himself to be very pious, and would think to himself: \"Alas, dear God, why do You send this upon me so miserably? Why, I do not know how I have deserved this by sin!\"—a person should not do that. Rather, for every trouble—may it not come!—a person should accept everything in love, and justify the judgment, and say, \"Blessed be the true Judge.\" Everything the great God does, He does all with justice: \"Who shall say to Him, What are You doing?\" [Eccl 8:4]. And one must know that everything the Omnipresent, blessed be He, does to a person happens all for his good; and who knows whether days of pain and suffering, loss of children, friends, or money—God forbid!—and the like, are not often better for a person than when things go altogether well for him? The Omnipresent, blessed be He, is merciful; who else could stand before the Master of judgment?"
+  },
+  {
+   "start": "נון מה לי להאריך וויא",
+   "en": "Now what need have I to dwell on it at length? As has often been mentioned, our Sages, of blessed memory, have described everything: how R. Yoḥanan, peace be upon him, was a great Tanna, and nine sons died to him in his lifetime, and in his old age he kept only one little son of three years. Now it happened one day that his household were washing their linen, and they set a kettle of water over the fire to wash with, and it was boiling and bubbling all over. And there was a bench by the kettle on which they meant to lay the wash; and they set the child on the bench and paid no attention to him. And the child stood up and wanted to look into the kettle, as is the way of children; but the bench was not standing level, so it tipped up with the child, and the child fell into the boiling kettle of water."
+  },
+  {
+   "start": "אונ' דאז קינד שריא איין",
+   "en": "And the child cried a bitter, pitiful cry, and all the people were terrified and all ran together to the kettle. And the father wanted to pull him out quickly, and a finger of the child's little hand remained in his hand, for it was already boiled to pieces. And he beat his head against the wall, and ran into the house of study and cried to his disciples: \"Mourn over my ill-fated star! This is now the little bone of my tenth child, whom I have offered up as a sacrifice before God.\" And from that time on he hung the little bone around his neck as a remembrance; and when a visiting scholar came to him, he would show him the little bone for comfort, just as if he were showing him his child."
+  },
+  {
+   "start": "נון מיין ליבי קינדר ווען",
+   "en": "Now, my dear children, if this happened to the pious, eminent R. Yoḥanan, peace be upon him, how much more may it happen to someone else! For this R. Yoḥanan was a great Torah scholar; he had studied Scripture, Mishnah, and Gemara, and also understood the Account of the Chariot and the Account of Creation; he could also adjure the angels and demons, and was a great master of Kabbalah; he understood what the stars in heaven point to, and he also understood what the swaying of the leaves on the trees means. And yet such sorrow came upon him, and he accepted it for good, and remained a pious man until his very end."
+  },
+  {
+   "start": "אלזו מיין הערציגי קינדיר איך",
+   "en": "Therefore, my darling children, I know well that it has often weighed heavily on some of you to lose money, and also to lose children; but what good does all our grief and lamentation do, even if it could help at all? It is all in vain. We sicken our body and wrong our soul as well; by grieving so much we weaken our body, and with a sorrowful body we cannot serve the Most High properly, for the holy Divine Presence does not rest upon a sorrowful body [Shabbat 30b]. Just so, in former times, when the prophets wanted the Divine Presence to rest upon them, they took all kinds of musical instruments and had them played before them so that the body might be joyful, as is written at greater length in our books."
+  },
+  {
+   "start": "איך אייער מוטיר האב בייא",
+   "en": "I, your mother, during the lifetime of my husband, of blessed memory, lost a child of about three years who had no equal, as I have already written; and I was not so sensible as to think of the pious King David, peace be upon him, whose first son by Bathsheba fell ill, and during the illness he carried on great mourning with fasts and charity and prayer, yet the Omnipresent, blessed be He, took the child to Himself. When the child was dead, the king's servants were all silent and kept it secret, for they said: \"The king carried on such great grief while the child was ill and there was still hope that it might remain alive; how much more, what will the king do right now when he learns that the child is dead and there is no further hope of life!\" So no one wanted to say anything."
+  },
+  {
+   "start": "אביר דער פרומי קיניג דוד",
+   "en": "But the pious King David understood from their silence that the child was dead; so he asked his servants whether the child was dead, and no one answered him. Thus he understood well that his dear child was dead. So he rose up from his ashes and had water brought to him, and commanded his servants to give him food and drink, and he did eat and drink. At this his servants were very greatly astonished. Finally one of them took heart and said: \"My lord king, while the child was still alive you carried on such grief, ate nothing and drank nothing, and sat day and night in the ashes; yet as soon as you heard that your son had died, you spoke and justified the judgment, as is indeed right, and said, 'Blessed be the true Judge; the Lord has given, and the Lord has taken away; blessed be the name of the Lord from this time forth and forevermore' [Job 1:21, Ps 113:2], and immediately afterwards you rose up and had food and drink given to you, just as if the child were still alive!\""
+  },
+  {
+   "start": "זוא זאגט דער מלך צו",
+   "en": "Then the king said to them: \"I will tell you, my faithful servants: while the child still lay ill and still had its soul within it, I did everything—wept, cried out, and did repentance, prayer, and charity—and thought, 'Who knows whether the Lord will be gracious' [2 Sam 12:22], and the Holy One, blessed be He, will send His healing. But now that nothing has availed, and the Omnipresent, blessed be He, has taken His pledge back to Himself, what good does all the crying and weeping do? My son will not come back to us now; we must go to him\" [2 Sam 12:16-23]. So see how the pious David, peace be upon him, conducted himself! From this we should learn, and leave everything to the dear God; thus we, for our many sins, committed a great transgression."
+  },
+  {
+   "start": "לאחר זה זוא לנג איך",
+   "en": "After that, so long as I had my husband, of blessed memory, we had all kinds of setbacks—according to our foolish imagination—so that I, sinful woman, with my desperate, wicked nature, thought whenever we had a loss of money or other loss, I thought that we were utterly ruined; whereas the great God always helped us again so graciously and mercifully with R. Moses Helmstedt, with which I will begin in my fourth book, and so close my third book herewith."
+  },
+  {
+   "start": "דער גרוישי לעבינדיגי גאט דער",
+   "en": "May the great, living God at last have mercy upon us and redeem us from the exile, so that we may serve the Omnipresent, blessed be He, properly as it ought to be, and that all peoples may recognise and know that we are Your beloved people! And You, great God, You are indeed our Father, so have mercy too just as a father has mercy upon a child; and You are also our Lord, and we are Your servants and maids. Therefore we will not cease to pray to our gracious God until He has mercy upon His servants; and I pray to the great God, Your handmaid, just as a maid looks to her mistress [Ps 123:2], for our eyes and heart all hang upon You. End of my third book."
+  }
+ ],
+ "glosses": {
+  "119.1": "hierinnen — herein, in this matter",
+  "119.2": "gedräuet — threatened",
+  "119.3": "in der Wahrheit = Ewigkeit — in truth, i.e. in eternity (the world of truth)",
+  "119.4": "eingehn — agree to, enter into",
+  "119.5": "weitläufig — protracted, far-reaching",
+  "119.6": "F reads: ממש (literally, really).",
+  "120.1": "ich gebe — I give (blame)",
+  "120.2": "Berakhot 9:1",
+  "120.3": "bevor — before",
+  "121.1": "Genesis Rabbah, section 68",
+  "121.2": "Aestimation — esteem, standing",
+  "121.3": "Friedrich Wilhelm of Brandenburg, the Great Elector",
+  "121.4": "Gott zuvor! — God first! (with God's help first)",
+  "121.5": "ohne Vergelten — without recompense, without repaying",
+  "121.6": "zustösst — befalls, happens to",
+  "121.7": "See above, p. 78, lines 18ff.",
+  "122.1": "= getroffen — struck, fallen upon",
+  "122.2": "Ecclesiastes 11:1",
+  "122.3": "daran — thereon, from it",
+  "122.4": "auseinandergekommen — parted, separated",
+  "122.5": "Schottland (Stare Szkoty) near Danzig, in the territory of the Bishop of Kujawy; see Frankel's Monatsschrift VI (1857), 242",
+  "122.6": "See above, pp. 73ff.",
+  "122.7": "Geschöpfe — creatures",
+  "123.1": "Creditbriefe — letters of credit",
+  "123.2": "Brabant",
+  "123.3": "Elia Ries in Berlin; see Kaufmann, Die letzte Vertreibung der Juden aus Wien, p. 211",
+  "123.4": "Hauptmitglieder der Gemeinde — leading members of the community",
+  "124.1": "gerade das Gegentheil! — quite the opposite!",
+  "124.2": "auf den — upon whom",
+  "124.3": "Börsezeit — exchange-time (hours of the Bourse)",
+  "124.4": "Bedünken — opinion, thinking",
+  "124.5": "auf den er sehr viel gehalten — of whom he thought very highly",
+  "124.6": "Endossements — endorsements",
+  "125.1": "bejammern — lament",
+  "125.2": "esse — (I) eat",
+  "126.1": "ausbündig fromme — exceptionally pious",
+  "126.2": "Lehm — clay, loam",
+  "126.3": "furchtbaren — awesome, fearsome",
+  "127.1": "Proverbs 21:1",
+  "127.2": "denen, die ihnen fürchten — to those who fear Him",
+  "127.3": "Vergänglichkeit — transience, passing away",
+  "127.4": "Berakhot 9:5",
+  "127.5": "währt — endures, lasts",
+  "128.1": "urplötzlich — all of a sudden",
+  "128.2": "Wiederaufkommen — recovery",
+  "128.3": "desperat — desperate (measures)",
+  "129.1": "ist es jedoch ein Rathschluss — if, however, it is a decree",
+  "129.2": "honoriren — pay off, remunerate",
+  "129.3": "in die Synagoge gegangen — went to synagogue",
+  "129.4": "meine Wärter, meine Säugamme — my nurses, my wet-nurse",
+  "129.5": "Nothdurft — necessity, what is needed",
+  "129.6": "Psalms 31:13 and Pesaḥim 54b; see Rashi on Genesis 37:35",
+  "130.1": "dünkt — thinks, seems to himself",
+  "130.2": "wuschen ihr Zeug — washed their linen/things",
+  "130.3": "sprudelt über und über — bubbles all over",
+  "131.1": "schon zerkocht — already boiled to pieces",
+  "131.2": "Berakhot 5b; see R. Nissim, Mafteaḥ, ed. Goldenthal, and Yuḥasin, ed. Filipowski, p. 151a",
+  "131.3": "das Schwanken der Blätter = שיחת דקלין (was sich die Bäume erzählen) — the swaying of the leaves = 'the speech of palms' (what the trees tell one another, Sukkah 28a)",
+  "132.1": "Shabbat 30b",
+  "132.2": "davon — thereof, about it",
+  "133.1": "Asche — ashes",
+  "133.2": "2 Samuel 12:16–24",
+  "133.3": "anheimstellen — leave to, commit to",
+  "134.1": "Helmstedt",
+  "134.2": "Knechte und Mägde — servants and maids",
+  "134.3": "deine Dienstmagd bete — Your handmaid pray",
+  "134.4": "ostindisches Schiff — East Indiaman (ship; belongs to the first lines of Book 4 on p. 134)",
+  "134.5": "Bootsgesell — sailor, shipmate (belongs to the first lines of Book 4 on p. 134)"
+ },
+ "notes": {
+  "1": "הצועק על מה שעבר הרי זה תפילה שוא: Footnote 120.2 cites Berakhot 9:1; in standard editions of the Mishnah this passage is Berakhot 9:3.",
+  "2": "ליב בישערי: The surname reading and vocalisation are uncertain.",
+  "3": "גניטיר: Meaning uncertain; in older German/Yiddish geniet means 'experienced, practised', though the clause immediately adds 'and understood nothing of business'."
+ },
+ "raw_answer": ""
+}

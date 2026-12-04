@@ -1,0 +1,84 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 96,
+ "width": 2000,
+ "seconds": 17.9,
+ "cost": 0.024332,
+ "usage": {
+  "prompt_tokens": 2648,
+  "completion_tokens": 687,
+  "total_tokens": 3335,
+  "cost": 0.024332,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024332,
+   "upstream_inference_prompt_cost": 0.010592,
+   "upstream_inference_completions_cost": 0.01374
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 8,
+   "ocr": "אונ' דיא אויף גיטראגיני הויכהייט?) אן נעמין מוזין פאר האפטי",
+   "fixed": "אונ' דיא אויף גיטראגיני הויכהייט2) אן נעמין מוזין פאר האפטי",
+   "conf": "high",
+   "why": "הויכהייט?) -> הויכהייט2)"
+  },
+  {
+   "line": 12,
+   "ocr": "ביפאר אב ווייל ער ארביטיג\") ווער איר אים נרינגשטן קיין",
+   "fixed": "ביפאר אב ווייל ער ארביטיג3) ווער איר אים נרינגשטן קיין",
+   "conf": "high",
+   "why": "ארביטיג\") -> ארביטיג3)"
+  },
+  {
+   "line": 16,
+   "ocr": "האט אים דיא קייזירין אירענא מיט גאר ביוועגליכי ווארטין",
+   "fixed": "האט אים דיא קייזירין אירענא מיט גאר ביווענליכי ווארטין",
+   "conf": "high",
+   "why": "ביוועגליכי -> ביווענליכי (printed with נ)"
+  },
+  {
+   "line": 18,
+   "ocr": "אלי מענשליכי קיניגרייך גיוואלט) האט אונ' זיא ניביט וועם",
+   "fixed": "אלי מענשליכי קיניגרייך גיוואלט4) האט אונ' זיא ניביט וועם",
+   "conf": "high",
+   "why": "גיוואלט) -> גיוואלט4)"
+  },
+  {
+   "line": 25,
+   "ocr": "צייט זיין נאמין דעש ווענין לויבן אונ' אליש איין רעכטשאפני",
+   "fixed": "צייט זיין נאמין דעש וועגין לויבן אונ' אליש איין רעכטשאפני",
+   "conf": "high",
+   "why": "ווענין -> וועגין"
+  },
+  {
+   "line": 26,
+   "ocr": "מיטרון'), מיט דען נידולדיגין איוב זאגין דער הער האט עש",
+   "fixed": "מיטרון5), מיט דען גידולדיגין איוב זאגין דער הער האט עש",
+   "conf": "high",
+   "why": "מיטרון') -> מיטרון5), נידולדיגין -> גידולדיגין"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) überheben",
+  "2) Hoheit",
+  "3) vor Allem, weil er erbötig",
+  "4) gewaltet",
+  "5) Matrone."
+ ],
+ "raw_answer": ""
+}

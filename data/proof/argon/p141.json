@@ -1,0 +1,68 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 141,
+ "width": 2000,
+ "seconds": 13.5,
+ "cost": 0.0191,
+ "usage": {
+  "prompt_tokens": 2665,
+  "completion_tokens": 422,
+  "total_tokens": 3087,
+  "cost": 0.0191,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0191,
+   "upstream_inference_prompt_cost": 0.01066,
+   "upstream_inference_completions_cost": 0.00844
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 7,
+   "ocr": "זונות זיין גיוועזין, זא זאגיט ער רבשיע איך בין גאר איין",
+   "fixed": "זונות זיין גיוועזין, זא זאגיט ער רבש\"ע איך בין גאר איין",
+   "conf": "high",
+   "why": "רבש\"ע not רבשיע"
+  },
+  {
+   "line": 19,
+   "ocr": "ולא שמע אליה לשכב אצלה להיות עמה) דאז איז צו פאר",
+   "fixed": "ולא שמע אליה לשכב אצלה להיות עמה2) דאז איז צו פאר",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 20,
+   "ocr": "שטין ער האט גיט וואלין בייא איר ליגן אויף דעד וועלט",
+   "fixed": "שטין ער האט ניט וואלין בייא איר ליגן אויף דער וועלט",
+   "conf": "high",
+   "why": "ניט not גיט; דער not דעד"
+  },
+  {
+   "line": 27,
+   "ocr": "חזיל בספרי מוסר הכל, דאר נאך ווערין גיבראכט דיא דיקי-",
+   "fixed": "חז\"ל בספרי מוסר הכל, דאר נאך ווערין גיבראכט דיא דיקי",
+   "conf": "high",
+   "why": "חז\"ל not חזיל; no hyphen after דיקי"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Kamm",
+  "2) 1. Mos. 39 10",
+  "3) fette."
+ ],
+ "raw_answer": ""
+}

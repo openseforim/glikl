@@ -1,0 +1,90 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 155,
+ "width": 2000,
+ "seconds": 22.5,
+ "cost": 0.026748,
+ "usage": {
+  "prompt_tokens": 2652,
+  "completion_tokens": 807,
+  "total_tokens": 3459,
+  "cost": 0.026748,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026748,
+   "upstream_inference_prompt_cost": 0.010608,
+   "upstream_inference_completions_cost": 0.01614
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "אונ' גיוויבילט פון ריקותו) איזט אונש ווידר ניט וואול גיוועזין",
+   "fixed": "אונ' גיוויבילט פון ריקות1) איזט אונש ווידר ניט וואול גיוועזין",
+   "conf": "high",
+   "why": "ריקותו) -> ריקות1)"
+  },
+  {
+   "line": 5,
+   "ocr": "ניזעהין דאז איין וואנין ביקומין אויף ב' פרסאות אויף איין",
+   "fixed": "גיזעהין דאז איין וואגין ביקומין אויף ב' פרסאות אויף איין",
+   "conf": "high",
+   "why": "ניזעהין -> גיזעהין, וואנין -> וואגין"
+  },
+  {
+   "line": 8,
+   "ocr": "גיקומין אונ' איבר נכט אך דארין ניבליבין אונ' פון דען דארף",
+   "fixed": "גיקומין אונ' איבר נכט אך דארין גיבליבין אונ' פון דען דארף",
+   "conf": "high",
+   "why": "ניבליבין -> גיבליבין"
+  },
+  {
+   "line": 11,
+   "ocr": "בייא דען פייאר אונ'] שמיקין) טובאק, זוא קומט מאן צו רידן",
+   "fixed": "בייא דען פייאר אונ'] שמיקין2) טובאק, זוא קומט מאן צו רידן",
+   "conf": "high",
+   "why": "שמיקין) -> שמיקין2)"
+  },
+  {
+   "line": 15,
+   "ocr": "אלזו איזט בעלי זצ\"ל זער פרויא ניוועזין דאש ער גיהערט",
+   "fixed": "אלזו איזט בעלי זצ\"ל זער פרויא גיוועזין דאש ער גיהערט",
+   "conf": "high",
+   "why": "ניוועזין -> גיוועזין"
+  },
+  {
+   "line": 18,
+   "ocr": "ריק קיין הון קרע[נ]קן פאר שווייגין דען וואש אנדירשט) אלזו",
+   "fixed": "ריק קיין הון קרע[נ]קן פאר שווייגין דען וואש אנדירשט4) אלזו",
+   "conf": "high",
+   "why": "אנדירשט) -> אנדירשט4)"
+  },
+  {
+   "line": 27,
+   "ocr": "י\"ט בייא זיין פאטיר אונ' מוטיר זיין זאל, נאך אל אוגזיר",
+   "fixed": "י\"ט בייא זיין פאטיר אונ' מוטיר זיין זאל, נאך אל אונזיר",
+   "conf": "high",
+   "why": "אוגזיר -> אונזיר"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) gekribbelt und gewibbelt = gewimmelt von Militär",
+  "2) schmecken, schmauchen",
+  "3) Lüneburger Herzöge",
+  "4) es darf kein Soldat ein Huhn kränken, geschweige etwas Anderes."
+ ],
+ "raw_answer": ""
+}

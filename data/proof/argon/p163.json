@@ -1,0 +1,63 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 163,
+ "width": 2000,
+ "seconds": 9.5,
+ "cost": 0.018004,
+ "usage": {
+  "prompt_tokens": 2641,
+  "completion_tokens": 372,
+  "total_tokens": 3013,
+  "cost": 0.018004,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018004,
+   "upstream_inference_prompt_cost": 0.010564,
+   "upstream_inference_completions_cost": 0.00744
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 18,
+   "ocr": "האב גיפעלט דאז איך דיר דאז דייניני פאר שטאכין) האבי,",
+   "fixed": "האב גיפעלט דאז איך דיר דאז דייניגי פאר שטאכין4) האבי,",
+   "conf": "high",
+   "why": "דייניני -> דייניגי (נ->ג), missing footnote number 4"
+  },
+  {
+   "line": 19,
+   "ocr": "זודג ניט איך וויל דיר ח\"כ מידי געבין זאל קיין שנה וחצי",
+   "fixed": "זורג ניט איך וויל דיר ח\"כ מידי געבין זאל קיין שנה וחצי",
+   "conf": "high",
+   "why": "זודג -> זורג (ד->ר)"
+  },
+  {
+   "line": 27,
+   "ocr": "האט וואול צו ביצאלין ער ווער נור פאר שטאכין) אונ' ווען",
+   "fixed": "האט וואול צו ביצאלין ער ווער נור פאר שטאכין5) אונ' ווען",
+   "conf": "high",
+   "why": "missing footnote number 5"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Historie",
+  "2) besonders",
+  "3) wehe",
+  "4) verstochen = verbraucht",
+  "5) in Stockung."
+ ],
+ "raw_answer": ""
+}

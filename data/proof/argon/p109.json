@@ -1,0 +1,113 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 109,
+ "width": 2000,
+ "seconds": 19.2,
+ "cost": 0.031488,
+ "usage": {
+  "prompt_tokens": 2622,
+  "completion_tokens": 1050,
+  "total_tokens": 3672,
+  "cost": 0.031488,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.031488,
+   "upstream_inference_prompt_cost": 0.010488,
+   "upstream_inference_completions_cost": 0.021
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "אים אמת האט מיר דאו רייק ניש ואול אן נישאנדין דען",
+   "fixed": "אים אמת האט מיר דאז רייזין ניט וואול אן גישטאנדין דען",
+   "conf": "high",
+   "why": "דאז, רייזין, ניט, וואול, גישטאנדין"
+  },
+  {
+   "line": 3,
+   "ocr": "איזט קראנק גיוועזין אונ' שונט פאר דעם איזט בעלי זציל",
+   "fixed": "איזט קראנק גיוועזין אונ' שונט פאר דעם איזט בעלי זצ\"ל",
+   "conf": "high",
+   "why": "זצ\"ל not זציל"
+  },
+  {
+   "line": 4,
+   "ocr": "מיטין אין דער מעם אהיים קומין אונ' איך האבי קיין אות",
+   "fixed": "מיטין אין דער מעס אהיים קומין אונ' איך האבי קיין אות",
+   "conf": "high",
+   "why": "מעס (ס not ם)"
+  },
+  {
+   "line": 5,
+   "ocr": "דאר פון גיוואושט, זיך) אויף מיין טיר הרויז קומט בעלי זצ\"ל",
+   "fixed": "דאר פון גיוואושט, זיך1) אויף מיין טיר הרויז קומט בעלי זצ\"ל",
+   "conf": "high",
+   "why": "footnote 1) on זיך"
+  },
+  {
+   "line": 9,
+   "ocr": "לייפציגר מעם גיוועזין דהיינו איזט שנה חדשה יריד גיוועזין,",
+   "fixed": "לייפציגר מעס גיוועזין דהיינו איזט שנה חדשה יריד גיוועזין,",
+   "conf": "high",
+   "why": "מעס (ס not ם)"
+  },
+  {
+   "line": 11,
+   "ocr": "דאז זיא האבין זזלין לכאן קומין, אביר זענין ניט באותו יום",
+   "fixed": "דאז זיא האבין זולין לכאן קומין, אביר זענין ניט באותו יום",
+   "conf": "high",
+   "why": "זולין (ו not ז)"
+  },
+  {
+   "line": 15,
+   "ocr": "בעשיר עש2) ביזי צייטונג גיהאט דען ב' ווענין מיט יהודי'",
+   "fixed": "בעשיר עש2) ביזי צייטונג גיהאט דען ב' וועגין מיט יהודי'",
+   "conf": "high",
+   "why": "וועגין (ג not נ)"
+  },
+  {
+   "line": 18,
+   "ocr": "גאנגין איזט אונ' דאז אייז דען פראמין⟦) צור בראכין, נון מיין",
+   "fixed": "גאנגין איזט אונ' דאז אייז דען פראמין4) צור בראכין, נון מיין",
+   "conf": "high",
+   "why": "footnote 4) on פראמין"
+  },
+  {
+   "line": 21,
+   "ocr": "קומט גרין משה וועלכין איך שונט גידאכט') אין דער שטוב",
+   "fixed": "קומט גרין משה וועלכין איך שונט גידאכט5) אין דער שטוב",
+   "conf": "high",
+   "why": "footnote 5) on גידאכט"
+  },
+  {
+   "line": 23,
+   "ocr": "מער איזט'), איך פאר ציל עש אים אונ' זאג ביט דיך למען",
+   "fixed": "מער איזט6), איך פאר ציל עש אים אונ' זאג ביט דיך למען",
+   "conf": "high",
+   "why": "footnote 6) on איזט"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) sehe",
+  "2) Gott bessere es",
+  "3) Zollenspiker, elbaufwärts von Hamburg in den sog. Vierländern",
+  "4) Prahm, ein flaches Flussfahrzeug",
+  "5) erwähnt s. oben S. 98",
+  "6) was der Mähr' ist = was vorgeht."
+ ],
+ "raw_answer": ""
+}

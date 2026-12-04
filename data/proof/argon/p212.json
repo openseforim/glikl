@@ -1,0 +1,84 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 212,
+ "width": 2000,
+ "seconds": 13.7,
+ "cost": 0.024052,
+ "usage": {
+  "prompt_tokens": 2543,
+  "completion_tokens": 694,
+  "total_tokens": 3237,
+  "cost": 0.024052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024052,
+   "upstream_inference_prompt_cost": 0.010172,
+   "upstream_inference_completions_cost": 0.01388
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "בביתו אונ' איזט איין שארפיר מאן דער ווערט בוודאי וואול",
+   "fixed": "בביתו אונ' איזט איין שארפיר מאן, דער ווערט בוודאי וואול",
+   "conf": "high",
+   "why": "comma after מאן"
+  },
+  {
+   "line": 11,
+   "ocr": "בנימין) אונ' אלי לייט תוך ברלין האב אין גינומין קאן איך",
+   "fixed": "בנימין2) אונ' אלי לייט תוך ברלין האב אין גינומין קאן איך",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 12,
+   "ocr": "ניט ארשרייבין, ובפרט מן הקצין ר' יודא\") ואשתו הגם דאז",
+   "fixed": "ניט ארשרייבין, ובפרט מן הקצין ר' יודא3) ואשתו הגם דאז",
+   "conf": "high",
+   "why": "footnote number 3 instead of quote mark"
+  },
+  {
+   "line": 13,
+   "ocr": "ר' יודא מיט אלי ווינירש איזט און אייניש גיוועזין) דאך האט",
+   "fixed": "ר' יודא מיט אלי ווינירש איזט און אייניש גיוועזין4) דאך האט",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 14,
+   "ocr": "ער מיר גישענקט שבת פון אלי חשובי קומפעקטוירין') דיא",
+   "fixed": "ער מיר גישענקט שבת פון אלי חשובי קומפעקטוירין5) דיא",
+   "conf": "high",
+   "why": "footnote number 5 instead of apostrophe"
+  },
+  {
+   "line": 21,
+   "ocr": "ר' הירש נירעט אונ' גיבעטין זולט דאך וואול נאך בני זעהן",
+   "fixed": "ר' הירש גירעט אונ' גיבעטין זולט דאך וואול נאך בני זעהן",
+   "conf": "high",
+   "why": "גירעט not נירעט (ג/נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Vgl. über Hirschel Ries Kaufmann, die letzte Vertreibung 212",
+  "2) Benjamin Mirels war als Bruder Pessel Neumarks, der Mutter des Hirschel Ries, dessen Onkel s. ib. 211 und 213",
+  "3) Jost Liebmann",
+  "4) s. Kaufmann a. a. O. 217 n. 1",
+  "5) Confituren."
+ ],
+ "raw_answer": ""
+}

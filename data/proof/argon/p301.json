@@ -1,0 +1,53 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 301,
+ "width": 2000,
+ "seconds": 7.1,
+ "cost": 0.014852,
+ "usage": {
+  "prompt_tokens": 2623,
+  "completion_tokens": 218,
+  "total_tokens": 2841,
+  "cost": 0.014852,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014852,
+   "upstream_inference_prompt_cost": 0.010492,
+   "upstream_inference_completions_cost": 0.00436
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "אך התני משה עצמו קודם איך בין לכאן קומין איזהו",
+   "fixed": "אך חתני משה עצמו קודם איך בין לכאן קומין איזהו",
+   "conf": "high",
+   "why": "חתני not התני (ח/ה)"
+  },
+  {
+   "line": 13,
+   "ocr": "ער זולכיש ליבירשט) בייא בעלי אליש בייא אביו גיהאט האט",
+   "fixed": "ער זולכיש ליבירשט1) בייא בעלי אליש בייא אביו גיהאט האט",
+   "conf": "high",
+   "why": "missing footnote number 1 before )"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) lieberst = lieber",
+  "2) bedeutet."
+ ],
+ "raw_answer": ""
+}

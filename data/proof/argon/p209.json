@@ -1,0 +1,52 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 209,
+ "width": 2000,
+ "seconds": 19.9,
+ "cost": 0.015068,
+ "usage": {
+  "prompt_tokens": 2652,
+  "completion_tokens": 223,
+  "total_tokens": 2875,
+  "cost": 0.015068,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015068,
+   "upstream_inference_prompt_cost": 0.010608,
+   "upstream_inference_completions_cost": 0.00446
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "מענשין פון איינין ווענין ארשלאגין זוא זאגט דער קיניג ווען",
+   "fixed": "מענשין פון איינין וועגין ארשלאגין זוא זאגט דער קיניג ווען",
+   "conf": "high",
+   "why": "וועגין not ווענין (ג not נ)"
+  },
+  {
+   "line": 24,
+   "ocr": "בילאנש גימאכט האב אונ' בין לגיסי ר' יוסף ננגין אונ'",
+   "fixed": "בילאנש גימאכט האב אונ' בין לגיסי ר' יוסף גנגין אונ'",
+   "conf": "high",
+   "why": "גנגין not ננגין (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = angesetzt."
+ ],
+ "raw_answer": ""
+}

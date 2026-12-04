@@ -1,0 +1,81 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 146,
+ "width": 2000,
+ "seconds": 19.0,
+ "cost": 0.023168,
+ "usage": {
+  "prompt_tokens": 2527,
+  "completion_tokens": 653,
+  "total_tokens": 3180,
+  "cost": 0.023168,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023168,
+   "upstream_inference_prompt_cost": 0.010108,
+   "upstream_inference_completions_cost": 0.01306
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "אונ' אין אלי מאנירין וואול מאבלירט) גיוועזין אליש וויא איין",
+   "fixed": "אונ' אין אלי מאנירין וואול מאבלירט1) גיוועזין אליש וויא איין",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 12,
+   "ocr": "מוריש) ושארי שרים ונכבדים אלי האבין בישטעלט גיהאט",
+   "fixed": "מוריש4) ושארי שרים ונכבדים אלי האבין בישטעלט גיהאט",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 16,
+   "ocr": "אויף איין חשובי קאליטציאן) פון אליר הנט קומפעקטורין7) אונ'",
+   "fixed": "אויף איין חשובי קאליטציאן6) פון אליר הנט קומפעקטורין7) אונ'",
+   "conf": "high",
+   "why": "missing footnote number 6"
+  },
+  {
+   "line": 21,
+   "ocr": "צו טראקטירין אונ' וואול צו אקומעדירין(), אונ' אפי' ניט צייט",
+   "fixed": "צו טראקטירין אונ' וואול צו אקומעדירין8), אונ' אפי' ניט צייט",
+   "conf": "high",
+   "why": "footnote number 8 misread as ("
+  },
+  {
+   "line": 22,
+   "ocr": "גיהאט איינר דען אנדרין הנדוני' צו ליפרין אונ' צו צילין)",
+   "fixed": "גיהאט איינר דען אנדרין הנדוני' צו ליפרין אונ' צו צילין9)",
+   "conf": "high",
+   "why": "missing footnote number 9"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) In jeder Beziehung wohl möblirt",
+  "2) Friedrich III, Kurfürst von Brandenburg, geb. am 11. Juli 1657, seit 1701 König von Preussen",
+  "3) Karl Emil, Kurprinz, gest. in Strassburg am 7. Dezember 1674",
+  "4) Fürst Moritz von Nassau, seit dem 19. October 1647 Statthalter des Herzogthums Cleve",
+  "5) Copulation",
+  "6) Collation",
+  "7) Confituren",
+  "8) accomodiren",
+  "9) zählen."
+ ],
+ "raw_answer": ""
+}

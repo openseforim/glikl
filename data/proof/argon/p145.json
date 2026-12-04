@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 145,
+ "width": 2000,
+ "seconds": 17.8,
+ "cost": 0.021944,
+ "usage": {
+  "prompt_tokens": 2646,
+  "completion_tokens": 568,
+  "total_tokens": 3214,
+  "cost": 0.021944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021944,
+   "upstream_inference_prompt_cost": 0.010584,
+   "upstream_inference_completions_cost": 0.01136
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "מיט קינדרכיר ניהאט אביר וואז דער היכשטי בישליסט דאז",
+   "fixed": "מיט קינדרכיר גיהאט אביר וואז דער היכשטי בישליסט דאז",
+   "conf": "high",
+   "why": "ניהאט -> גיהאט (ג not נ)"
+  },
+  {
+   "line": 4,
+   "ocr": "גירופין דער פלוני זאל נעמין בת פלוניי) אלזו האט בעלי זצ\"ל",
+   "fixed": "גירופין דער פלוני זאל נעמין בת פלוני1) אלזו האט בעלי זצ\"ל",
+   "conf": "high",
+   "why": "פלוניי) -> פלוני1) (footnote number 1)"
+  },
+  {
+   "line": 12,
+   "ocr": "וועלכיר אב\"ד דק\"ק פרידבורג לעיע איזט אונ' אונזיר משרת",
+   "fixed": "וועלכיר אב\"ד דק\"ק פרידבורג לע\"ע איזט אונ' אונזיר משרת",
+   "conf": "high",
+   "why": "לעיע -> לע\"ע (quote mark, not י)"
+  },
+  {
+   "line": 14,
+   "ocr": "גרושי שוויד2) נאך דער חתנה למז\"ט גיצאנין אונ' מן אלטונה",
+   "fixed": "גרושי שוויד2) נאך דער חתנה למז\"ט גיצאגין אונ' מן אלטונה",
+   "conf": "high",
+   "why": "גיצאנין -> גיצאגין (ג not נ)"
+  },
+  {
+   "line": 23,
+   "ocr": "דאז מיר קודם החתנה זענין באמשטארדאס גיוועזין האט",
+   "fixed": "דאז מיר קודם החתנה זענין באמשטארדאם גיוועזין האט",
+   "conf": "high",
+   "why": "באמשטארדאס -> באמשטארדאם (final ם not ס)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Sota f. 2 a",
+  "2) Suite",
+  "3) Dukaten."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,94 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 171,
+ "width": 2000,
+ "seconds": 13.4,
+ "cost": 0.02704,
+ "usage": {
+  "prompt_tokens": 2665,
+  "completion_tokens": 819,
+  "total_tokens": 3484,
+  "cost": 0.02704,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02704,
+   "upstream_inference_prompt_cost": 0.01066,
+   "upstream_inference_completions_cost": 0.01638
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "ביועוקת באן האט מיציר ליבי פרוכי שמיר ניש אן גיעהין",
+   "fixed": "גיוועזין, מאן האט מייניר ליבי פרומי מוטיר ניט אן גיזעהין",
+   "conf": "high",
+   "why": "multiple words corrupted: גיוועזין, מאן, מייניר, פרומי, מוטיר, ניט, גיזעהין"
+  },
+  {
+   "line": 4,
+   "ocr": "אלש ווען אבי זציל נאך גילעביט העט אונ' איזט קייניר מן",
+   "fixed": "אלש ווען אבי זצ\"ל נאך גילעביט העט אונ' איזט קייניר מן",
+   "conf": "high",
+   "why": "זצ\"ל not זציל"
+  },
+  {
+   "line": 7,
+   "ocr": "גיצאנין אונ' קיין חצי שנה דאר נאך הולך בדרך כל אדם",
+   "fixed": "גיצאגין אונ' קיין חצי שנה דאר נאך הולך בדרך כל אדם",
+   "conf": "high",
+   "why": "גיצאגין (ג not נ)"
+  },
+  {
+   "line": 9,
+   "ocr": "נאך איזט ניסי ר' שמואל בון עם אחותי לבון גיצאגין צו",
+   "fixed": "נאך איזט גיסי ר' שמואל בון עם אחותי לבון גיצאגין צו",
+   "conf": "high",
+   "why": "גיסי (ג not נ)"
+  },
+  {
+   "line": 13,
+   "ocr": "מלחמה עם מלך צרפות יר\"ה קיסר יר\"ה והאלאנד ניוועזין",
+   "fixed": "מלחמה עם מלך צרפות יר\"ה קיסר יר\"ה והאלאנד גיוועזין",
+   "conf": "high",
+   "why": "גיוועזין (ג not נ)"
+  },
+  {
+   "line": 14,
+   "ocr": "זענין צרפתים פאר בון גיקומין אונ' בון אין גינומין) אונ' זיין",
+   "fixed": "זענין צרפתים פאר בון גיקומין אונ' בון אין גינומין1) אונ' זיין",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 17,
+   "ocr": "אונ' האט זיך ניט לענניר לשם קענין אויף האלטין אלזו ער",
+   "fixed": "אונ' האט זיך ניט לענגיר לשם קענין אויף האלטין אלזו ער",
+   "conf": "high",
+   "why": "לענגיר (ג not נ)"
+  },
+  {
+   "line": 22,
+   "ocr": "אים אונ' כיי אויז אל אירן צדות העלפין אונ' זייני קינדר",
+   "fixed": "אים אונ' כ\"י אויז אל אירן צרות העלפין אונ' זייני קינדר",
+   "conf": "high",
+   "why": "כ\"י not כיי, צרות (ר not ד)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) 1689 im dritten Raubkrieg."
+ ],
+ "raw_answer": ""
+}

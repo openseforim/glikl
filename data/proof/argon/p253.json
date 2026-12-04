@@ -1,0 +1,76 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 253,
+ "width": 2000,
+ "seconds": 12.8,
+ "cost": 0.022816,
+ "usage": {
+  "prompt_tokens": 2629,
+  "completion_tokens": 615,
+  "total_tokens": 3244,
+  "cost": 0.022816,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022816,
+   "upstream_inference_prompt_cost": 0.010516,
+   "upstream_inference_completions_cost": 0.0123
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "נעבין, אלזו אינין צור תשובה געבין איך האב בני הבחור",
+   "fixed": "געבין, אלזו אינין צור תשובה געבין איך האב בני הבחור",
+   "conf": "high",
+   "why": "נעבין -> געבין (ג not נ)"
+  },
+  {
+   "line": 15,
+   "ocr": "גיזעהין ער האט בני ג\"כ גיזעהין אונ' זענין אך גאר נאהנט)",
+   "fixed": "גיזעהין ער האט בני ג\"כ גיזעהין אונ' זענין אך גאר נאהנט2)",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 19,
+   "ocr": "נישעהן איזט, דיא פרינציפאלשטי בעלי בתים עם נשותיהם",
+   "fixed": "גישעהן איזט, דיא פרינציפאלשטי בעלי בתים עם נשותיהם",
+   "conf": "high",
+   "why": "נישעהן -> גישעהן (ג not נ)"
+  },
+  {
+   "line": 20,
+   "ocr": "זענין אין אונזיר ווערטץ הויזי) גיקומן אונ' אונש מיט גיוואלט",
+   "fixed": "זענין אין אונזיר ווערטץ הויז4) גיקומן אונ' אונש מיט גיוואלט",
+   "conf": "high",
+   "why": "הויזי) -> הויז4) (footnote number 4, not י)"
+  },
+  {
+   "line": 22,
+   "ocr": "מן בנו של ש\"ב מרדכי כהן ניט פאר זאנין קענין אונ'",
+   "fixed": "מן בנו של ש\"ב מרדכי כהן ניט פאר זאגין קענין אונ'",
+   "conf": "high",
+   "why": "זאנין -> זאגין (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Söhne",
+  "2) nahe",
+  "3) eins werden",
+  "4) Wirthshaus."
+ ],
+ "raw_answer": ""
+}

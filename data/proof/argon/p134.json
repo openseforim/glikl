@@ -1,0 +1,84 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 134,
+ "width": 2000,
+ "seconds": 25.3,
+ "cost": 0.023552,
+ "usage": {
+  "prompt_tokens": 2573,
+  "completion_tokens": 663,
+  "total_tokens": 3236,
+  "cost": 0.023552,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023552,
+   "upstream_inference_prompt_cost": 0.010292,
+   "upstream_inference_completions_cost": 0.01326
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "גאר דאר נידר גילענין זיין דאר אונש דאך דער גרוישי גאט",
+   "fixed": "גאר דאר נידר גילעגין זיין דאר אונש דאך דער גרוישי גאט",
+   "conf": "high",
+   "why": "גילענין -> גילעגין (נ/ג)"
+  },
+  {
+   "line": 2,
+   "ocr": "אלי צייט אלזו נינעדיגליך אונ' בארימהערצליך ווידר גיהאלפין",
+   "fixed": "אלי צייט אלזו גינעדיגליך אונ' בארימהערצליך ווידר גיהאלפין",
+   "conf": "high",
+   "why": "נינעדיגליך -> גינעדיגליך (נ/ג)"
+  },
+  {
+   "line": 3,
+   "ocr": "מיט ר' משה העלימשטאט) וועלכיש איך אין מיין פירדין בויך",
+   "fixed": "מיט ר' משה העלימשטאט1) וועלכיש איך אין מיין פירדין בויך",
+   "conf": "high",
+   "why": "missing footnote number 1)"
+  },
+  {
+   "line": 4,
+   "ocr": "וויל אן פאנגין אונ' אלזו מיין דריט בויך היר מיט בישליסין",
+   "fixed": "וויל אן פאנגין אונ' אלזו מיין דריט בויך היר מיט בישליסין",
+   "conf": "high",
+   "why": "check: same, omit"
+  },
+  {
+   "line": 21,
+   "ocr": "דער זעלבי צייט איזט איין אושטיניש שיף) וואור אויף גאר",
+   "fixed": "דער זעלבי צייט איזט איין אושטיניש שיף4) וואור אויף גאר",
+   "conf": "high",
+   "why": "missing footnote number 4)"
+  },
+  {
+   "line": 24,
+   "ocr": "בויטש גיזעלי) האט דימאנטין גיהאט אלזו זענין ב\"י לגליק",
+   "fixed": "בויטש גיזעל5) האט דימאנטין גיהאט אלזו זענין ב\"י לגליק",
+   "conf": "high",
+   "why": "גיזעלי) -> גיזעל5)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Helmstädt",
+  "2) Knechte und Mägde",
+  "3) deine Dienstmagd bete",
+  "4) ostindisches Schiff",
+  "5) Bootsgesell."
+ ],
+ "raw_answer": ""
+}

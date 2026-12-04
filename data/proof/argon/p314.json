@@ -1,0 +1,86 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 314,
+ "width": 2000,
+ "seconds": 31.0,
+ "cost": 0.026784,
+ "usage": {
+  "prompt_tokens": 2396,
+  "completion_tokens": 860,
+  "total_tokens": 3256,
+  "cost": 0.026784,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026784,
+   "upstream_inference_prompt_cost": 0.009584,
+   "upstream_inference_completions_cost": 0.0172
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "זיך אנגשירט) אצל הדוכס לוטרינג2) וועלכיר באותו פעם זיין",
+   "fixed": "זיך אנגשירט1) אצל הדוכס לוטרינג2) וועלכיר באותו פעם זיין",
+   "conf": "high",
+   "why": "missing footnote number 1 after אנגשירט"
+  },
+  {
+   "line": 5,
+   "ocr": "זייני אליערטין) וועלכיש ניט ניטיק בשמם צו נענין כי ידועה",
+   "fixed": "זייני אליערטין4) וועלכיש ניט ניטיק בשמם צו נענין כי ידועה",
+   "conf": "high",
+   "why": "missing footnote number 4 after אליערטין"
+  },
+  {
+   "line": 6,
+   "ocr": "לכל ווער זיא גיוועזין זיין, לעת הזאת האט אב\"ד מהוד\"ר",
+   "fixed": "לכל ווער זיא גיוועזין זיין, לעת הזאת האט אב\"ד מהור\"ר",
+   "conf": "high",
+   "why": "מהור\"ר not מהוד\"ר (ר not ד)"
+  },
+  {
+   "line": 7,
+   "ocr": "שמואל אן גינומין המטבע מן הדוכס יר\"ה הנ\"ל ויעלכיש",
+   "fixed": "שמואל אן גינומין המטבע מן הדוכס יר\"ה הנ\"ל וועלכיש",
+   "conf": "high",
+   "why": "וועלכיש not ויעלכיש (ו not י)"
+  },
+  {
+   "line": 16,
+   "ocr": "ואדם') אביר מ\"ש הג\"ל דען קראם אך ניט לבד קענין פירין",
+   "fixed": "ואדם5) אביר מ\"ש הנ\"ל דען קראם אך ניט לבד קענין פירין",
+   "conf": "high",
+   "why": "footnote 5) not '); הנ\"ל not הג\"ל (נ not ג)"
+  },
+  {
+   "line": 18,
+   "ocr": "שוועגירש וועלכי כאן מיץ גיוואונט בשמם ר' ישי ווילשטאט')",
+   "fixed": "שוועגירש וועלכי כאן מיץ גיוואונט בשמם ר' ישי ווילשטאט6)",
+   "conf": "high",
+   "why": "footnote 6) not ')"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) engagirt",
+  "2) Leopold Joseph, Herzog von Lothringen, Vater Franz Stephans, des Gatten Maria Theresia's, und Karls von Lothringen",
+  "3) Luneville",
+  "4) Alliirten",
+  "5) Prov. 3, 4",
+  "6) Vgl. meine Mittheilung aus dem Gemeindebuche von Metz אוצר הספרות III: דברי הימים p. 6, wo ר' ישי ו\"ש der hier genannte Isac Willstadt ist",
+  "7) der durch seinen Process gegen die Gemeinde und das Rabbinat Metz bekannte Jakob Schwabe, s. Cahen REJ. 8, 262—66. Zu dem Kriegs-anlehen von 1711 zahlt er nach dem Gemeindebuche von Metz (s. REJ. 19, 115) 650 L., d. i. 1/154 seines auf 100,000 L. geschätzten Vermögens."
+ ],
+ "raw_answer": ""
+}

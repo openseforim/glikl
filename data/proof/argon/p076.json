@@ -1,0 +1,88 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 76,
+ "width": 2000,
+ "seconds": 26.7,
+ "cost": 0.02506,
+ "usage": {
+  "prompt_tokens": 2650,
+  "completion_tokens": 723,
+  "total_tokens": 3373,
+  "cost": 0.02506,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02506,
+   "upstream_inference_prompt_cost": 0.0106,
+   "upstream_inference_completions_cost": 0.01446
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "איך וויל ציאין אין טייטש לנד אונ' וויל יין קאפין, זוא זאנט",
+   "fixed": "איך וויל ציאין אין טייטש לנד אונ' וויל יין קאפין, זוא זאגט",
+   "conf": "high",
+   "why": "זאנט -> זאגט"
+  },
+  {
+   "line": 13,
+   "ocr": "שוועהר) אן אים גשיקט אום מיט אים צו רידן פון דער",
+   "fixed": "שוועהר1) אן אים גשיקט אום מיט אים צו רידן פון דער",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 16,
+   "ocr": "מענש דאר פון האט ברענגין קעגין אונ' עז שייגט דאז דער",
+   "fixed": "מענש דאר פון האט ברענגין קענין אונ' עז שיינט דאז דער",
+   "conf": "high",
+   "why": "קעגין -> קענין, שייגט -> שיינט"
+  },
+  {
+   "line": 17,
+   "ocr": "גוטי מענש אנדרי האט מוזין אויז ריימן) דען ווען אים גאט",
+   "fixed": "גוטי מענש אנדרי האט מוזין אויז ריימן2) דען ווען אים גאט",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 18,
+   "ocr": "זיין לעבין גילאזין העט זוא וועהר אפשר יר' יוד' אונ' יששכר",
+   "fixed": "זיין לעבין גילאזין העט זוא וועהר אפשר ר' יוד' אונ' יששכר",
+   "conf": "high",
+   "why": "יר' -> ר'"
+  },
+  {
+   "line": 23,
+   "ocr": "גיצאגין אוג' לערך ת\"ר ר\"ט מיט גינומין וויא ער תוך הנוביר",
+   "fixed": "גיצאגין אונ' לערך ת\"ר ר\"ט מיט גינומין וויא ער תוך הנוביר",
+   "conf": "high",
+   "why": "אוג' -> אונ'"
+  },
+  {
+   "line": 27,
+   "ocr": "הין וועק ציאין האט ער אויף הילדסום צו גימוזט אונ' הייד",
+   "fixed": "הין וועק ציאין האט ער אויף הילדסום צו גימוזט אונ' הי\"ד",
+   "conf": "high",
+   "why": "הייד -> הי\"ד"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) seinen zukünftigen Schwiegervater",
+  "2) Raum machen."
+ ],
+ "raw_answer": ""
+}

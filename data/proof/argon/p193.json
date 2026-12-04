@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 193,
+ "width": 2000,
+ "seconds": 23.0,
+ "cost": 0.018744,
+ "usage": {
+  "prompt_tokens": 2611,
+  "completion_tokens": 415,
+  "total_tokens": 3026,
+  "cost": 0.018744,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018744,
+   "upstream_inference_prompt_cost": 0.010444,
+   "upstream_inference_completions_cost": 0.0083
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "גיווארין עם בת של פ\"ו הקצין ר' משה ברינ1) בעלי זצ\"ל",
+   "fixed": "גיווארין עם בת של פ\"ו הקצין ר' משה בר\"נ1) בעלי זצ\"ל",
+   "conf": "high",
+   "why": "ברינ1) -> בר\"נ1)"
+  },
+  {
+   "line": 6,
+   "ocr": "ריט גיקאשט מיר האבין אינין ב' שני' קאשט געבין אונ'",
+   "fixed": "ר\"ט גיקאשט מיר האבין אינין ב' שני' קאשט געבין אונ'",
+   "conf": "high",
+   "why": "ריט -> ר\"ט"
+  },
+  {
+   "line": 20,
+   "ocr": "זצ\"ל קרענקליך גיוועזין אונ' ווען מיר וואש גישאט) האט,",
+   "fixed": "זצ\"ל קרענקליך גיוועזין אונ' ווען מיר וואש גישאט2) האט,",
+   "conf": "high",
+   "why": "missing footnote number 2 in גישאט2)"
+  },
+  {
+   "line": 25,
+   "ocr": "פרומיקייט איזט גיוועזין דאז אין הש'\"י האט פריאיר פון דער וועלט",
+   "fixed": "פרומיקייט איזט גיוועזין דאז אין הש\"י האט פריאיר פון דער וועלט",
+   "conf": "high",
+   "why": "הש'\"י -> הש\"י"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Mose b. Nathan s. oben p. 177",
+  "2) gefehlt."
+ ],
+ "raw_answer": ""
+}

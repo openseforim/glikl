@@ -1,0 +1,76 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 84,
+ "width": 2000,
+ "seconds": 11.3,
+ "cost": 0.021972,
+ "usage": {
+  "prompt_tokens": 2653,
+  "completion_tokens": 568,
+  "total_tokens": 3221,
+  "cost": 0.021972,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021972,
+   "upstream_inference_prompt_cost": 0.010612,
+   "upstream_inference_completions_cost": 0.01136
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "דיזילפירט אום נאך האמיל צו ציאין מיט אונזיר קינדרכיר",
+   "fixed": "ריזילפירט אום נאך האמיל צו ציאין מיט אונזיר קינדרכיר",
+   "conf": "high",
+   "why": "ריזילפירט not דיזילפירט (ר not ד)"
+  },
+  {
+   "line": 3,
+   "ocr": "מיר תכף אס(ור) (רו] חג מן יום כיפור מהמבורג הין וועק גיצאגין",
+   "fixed": "מיר תכף אס(ור)[רו] חג מן יום כיפור מהמבורג הין וועק גיצאגין",
+   "conf": "high",
+   "why": "אס(ור)[רו] with square bracket and no space"
+  },
+  {
+   "line": 7,
+   "ocr": "ניט וואלין ציאין לאזין ווייל עש זוא נאהנט1) אן ייט איזט",
+   "fixed": "ניט וואלין ציאין לאזין ווייל עש זוא נאהנט1) אן י\"ט איזט",
+   "conf": "high",
+   "why": "י\"ט not ייט"
+  },
+  {
+   "line": 15,
+   "ocr": "וואלין אן טון) איך מוז שרייבן איין קליינין אן שטוים וועלכיש",
+   "fixed": "וואלין אן טון3) איך מוז שרייבן איין קליינין אן שטוים וועלכיש",
+   "conf": "high",
+   "why": "missing footnote number 3"
+  },
+  {
+   "line": 19,
+   "ocr": "זאל איך עש לע\"ע זאגין מיר האבין נימוץ) על מי שנשען רק",
+   "fixed": "זאל איך עש לע\"ע זאגין מיר האבין נימוץ4) על מי שנשען רק",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) nahe",
+  "2) gepreit eingeladen s. Grünbaum a. a. O. 35, 111",
+  "3) ankleiden",
+  "4) Niemand."
+ ],
+ "raw_answer": ""
+}

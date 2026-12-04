@@ -1,0 +1,25 @@
+p. 327
+   6 [high] גאס twice (not נאס)
+     OCR:   נאס תוך היהודי' נאס גיקומין מיט לייטרין אונ' האקין דאז
+     Argon: גאס תוך היהודי' גאס גיקומין מיט לייטרין אונ' האקין דאז
+   8 [high] גיוואושט (ג not נ)
+     OCR:   אראפיר דען מאן ניט ניוואושט וויא עש אויבן אין דער
+     Argon: אראפיר דען מאן ניט גיוואושט וויא עש אויבן אין דער
+  21 [high] גיזעסין (ג not נ)
+     OCR:   מיין שטעט אין דער אונטירשטי שויל ניזעסין אונ' מיין תפילה
+     Argon: מיין שטעט אין דער אונטירשטי שויל גיזעסין אונ' מיין תפילה
+  24 [high] footnote text included in main OCR lines
+     OCR:   ,Ueber die Namen der Erdrückten s. N. Brüll (1
+     Argon: 
+  25 [high] footnote text included in main OCR lines
+     OCR:   Jahrbücher II, 161—65, Neubauer in REJ. 5, 148 und
+     Argon: 
+  26 [high] footnote text included in main OCR lines
+     OCR:   .Cahen ib. 8, 269 (nach ihrem Seelengedächtnisse in Metz)
+     Argon: 
+  27 [high] footnote text included in main OCR lines
+     OCR:   :Zwei besondere Schriften handeln von diesem Ereigniss
+     Argon: 
+  28 [high] footnote text included in main OCR lines
+     OCR:   איין נייא קלאג ליד אויף דעם מעשה הנדול והנורא ומהומת (1
+     Argon: 

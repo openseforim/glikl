@@ -1,0 +1,78 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 296,
+ "width": 2000,
+ "seconds": 17.3,
+ "cost": 0.022028,
+ "usage": {
+  "prompt_tokens": 2607,
+  "completion_tokens": 580,
+  "total_tokens": 3187,
+  "cost": 0.022028,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022028,
+   "upstream_inference_prompt_cost": 0.010428,
+   "upstream_inference_completions_cost": 0.0116
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "זה האט מיר בתי תי' איין זופף) גימאכט דאז איך עסין זולט",
+   "fixed": "זה האט מיר בתי תי' איין זופף2) גימאכט דאז איך עסין זולט",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 13,
+   "ocr": "קטאווית) גיזאגט איך זולטי מיך ניט טועה זיין דאז ער החתן",
+   "fixed": "קטאווית4) גיזאגט איך זולטי מיך ניט טועה זיין דאז ער החתן",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 14,
+   "ocr": "ווער וועלכיש מיט שטיל שווייגין פאר ענפירט) האבי, אלזו",
+   "fixed": "ווער וועלכיש מיט שטיל שווייגין פאר ענפירט5) האבי, אלזו",
+   "conf": "high",
+   "why": "missing footnote number 5"
+  },
+  {
+   "line": 16,
+   "ocr": "איך בין ניט שולין) גיוועזין בתי אסתר תי' איזט שולין גיוועזין",
+   "fixed": "איך בין ניט שולין6) גיוועזין בתי אסתר תי' איזט שולין גיוועזין",
+   "conf": "high",
+   "why": "missing footnote number 6"
+  },
+  {
+   "line": 23,
+   "ocr": "ווארטיג גיוועזין דעם איך דרום פראנין קענין, אלזו זאג איך",
+   "fixed": "ווארטיג גיוועזין דעם איך דרום פראגין קענין, אלזו זאג איך",
+   "conf": "high",
+   "why": "פראגין (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) die aufrichtige deutsche Art, im Gegensatz zu dem französischen Metz",
+  "2) Suppe",
+  "3) mit der erst = Anfangs",
+  "4) Scherz, Spott",
+  "5) beantwortet",
+  "6) Schulen = in der Synagoge."
+ ],
+ "raw_answer": ""
+}

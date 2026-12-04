@@ -1,0 +1,69 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 104,
+ "width": 2000,
+ "seconds": 12.1,
+ "cost": 0.020188,
+ "usage": {
+  "prompt_tokens": 2672,
+  "completion_tokens": 475,
+  "total_tokens": 3147,
+  "cost": 0.020188,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020188,
+   "upstream_inference_prompt_cost": 0.010688,
+   "upstream_inference_completions_cost": 0.0095
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 5,
+   "ocr": ", וועטיר פארט גיפאהרין, אביר זענין היפש כייא גוטיר צייט",
+   "fixed": "וועטיר פארט גיפאהרין, אביר זענין היפש בייא גוטיר צייט",
+   "conf": "high",
+   "why": "spurious leading comma; כייא -> בייא"
+  },
+  {
+   "line": 12,
+   "ocr": "טרוקנין פאדים?) אן זיך גיהאט, האב זיא איר קליידירכיר הין",
+   "fixed": "טרוקנין פאדים2) אן זיך גיהאט, האב זיא איר קליידירכיר הין",
+   "conf": "high",
+   "why": "footnote number 2) instead of ?)"
+  },
+  {
+   "line": 25,
+   "ocr": "אין דער שטויב, אלזו איזט גיוועוין דער שליח קומט שיכריר",
+   "fixed": "אין דער שטויב, אלזו איזט גיוועזין דער שליח קומט שיכריר",
+   "conf": "high",
+   "why": "גיוועוין -> גיוועזין"
+  },
+  {
+   "line": 27,
+   "ocr": "דען פאשטיליאן הער, אונ' וויל אים הרגין אונ' ראטצין) דאז",
+   "fixed": "דען פאשטיליאן הער, אונ' וויל אים הרגין אונ' ראטצין4) דאז",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Pferd",
+  "2) keinen trockenen Faden",
+  "3) in Ruhe gekriegt = gebracht",
+  "4) tödten und morden (רצח)."
+ ],
+ "raw_answer": ""
+}

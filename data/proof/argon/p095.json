@@ -1,0 +1,76 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 95,
+ "width": 2000,
+ "seconds": 13.5,
+ "cost": 0.022844,
+ "usage": {
+  "prompt_tokens": 2726,
+  "completion_tokens": 597,
+  "total_tokens": 3323,
+  "cost": 0.022844,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022844,
+   "upstream_inference_prompt_cost": 0.010904,
+   "upstream_inference_completions_cost": 0.01194
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "גינייגט גיוועזין, אונ' ניזאגט יואלט אינין אין עטליכי טאנ [גוטי]",
+   "fixed": "גינייגט גיוועזין, אונ' גיזאגט וואלט אינין אין עטליכי טאג [גוטי]",
+   "conf": "high",
+   "why": "ניזאגט->גיזאגט, יואלט->וואלט, טאנ->טאג"
+  },
+  {
+   "line": 2,
+   "ocr": "בישייר זאנין, דיא אפ ניזאנטין פון דען קייזיר זענין גאר",
+   "fixed": "בישייד זאגין, דיא אפ גיזאנטין פון דען קייזיר זענין גאר",
+   "conf": "high",
+   "why": "בישייר->בישייד, זאנין->זאגין, ניזאנטין->גיזאנטין"
+  },
+  {
+   "line": 7,
+   "ocr": "זיא אך פון דער גנטצי שטאט ווידרום אמפאננין ווערין, אלזו",
+   "fixed": "זיא אך פון דער גנטצי שטאט ווידרום אמפאנגין ווערין, אלזו",
+   "conf": "high",
+   "why": "אמפאננין->אמפאנגין"
+  },
+  {
+   "line": 17,
+   "ocr": "צו קונשטאנטינאפיל ניקי בורש2) נינאנט דער זיך זעלבירט",
+   "fixed": "צו קונשטאנטינאפיל ניקי בורש2) גינאנט דער זיך זעלבירט",
+   "conf": "high",
+   "why": "נינאנט->גינאנט"
+  },
+  {
+   "line": 23,
+   "ocr": "גוטי ווארט געבין אונ' זיך גאר ווייטליפטיק) אן גיפאנגין צו",
+   "fixed": "גוטי ווארט געבין אונ' זיך גאר ווייטליפטיק4) אן גיפאנגין צו",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Patricier",
+  "2) Nikephoros",
+  "3) persönlich",
+  "4) weitläufig."
+ ],
+ "raw_answer": ""
+}

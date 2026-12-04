@@ -1,0 +1,53 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 83,
+ "width": 2000,
+ "seconds": 20.7,
+ "cost": 0.015484,
+ "usage": {
+  "prompt_tokens": 2601,
+  "completion_tokens": 254,
+  "total_tokens": 2855,
+  "cost": 0.015484,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015484,
+   "upstream_inference_prompt_cost": 0.010404,
+   "upstream_inference_completions_cost": 0.00508
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "צו גיזאט דאז ווערשטו קינינליך אונ' גינעדיגליך האלטין",
+   "fixed": "צו גיזאט דאז ווערשטו קיניגליך אונ' גינעדיגליך האלטין",
+   "conf": "high",
+   "why": "קינינליך -> קיניגליך (ג not נ)"
+  },
+  {
+   "line": 8,
+   "ocr": "דער מאטעריא) בישליסין אונ' ווידר אן פאנגין וויא איך נון",
+   "fixed": "דער מאטעריא1) בישליסין אונ' ווידר אן פאנגין וויא איך נון",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) von der Materie = von diesem Gegenstande",
+  "2) mummeln [= munkeln], als wenn, behüte (= לא עליכם) die Pest בר מנן."
+ ],
+ "raw_answer": ""
+}

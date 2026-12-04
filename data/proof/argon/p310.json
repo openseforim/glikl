@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 310,
+ "width": 2000,
+ "seconds": 21.5,
+ "cost": 0.019128,
+ "usage": {
+  "prompt_tokens": 2632,
+  "completion_tokens": 430,
+  "total_tokens": 3062,
+  "cost": 0.019128,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019128,
+   "upstream_inference_prompt_cost": 0.010528,
+   "upstream_inference_completions_cost": 0.0086
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "איך טון אודיר פיל קלאגין אודיר זאנין, ניט לגג נאך זיין",
+   "fixed": "איך טון אודיר פיל קלאגין אודיר זאגין, ניט לנג נאך זיין",
+   "conf": "high",
+   "why": "זאגין (ג not נ), לנג (נ not ג)"
+  },
+  {
+   "line": 9,
+   "ocr": "ע\"ה האט ווידר איין אנדרין מאן גינומין אביר דען זעלבינין",
+   "fixed": "ע\"ה האט ווידר איין אנדרין מאן גינומין אביר דען זעלביגין",
+   "conf": "high",
+   "why": "זעלביגין (ג not נ)"
+  },
+  {
+   "line": 10,
+   "ocr": "ניט לנג ניהאט איזט אך גישטארבין, אלזו דאש גוטי יונגי",
+   "fixed": "ניט לנג גיהאט איזט אך גישטארבין, אלזו דאש גוטי יונגי",
+   "conf": "high",
+   "why": "גיהאט (ג not נ)"
+  },
+  {
+   "line": 23,
+   "ocr": "ואינם יהודי' אביר המקום ביה האט זאלכיש [ניט] האבין וואלין,",
+   "fixed": "ואינם יהודי' אביר המקום ב\"ה האט זאלכיש [ניט] האבין וואלין,",
+   "conf": "high",
+   "why": "ב\"ה (\" not י)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Job 9, 12; Koh. 8, 4",
+  "2) überseit gehen = ins Jenseits gehen."
+ ],
+ "raw_answer": ""
+}

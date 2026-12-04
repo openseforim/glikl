@@ -1,0 +1,89 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 263,
+ "width": 2000,
+ "seconds": 17.4,
+ "cost": 0.027232,
+ "usage": {
+  "prompt_tokens": 2613,
+  "completion_tokens": 839,
+  "total_tokens": 3452,
+  "cost": 0.027232,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.027232,
+   "upstream_inference_prompt_cost": 0.010452,
+   "upstream_inference_completions_cost": 0.01678
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "אונ' זיך משדך גיוועזין להקצין מחור\"ר יהוד' מבערלין1) אונ",
+   "fixed": "אונ' זיך משדך גיוועזין להקצין מהור\"ר יהוד' מבערלין1) אונ'",
+   "conf": "high",
+   "why": "מהור\"ר not מחור\"ר; apostrophe after final אונ'"
+  },
+  {
+   "line": 2,
+   "ocr": "נאר פיל בייא אלי אירי גישוויסטריג גיטאן וויא ידועה,",
+   "fixed": "גאר פיל בייא אלי אירי גישוויסטריג גיטאן וויא ידועה,",
+   "conf": "high",
+   "why": "גאר not נאר"
+  },
+  {
+   "line": 3,
+   "ocr": "זמפורסם איזט לכל בני אדם איך העט זולכיש גאר ניט",
+   "fixed": "ומפורסם איזט לכל בני אדם איך העט זולכיש גאר ניט",
+   "conf": "high",
+   "why": "ומפורסם not זמפורסם"
+  },
+  {
+   "line": 4,
+   "ocr": "בפנסקי גישריבן אך ורק ווייל מיך דוכט דאז זולכיש איין",
+   "fixed": "בפנקסי גישריבן אך ורק ווייל מיך דוכט דאז זולכיש איין",
+   "conf": "high",
+   "why": "בפנקסי not בפנסקי"
+  },
+  {
+   "line": 6,
+   "ocr": "זויא דאז מענשליכי גליק זוא פאר ענדירליך איזט אלזוא האבי",
+   "fixed": "וויא דאז מענשליכי גליק זוא פאר ענדירליך איזט אלזוא האבי",
+   "conf": "high",
+   "why": "וויא not זויא"
+  },
+  {
+   "line": 16,
+   "ocr": "ד' פייבש כהן זעליגמאן ואחותו גלוקכי האבין זיא קיין הפרש",
+   "fixed": "ר' פייבש כהן זעליגמאן ואחותו גלוקכי האבין זיא קיין הפרש",
+   "conf": "high",
+   "why": "ר' not ד'"
+  },
+  {
+   "line": 22,
+   "ocr": "זעליגמאן(3) צום חתן גימאכט האט עם בת של הקצין ר' הירץ",
+   "fixed": "זעליגמאן3) צום חתן גימאכט האט עם בת של הקצין ר' הירץ",
+   "conf": "high",
+   "why": "footnote call 3) not (3)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Jost Liebmann.",
+  "2) gearbeitet",
+  "3) Ueber Seligmann Berend, den Sohn Bär Cohens aus Hamburg, den Schwiegersohn Samson Wertheimers s. Kaufmann p. 98 f."
+ ],
+ "raw_answer": ""
+}

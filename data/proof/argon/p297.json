@@ -1,0 +1,86 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 297,
+ "width": 2000,
+ "seconds": 19.4,
+ "cost": 0.0265,
+ "usage": {
+  "prompt_tokens": 2620,
+  "completion_tokens": 801,
+  "total_tokens": 3421,
+  "cost": 0.0265,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0265,
+   "upstream_inference_prompt_cost": 0.01048,
+   "upstream_inference_completions_cost": 0.01602
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 7,
+   "ocr": "אונ' המשרתת אונ' האבין ב' גרושי איבר גילטי פלאטין) אין",
+   "fixed": "אונ' המשרתת אונ' האבין ב' גרושי איבר גילטי פלאטין2) אין",
+   "conf": "high",
+   "why": "פלאטין) -> פלאטין2) (missing footnote number 2)"
+  },
+  {
+   "line": 13,
+   "ocr": "איזט מיין שבת אופש) גיוועזין, דיזוש איזט גאר ראר גיוועזין",
+   "fixed": "איזט מיין שבת אופש4) גיוועזין, דיזוש איזט גאר ראר גיוועזין",
+   "conf": "high",
+   "why": "אופש) -> אופש4) (missing footnote number 4)"
+  },
+  {
+   "line": 15,
+   "ocr": "הסוף זוא זיין זאל אלש התחלה איזט אביר מיין גאט אוג'",
+   "fixed": "הסוף זוא זיין זאל אלש התחלה איזט אביר מיין גאט אונ'",
+   "conf": "high",
+   "why": "אוג' -> אונ' (ג for נ)"
+  },
+  {
+   "line": 19,
+   "ocr": "שעה גיזעסין אונ' ווידר איין אידריר לביתם גגגין, נון איך",
+   "fixed": "שעה גיזעסין אונ' ווידר איין אידריר לביתם גנגין, נון איך",
+   "conf": "high",
+   "why": "גגגין -> גנגין (ג for נ)"
+  },
+  {
+   "line": 20,
+   "ocr": "האב צוואהרין גיזעהין דאש אליש הערליך אונ' מאניפיק') צו",
+   "fixed": "האב צוואהרין גיזעהין דאש אליש הערליך אונ' מאניפיק5) צו",
+   "conf": "high",
+   "why": "מאניפיק') -> מאניפיק5) (footnote number 5)"
+  },
+  {
+   "line": 26,
+   "ocr": "עשירות קום, דען נאך) כל זה איננו שוה לי7) איזט מיר מיין",
+   "fixed": "עשירות קום, דען נאך6) כל זה איננו שוה לי7) איזט מיר מיין",
+   "conf": "high",
+   "why": "נאך) -> נאך6) (missing footnote number 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) nach",
+  "2) übergültd = vergoldete Platten",
+  "3) Apfelsinen",
+  "4) Sabbathobst",
+  "5) magnifique",
+  "6) dennoch",
+  "7) Esther 5, 13."
+ ],
+ "raw_answer": ""
+}

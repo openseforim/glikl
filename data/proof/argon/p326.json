@@ -1,0 +1,64 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 326,
+ "width": 2000,
+ "seconds": 20.8,
+ "cost": 0.018204,
+ "usage": {
+  "prompt_tokens": 2626,
+  "completion_tokens": 385,
+  "total_tokens": 3011,
+  "cost": 0.018204,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018204,
+   "upstream_inference_prompt_cost": 0.010504,
+   "upstream_inference_completions_cost": 0.0077
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 22,
+   "ocr": "אליש מיר זאלין אויף דיא טרעפין צו קוועטשט) ווערין דען",
+   "fixed": "אליש מיר זאלין אויף דיא טרעפין צו קוועטשט4) ווערין דען",
+   "conf": "high",
+   "why": "missing footnote number 4 before )"
+  },
+  {
+   "line": 24,
+   "ocr": "אונ' זוא פאר ווארין) מיט אנאנדיר גיוועזין אליש ווען זיא",
+   "fixed": "אונ' זוא פאר ווארין5) מיט אנאנדיר גיוועזין אליש ווען זיא",
+   "conf": "high",
+   "why": "missing footnote number 5 before )"
+  },
+  {
+   "line": 25,
+   "ocr": "איבר אנאנדיר גיפעכיט') ווערין אונ' לעבינדיגי אונ' טוטי",
+   "fixed": "איבר אנאנדיר גיפעכיט6) ווערין אונ' לעבינדיגי אונ' טוטי",
+   "conf": "high",
+   "why": "footnote number 6 misread as ' before )"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Sohlen",
+  "2) blessirt",
+  "3) Jes. 26, 20",
+  "4) zerquetscht",
+  "5) verworren",
+  "6) gepicht."
+ ],
+ "raw_answer": ""
+}

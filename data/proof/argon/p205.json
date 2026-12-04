@@ -1,0 +1,48 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 205,
+ "width": 2000,
+ "seconds": 6.1,
+ "cost": 0.01344,
+ "usage": {
+  "prompt_tokens": 2645,
+  "completion_tokens": 143,
+  "total_tokens": 2788,
+  "cost": 0.01344,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01344,
+   "upstream_inference_prompt_cost": 0.01058,
+   "upstream_inference_completions_cost": 0.00286
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 28,
+   "ocr": "לייכט מויכט ער זיך אין זיין גישווינדין צארין אן מיך רעכינין)",
+   "fixed": "לייכט מויכט ער זיך אין זיין גישווינדין צארין אן מיך רעכינין4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) wischen",
+  "2) = du habest ihn denn",
+  "3) zog",
+  "4) rächen."
+ ],
+ "raw_answer": ""
+}

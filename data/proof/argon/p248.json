@@ -1,0 +1,60 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 248,
+ "width": 2000,
+ "seconds": 13.8,
+ "cost": 0.017392,
+ "usage": {
+  "prompt_tokens": 2653,
+  "completion_tokens": 339,
+  "total_tokens": 2992,
+  "cost": 0.017392,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017392,
+   "upstream_inference_prompt_cost": 0.010612,
+   "upstream_inference_completions_cost": 0.00678
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "מיר החתנה בשמהה ובלב טוב גימאכט אונ' זענין זער",
+   "fixed": "מיר החתנה בשמחה ובלב טוב גימאכט אונ' זענין זער",
+   "conf": "high",
+   "why": "בשמהה -> בשמחה"
+  },
+  {
+   "line": 5,
+   "ocr": "איך זער גיאיילט דאז גערין ווער) לביתי גיצאגין ווער אונ'",
+   "fixed": "איך זער גיאיילט דאז גערין ווער1) לביתי גיצאגין ווער אונ'",
+   "conf": "high",
+   "why": "ווער) -> ווער1)"
+  },
+  {
+   "line": 21,
+   "ocr": "נון צווארין כמה וכמה פרינציפאלי] שידוכי' זענין גירעט",
+   "fixed": "נון צווארין כמה וכמה פרינציפאל[י] שידוכי' זענין גירעט",
+   "conf": "high",
+   "why": "פרינציפאלי] -> פרינציפאל[י]"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) F.: ווידר",
+  "2) = מכל דבר von Allem."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,93 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 224,
+ "width": 2000,
+ "seconds": 18.9,
+ "cost": 0.029152,
+ "usage": {
+  "prompt_tokens": 2548,
+  "completion_tokens": 948,
+  "total_tokens": 3496,
+  "cost": 0.029152,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029152,
+   "upstream_inference_prompt_cost": 0.010192,
+   "upstream_inference_completions_cost": 0.01896
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 9,
+   "ocr": "אוב צוואהרין מחותני הקצין ר' יעקב הנוביר) גרושי מיטליידין",
+   "fixed": "אוב צוואהרין מחותני הקצין ר' יעקב הנוביר1) גרושי מיטליידין",
+   "conf": "high",
+   "why": "הנוביר) -> הנוביר1) (missing footnote number 1)"
+  },
+  {
+   "line": 10,
+   "ocr": "מיט אים גיהאט אונ' נרויש רחמנות עמו גיטריבין איזט",
+   "fixed": "מיט אים גיהאט אונ' גרויש רחמנות עמו גיטריבין איזט",
+   "conf": "high",
+   "why": "נרויש -> גרויש (ג not נ)"
+  },
+  {
+   "line": 12,
+   "ocr": "זיא האבין מיר צוואהרין מהגוביר טרישטליך גישריבן אונ'",
+   "fixed": "זיא האבין מיר צוואהרין מהנוביר טרישטליך גישריבן אונ'",
+   "conf": "high",
+   "why": "מהגוביר -> מהנוביר (נ not ג)"
+  },
+  {
+   "line": 16,
+   "ocr": "בני ווידר צו דעכט קעם ער איזט איין יונגיר מאן גאט קענט",
+   "fixed": "בני ווידר צו רעכט קעם ער איזט איין יונגיר מאן גאט קענט",
+   "conf": "high",
+   "why": "דעכט -> רעכט (ר not ד)"
+  },
+  {
+   "line": 18,
+   "ocr": "ר\"י הג\"ל עם וואלטי אים אזיזדירין4) עם ת\"ק ר\"ט באם אים",
+   "fixed": "ר\"י הנ\"ל עש וואלטי אים אזיזדירין4) עם ת\"ק ר\"ט באם אים",
+   "conf": "high",
+   "why": "הג\"ל -> הנ\"ל (נ not ג), עם -> עש (ש not ם)"
+  },
+  {
+   "line": 21,
+   "ocr": "אויז המעשה לראות') דאז מאן קיינים פאר קיין פריינט הלטן",
+   "fixed": "אויז המעשה לראות5) דאז מאן קיינים פאר קיין פריינט הלטן",
+   "conf": "high",
+   "why": "לראות') -> לראות5) (footnote number 5)"
+  },
+  {
+   "line": 25,
+   "ocr": "פון זיין אונקילש') כבוד אן גיווענט7) העט, אביר וויא שוינט",
+   "fixed": "פון זיין אונקילש6) כבוד אן גיווענט7) העט, אביר וויא שוינט",
+   "conf": "high",
+   "why": "אונקילש') -> אונקילש6) (footnote number 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Wohl der 1697 verstorbene Moses Jacob, der Sohn Liepmann Cohens s. Kaufmann, Samson Wertheimer 86 n. 1",
+  "2) Effect",
+  "3) in Mittel zu springen = sich in's Mittel legen",
+  "4) assistiren",
+  "5) s. oben p. 208",
+  "6) Liepmann Cohen war Glückels Schwager",
+  "7) angewendet."
+ ],
+ "raw_answer": ""
+}

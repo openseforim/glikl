@@ -1,0 +1,224 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 130.5,
+ "cost": 0.192048,
+ "usage": {
+  "prompt_tokens": 12407,
+  "completion_tokens": 7121,
+  "total_tokens": 19528,
+  "cost": 0.192048,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.192048,
+   "upstream_inference_prompt_cost": 0.049628,
+   "upstream_inference_completions_cost": 0.14242
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "דער זאל אונש בייא שטין",
+   "en": "May He stand by us and be our help! And even though you have lost your faithful, pious father, your Heavenly Father lives forever [and ever], who will not forsake you if you serve Him faithfully and call upon Him. And if at times a punishment, God forbid, should come upon you, no one is to blame for it but yourselves, because you spoil things with your own deeds."
+  },
+  {
+   "start": "נון מה לי להאריך מיר",
+   "en": "Now why should I dwell on this? We will begin again where I left off. You saw how your dear father died in holiness and purity. Now I have also written how I drew up my balance sheet, and went to my brother-in-law Reb Joseph and asked him to please go with me to my house, for I had drawn up my balance sheet and intended to hold an auction; so he should look over all the items as I had priced them, to see whether I had set them too cheap or too dear."
+  },
+  {
+   "start": "210 איזט גיסי ר' יוסף",
+   "en": "So my brother-in-law Reb Joseph Segal went with me, and I showed him everything, how I had priced each piece. He looked everything over and said to me, \"You have priced everything too cheap. If I, God forbid, were to price my wares so cheap, I would, God forbid, have to go bankrupt.\" So I said, \"It seems to me that it is better if I price them cheap and sell them dear, than if I price them dear and sell them cheap. I have made a balance sheet such that even if it is sold as cheap as I have priced it, there will still be a good capital for my orphans.\""
+  },
+  {
+   "start": "אלזו האבי איך אן שטאלט",
+   "en": "So I made arrangements for the auction, and it took place and went very fortunately; on the whole, everything was sold very well. And even though six months' credit was given, everything came in fortunately and well, and, praise God, nothing became a bad debt. As soon as any money came in, I immediately paid off those to whom we owed money, and within one year I had paid off everything completely, and whatever cash remained beyond that, I lent out at interest."
+  },
+  {
+   "start": "נון וויא איך שוין גידאכט",
+   "en": "Now, as I have already mentioned, my daughter Esther—may she live—was a bride, and had already been bound by the engagement penalty for a long time, so that we could neither back out nor move forward. After the thirty days of mourning, I wrote to my future mother-in-law Yakhet in Metz and set before them my sorrowful state, writing that since, for our many sins, I was now a widow and my daughter the bride an orphan, we should not hold each other up any longer, and they should send the groom here to his bride, to see and be seen, as I have already mentioned and written regarding \"to see.\""
+  },
+  {
+   "start": "אביר התשובה איזט גיוועזין מאחר",
+   "en": "But the answer was that since I had written so much about her son, and people had told me so many slanders about my daughter which I gave credence to, they would not send the groom; if I thought that such talebearers and slanderers were telling the truth, I might send someone from among my relatives to Metz and have the groom looked over; and besides, since there was a great war between the King of France—may his majesty be exalted—and the Germans, they could not send the groom, for it would be a great danger for them. And so it dragged on for longer than a year with such vexing letters back and forth, as I shall write further."
+  },
+  {
+   "start": "צווישן דעסין איזט בני ר'",
+   "en": "In the meantime, my son Reb Leib had also grown into a tall, handsome young man, and several distinguished matches were proposed for him. My brother-in-law Reb Joseph Segal spoke with me myself, wanting to give him his daughter, saying I should ask whatever I wanted. But my son Reb Leib had no desire for it, and had more desire for the match in Berlin, which, for our many sins, was my misfortune and the misfortune of us all. Yet I blame no one but our sins, and the Most High decreed this over us, and took my pious husband—peace be upon him—away from this [sinful] world so that he should not live to see anything evil or any mishap befall his children, and instead left me in this great vale of tears."
+  },
+  {
+   "start": "נון מה לי להאריך בני",
+   "en": "Now why should I dwell on this? My son Reb Leib was a young child, and, for our many sins, was led astray by worthless and wicked men, so that he did many foolish, youthful things. So I thought to myself: if I marry off my son in Hamburg, the temptation there is very great, and I am a widow; and whomever I might match myself with here, the people are big merchants and cannot keep such an eye on my son."
+  },
+  {
+   "start": "אלזו האט מיר גיסי ר'",
+   "en": "Then my brother-in-law Reb Elijah Segal proposed the match with his brother Reb Hirsh of Berlin. For our many sins, I agreed to that match right away, thinking: this man has few children, conducts his business mostly in his house, and is a sharp man; he will surely keep a good eye on my son. So I betrothed my son under penalty of fine to his aforementioned daughter, and thought I had hit upon a very good thing."
+  },
+  {
+   "start": "נון איזט נגד החתנה גנגין,",
+   "en": "Now as the time of the wedding approached, I traveled with my son the groom, my son Reb Zanvil Segal, my brother-in-law Reb Elijah, and Issachar Cohen to Berlin for the wedding, and stayed as a guest with Reb Benjamin in Berlin. Were I to write of all the honor that I received from my son's father-in-law Reb Hirsh, from his uncle the honorable Rabbi Benjamin, and from all the people in Berlin, I could not write it all down—and especially from the prominent Reb Judah and his wife. Although Reb Judah was at odds with all the Viennese, nevertheless on the Sabbath he sent me a gift of all the finest confections that could be seen, and made a mighty banquet for me. To cut it short, why should I dwell on this? I received more honor than I was worthy and deserving of. And so the wedding was concluded in joy, gladness, and honor."
+  },
+  {
+   "start": "איזהו ימי' נאך דער חתנה",
+   "en": "Some days after the wedding, we traveled back together to Hamburg in joy and with a glad heart. Before my departure from Berlin, I spoke with my son's father-in-law Reb Hirsh and begged him to please look after my son well, for he was a young child who did not understand business, so he should look after his own interests; I had allied myself in marriage with him for the very reason that I believed my son—may he live—would have a father in him again. My son's father-in-law Reb Hirsh answered me that I should not worry about my son; I should wish that I had no more to worry about for all my children than for this son. But my God and Lord, how unhappily the tables turned! My son's father-in-law Reb Hirsh had stipulated in the marriage contract that he would stand surety that during the three years my son had board with him, he would lay aside four hundred Reichstaler every year. But he kept the one promise as much as the other, as shall be described further on."
+  },
+  {
+   "start": "נון וויל בני ר' ליב",
+   "en": "Now I will leave my son Reb Leib in Berlin and write further about my daughter Esther—may she live. As already mentioned, several letters were exchanged and we could not reach our goal. Finally we came this far: since he neither wanted nor was able to come to Hamburg with the groom, and I likewise did not want to travel to Metz with my daughter the bride, we agreed that my future son-in-law's father, the prominent leader and parnas Reb Abraham Krumbach, should come to Amsterdam with his son the groom, and I would also come there with my daughter the bride—may she live—and there the groom and bride would see each other, and the wedding would be held there once both sides were satisfied."
+  },
+  {
+   "start": "נון וואש האב איך טוהן",
+   "en": "Now what was I to do? I agreed to this, and wrote that I would be in Amsterdam with my daughter the bride—may she live—at the time we had jointly set. I also got ready right away and traveled to Amsterdam with my daughter the bride and my son Nathan Segal. We had very good company and had a fine, pleasant journey. We stayed as guests with my son-in-law Kossmann—may he live—in Amsterdam. The groom, however, had arrived in Amsterdam some days earlier and stayed as a guest with Reb Moses Emmerich."
+  },
+  {
+   "start": "לעת ערב אחר מנחה קומט",
+   "en": "Toward evening, after the afternoon prayer, my future son-in-law came walking into our house. I rejoiced greatly and spoke with him, and he pleased me very well in every respect, so that I saw nothing of all the faults people had spoken of him. We were together for two or three hours, and I praised and thanked the Omnipresent, blessed be He, in my heart, and was very well satisfied."
+  },
+  {
+   "start": "בני נתן סג\"ל אונ' איך",
+   "en": "My son Nathan Segal and I traded every day in Amsterdam in precious stones. When we had been in Amsterdam for eight days, Miriam, the wife of my relative by marriage, the late Reb Elijah of Cleves, of blessed memory, wrote that we should do her the honor of coming to Cleves with the groom and bride; since they had been the matchmakers and had suffered much aggravation over it, we should give her this satisfaction and come to her. Even though on account of our business we could not easily get away, I could not refuse her this, and we traveled together to Cleves."
+  },
+  {
+   "start": "האבין אין ערשטן אן בליק",
+   "en": "At first sight we indeed wet each other with tears of joy, since we were seeing each other for the first time in our sorrowful state of widowhood; but after the first sadness had passed, everything turned into joy and gladness, and we had great pleasure in one another. My daughter Zipporah—may she live—had also come along. My relative by marriage Miriam—peace be upon her—wanted us to hold the wedding in Amersfoort, but that was not convenient for me, for we had to be back in Amsterdam. We spent five days in Cleves with every pleasure; after that, our groom and bride and all of us together traveled [back] to Amsterdam."
+  },
+  {
+   "start": "אונ' זוא בלדי מיר לאמשטארדאם",
+   "en": "As soon as we arrived in Amsterdam, we made arrangements for the wedding—may it be for good fortune! And instead of having a couple of minyanim of people as we had intended, we had over four hundred people; in short, we had such a grand wedding as had not been seen in Amsterdam in a hundred years, and it also cost us over four hundred Reichstaler. Now after the wedding I remained in Amsterdam for a few weeks more and attended to our business. After that we got ready for our journey. I asked my son-in-law Moses to travel with me to Hamburg, saying I would support them free of charge, but my son-in-law did not want to. So we arrived in Hamburg from Amsterdam with every pleasure, and found our children and all our good friends in good health."
+  },
+  {
+   "start": "איך האבי אלי פאשט בריף",
+   "en": "By every post I had letters from my son Reb Leib—peace be upon him—that he was doing good business, and everyone praised him for what a capable merchant he was. He traveled to Leipzig and bought up wares, and had a large shop in Berlin; my children did business with him. Several times I wrote to his father-in-law Reb Hirsh, asking whether he was keeping a good eye on things, for he was a young child and had never been in business, having only ever sat in the heder and the study house. My son's father-in-law Reb Hirsh wrote to me several times that I just should not worry about the child. So I had to content myself with that, and thought everything was well arranged with my son Reb Leib."
+  },
+  {
+   "start": "נון האבי איך גיהאט בתי",
+   "en": "Now I had my daughter Hendele—peace be upon her; she was a maiden without peer, both in her deeds and in her beauty. Then Reb Yozel the matchmaker again proposed a notable match from Berlin to us: namely, there was a widow there who had been married to Reb Baruch of Berlin. This Reb Baruch had been a prominent man and of great wealth; he had died leaving two sons and two daughters. So the matchmaker proposed that orphan for my daughter—peace be upon her. He was the eldest of the orphans, and he told me that he was a fine child and studied well, and had five thousand Reichstaler in ready cash, and half a house worth fifteen hundred Reichstaler, as well as silver ritual objects and other things; his mother would keep him with her and give him two years' board at her table, for she still sat in full possession of the entire business."
+  },
+  {
+   "start": "נון איך האב דען שדכין",
+   "en": "Now I answered the matchmaker that I did not reject the match, only I would take it under consideration and give him his answer. So I asked my brother-in-law Reb Joseph Segal and other [people, good] friends; they all advised me in favor of this match, yet they all said, \"After all, you have your son Reb Leib living in Berlin; he will write you everything.\" So I wrote to my son Reb Leib Segal that he should write me the whole truth. He wrote to me and advised me to make the match, for the orphan had five thousand Reichstaler as well as the other things, just as the matchmaker had said."
+  },
+  {
+   "start": "אלזו האב איך בני ר'",
+   "en": "So I sent power of attorney and authorization to my son Reb Leib, who deposited the engagement penalty in Berlin, to my great sorrow. The wedding was put off for almost a year and a half. I thought everything was good, and thought: since I have a child in Berlin who is doing well, I will give this child there too, so that the one may have joy of the other. But, for our many sins, it turned out very differently."
+  },
+  {
+   "start": "דען וויא גידאכט בני ר'",
+   "en": "For, as mentioned, my son Reb Leib was still very young and did not understand business. Instead of his father-in-law keeping a close watch over him, he let him go \"like sheep without a shepherd\" [Num 27:17]. My son, as already mentioned, began a large business and had a large shop in Berlin with all kinds of wares. His father-in-law Reb Hirsh married off his son Reb Model, allying himself in marriage with my brother-in-law Reb Joseph Segal. This Reb Model was also still very young and not well brought up. My son's father-in-law Reb Hirsh took the entire dowry of four thousand Reichstaler and gave it to my son Reb Leib Segal into his business. My son had the aforementioned Reb Model sitting in his shop, supposedly to help look after things."
+  },
+  {
+   "start": "אביר דאז זיך גאט זאל",
+   "en": "But may God have mercy on how he looked after things! Manservants and maidservants, for our many sins, stole everything; and other worthless men as well, such as are to be found in Berlin and everywhere, attached themselves to him and supposedly did business with him, and stole the very whites out of his eyes. He lent many thousands on credit to Poles, all of which, for our many sins, became a total loss. My children and I did not know this; my children and I thought he was sitting in great business and profits, and therefore gave him much credit."
+  },
+  {
+   "start": "אונ' איך ג\"כ האב באותו",
+   "en": "I too at that time had a manufactory of Hamburg stockings, so that I had several thousand worth made myself. Then my unfortunate son wrote to me that I should send him a thousand Reichstaler's worth and more of stockings, which I did. I was at the Brunswick fair, and Amsterdam merchants were there who had promissory notes against my son Reb Leib Segal for about eight hundred Reichstaler. My son Reb Leib, the memory of the righteous be for a blessing, wrote to me in Brunswick that I should please pay his promissory notes with honor, and he would remit the money to me in Hamburg. Now, as I always was toward my children, I thought to myself that I would not let any disgrace be done to him by letting his promissory notes be protested, and I paid everything with honor."
+  },
+  {
+   "start": "וויא איך בין נון מיריד",
+   "en": "When I came back from the Brunswick fair, I expected to find promissory notes from my son Reb Leib waiting for me, but there was nothing on hand. Although I indeed wrote about it, my son always wrote back excuses that did not please me. Now what was I to do? I had to content myself with it. Fourteen days later, a good friend came to me and said, \"I cannot keep it from you, and must tell you that the affairs of your son Reb Leib Segal do not please me at all, for he is stuck in great debts. He owes his brother-in-law Reb Model four thousand Reichstaler, and that same one sits in his shop, supposedly to help look after things, but he is a child and not capable; besides, he nibbles andorges and guzzles. Everyone is lord and master in the shop; your son Reb Leib is too good and pious, and lets everyone do as they please.\""
+  },
+  {
+   "start": "צו דעם זויגין אין דיא",
+   "en": "\"Moreover, the Berliners are sucking him dry with usury, and he has two wolves over him: the one is Reb Wolf, the son of the head of the rabbinical court of Hamburg, our master Rabbi Zalman Mirels, and the other Wolf is the brother-in-law of our master Rabbi Benjamin. This latter Reb Wolf goes into his shop every day and carries out what he sees and what he does not see. On top of that, he conducts his business with Poles; so far as I know, he has recently lost over four thousand Reichstaler in bad debts, and there are rumors of even more.\" At this my soul nearly fled from me; for our many sins, I fainted dead away on the spot."
+  },
+  {
+   "start": "דער פריינט דער מיר דאש",
+   "en": "The friend who told me this, seeing that I was so terrified, spoke comforting words to me and said I should not be so terrified; if one looked into it in time, he could still be helped. I told this to my son Nathan and my son Reb Mordecai Segal, who were also very terrified and said that each of them was also owed several thousand by him. Now, You great God, You know how I felt in the midst of such affairs! My son Reb Leib owed me more than three thousand Reichstaler; yet I would have paid no mind to all that, if my two pious children, as mentioned above, had not been so deeply entangled in it as well."
+  },
+  {
+   "start": "נון וואש האבין מיר ביטריפטי",
+   "en": "Now what were we sorrowful people to do? We dared not tell a soul. We took counsel together and decided that I would travel with my son Reb Mordecai Segal to the Leipzig fair to see how all matters stood. One can well imagine how we spent our time! So my son Reb Mordecai and I traveled to Leipzig. When we arrived there, my son Reb Leib Segal was already there—he was at every fair there and had a great deal of merchandise there. So I spoke with him: \"Such and such is the rumor going around. Think of God and of your pious, honest father, so that you do not bring yourself and all of us into disgrace!\""
+  },
+  {
+   "start": "והישב איר הופט נירגינץ פאר",
+   "en": "He answered, \"You do not need to worry about me at all. Recently, not four weeks ago, my father-in-law Reb Hirsh had his brother-in-law Reb Wolf of Prague with him, who had to go over my accounts with me, and he too found that, praise God, I stand very well.\" So I said to him, \"Show me your balance sheet.\" He answered, \"I do not have it with me. Do me the favor, travel with me to Berlin to my house, and I will show you everything so that you will be satisfied.\" In any case, I said to him, \"For the time being, do not buy a single piece of merchandise.\""
+  },
+  {
+   "start": "אביר ר' איציק אונ' ר'",
+   "en": "But Reb Itzik and Reb Simeon, the son of Reb Man of Hamburg, went behind my back and sold him on credit more than fourteen hundred Reichstaler's worth of merchandise. I found out about it and went to them and begged them for God's sake to please let the sale be canceled, for my son had to get out of the merchandise trade, because it would be his ruin. But none of it availed me, and they forced my son, so that he had to take the merchandise."
+  },
+  {
+   "start": "נון לאחר יריד לייפציג בין",
+   "en": "Now after the Leipzig fair, my son Reb Mordecai Segal and I traveled to Berlin with his father-in-law Reb Hirsh and all the Berliners. When I came to Berlin into my son's house, nothing happened the first evening; I was tired from the journey. Yet we spoke together, and my son said, \"Nothing more is amiss with me than that I am too heavily overstocked with merchandise.\" So I said to him, \"You owe me over three thousand Reichstaler; I will even accept nothing but merchandise for it, at what it cost you.\" Then my son Reb Leib Segal said, \"My dear mother, if you will do that, I can get out of all my distress, and no one will lose anything by me.\""
+  },
+  {
+   "start": "נון למחרת בין איך מיט",
+   "en": "Now the next day I [went] with my son into his shop; [there was indeed a huge amount of merchandise in his shop,] and he gave me three thousand Reichstaler's worth of merchandise at what it had cost him. One can well imagine what a face I made; but I resolved to pay no mind to anything, thinking only to help my child. So we packed all the merchandise into bales, as I intended to send them to Hamburg. Now the two bales of merchandise that my son Reb Leib had bought in Leipzig from Reb Itzik and Reb Simeon were still standing packed up in his shop. So I said to my son, \"Send those two bales of merchandise back to those people mentioned above; I will see to it that they take the merchandise, even if it should cost me money out of my own pocket.\""
+  },
+  {
+   "start": "נון האב איך דאז מייניג",
+   "en": "Now I had my share, and I said to my son, \"Where will my son Nathan and my son Mordecai Segal get theirs?\" He brought out promissory notes and Polish bills of exchange for over twelve thousand Reichstaler and gave them to my son Reb Mordecai: \"From these you shall be paid.\" Then we went home together, having been in his shop the whole day. Supper did not taste good to me, as may well be imagined."
+  },
+  {
+   "start": "למחרות בהשכמה קומט בני ר'",
+   "en": "The next morning early, my son Reb Leib Segal came to me in my room and said that his father-in-law Reb Hirsh had spoken with him, saying he would not let the merchandise out of Berlin; since my son Reb Leib owed his son Reb Model four thousand Reichstaler, I had to pay that to him, and then I could send the merchandise wherever I wanted. My son Reb Leib told me this with weeping eyes. Now what terror and mortal anguish came over me! I could not get up out of bed; and for as long as I was in thataccursed Berlin, I could not get up out of my bed."
+  },
+  {
+   "start": "אלזו האבי איך נאך מחותני",
+   "en": "So I sent for my son's father-in-law Reb Hirsh and asked him what he was doing to me—whether he wanted to slaughter me and my child all at once? But why should I write much? Ten sheets of paper would not suffice at all. I had to give a bill of exchange to my son's father-in-law Reb Hirsh, promising that within fourteen days I would pay twenty-five hundred Reichstaler in Hamburg. And my son's father-in-law Reb Hirsh said at the same time, \"I hope no one will lose anything at all, for he still retains so much merchandise in his shop; in Frankfurt on the Oder he also still has about two thousand Reichstaler's worth of merchandise standing, besides the great number of promissory notes and bills of exchange that your son Reb Mordecai Segal has in hand, so that you can be paid.\""
+  },
+  {
+   "start": "נון וואש האבין מיר טון",
+   "en": "Now what were we to do? We had to put up with everything. I signed the bill of exchange and sent my merchandise, as already mentioned, to Hamburg. I went with my son's father-in-law Reb Hirsh into his shop and showed him the two bales of merchandise from Reb Itzik and Reb Simeon, asking him to please send them right away to those people so that my son would be quit of his obligation. The bills of exchange and promissory notes that my son Reb Mordecai Segal had in his hand were of little use to us; we gave them to my son's father-in-law Reb Hirsh, and he gave my son Reb Mordecai Segal a handshake vow to remit to us in Hamburg right away whatever came in from them."
+  },
+  {
+   "start": "נון איזט בני ר' ליב",
+   "en": "Now my son Reb Leib owed Leib Bieschere and Leib Goslar about two thousand Reichstaler, and he had sent those promissory notes to me to pay them. I could well have kept those promissory notes for our own payment, but I thought: if I do that, my son Reb Leib is completely ruined; so I gave the bills of exchange to them. Then we traveled home with sad and embittered hearts; I barely had the soul left in me. My dear, pious child Reb Mordecai tried indeed to talk me out of my grief, but God knows that for him, poor thing, it was much more painful than for me, as it later, for our many sins, proved to be."
+  },
+  {
+   "start": "נון איזט נאהנט דאראן גיוועזין",
+   "en": "Now the fair of Frankfurt on the Oder was drawing near, and there—after God—we had placed all our trust that we would get relief from there. But instead of that, his father-in-law fell upon his shop with his people and took for himself everything he had—not only all his merchandise and all his promissory notes, but the two bales of merchandise as well, and \"not a single penny was left to him\" or to us. And what is more, my son owed a merchant a thousand Reichstaler, for which he was supposed to give him a bill of exchange on Hamburg; but the merchant, having found out about all this, would not budge from him and wanted to have him thrown into prison in Berlin. What could my son do? His father-in-law would have let him rot and decay in prison,"
+  }
+ ],
+ "glosses": {
+  "209.1": "= angesetzt (priced, valued).",
+  "210.1": "däucht (seems, methinks); see Hildebrand in Zeitschrift für den deutschen Unterricht III, 6, 545 ff.",
+  "210.2": "eingegangen (came in, was collected).",
+  "210.3": "Barschaften (ready cash, liquid funds).",
+  "210.4": "verlehnt = ausgeliehen (lent out).",
+  "211.1": "Niemand (no one).",
+  "211.2": "= an wen ich mich hier auch wende, so sind es grosse Kaufleute (whomever I might turn to here, they are big merchants).",
+  "212.1": "On Hirschel Ries, compare Kaufmann, Die letzte Vertreibung [der Juden aus Wien], p. 212.",
+  "212.2": "Benjamin Mirels, as the brother of Pessel Neumark, the mother of Hirschel Ries, was his uncle; see ibid., pp. 211 and 213.",
+  "212.3": "Jost Liebmann.",
+  "212.4": "See Kaufmann, op. cit., p. 217 n. 1.",
+  "212.5": "Confituren (confections, sweetmeats).",
+  "213.1": "Kossmann Gomperz, at that time a book printer in Amsterdam; compare Steinschneider in Ersch and Gruber's Encyclopädie II, 28, p. 68 n. 77.",
+  "214.1": "= בכל דבר, in jeder Beziehung (in every respect).",
+  "214.2": "Elijah Gomperz had died in Cleves in the same year as Ḥayim Hameln, on 10 Tammuz 459, that is, Tuesday, July 7, 1699.",
+  "214.3": "Amersfoort in Holland.",
+  "215.1": "sobald (as soon as).",
+  "215.2": "gerühmt (praised).",
+  "216.1": "Probably Benedictus Veit, that is, Baruch b. Menaḥem Manes Rausnitz from Vienna; see Kaufmann, op. cit., p. 215 n. 1.",
+  "217.1": "um und um (everywhere, all around).",
+  "217.2": "für (for, to the value of).",
+  "218.1": "enthalten = verschweigen (withhold, keep secret).",
+  "218.2": "capabel (capable).",
+  "218.3": "lässt (lets).",
+  "218.4": "Compare Kaufmann, op. cit., pp. 219 f. As late as 1716, after the destruction of the community of Posen, his brother Dob Beer, living there, turned to Wolf Mirels as treasurer of the relief effort.",
+  "218.5": "so viel ich weiss (so far as I know).",
+  "218.6": "auf der Stelle ohnmächtig geworden (fainted on the spot).",
+  "220.1": "Packen = Ballen (bales, packs).",
+  "221.1": "sollte (should).",
+  "221.2": "Membranen oder Wechsel (membranes / bearer notes or bills of exchange); compare Kaufmann, op. cit., p. 52 n. 1.",
+  "221.3": "schreienden (weeping, crying).",
+  "221.4": "kleckten = hinreichten (would suffice); see Grimm V, 1056.",
+  "222.1": "חלוף בריף = Wechselbrief (bill of exchange).",
+  "222.2": "תקיעת כף = Handschlag (handshake, solemn pledge by handshake).",
+  "222.3": "kaum (barely, scarcely).",
+  "222.4": "Entsatz (relief, succor).",
+  "223.1": "verrotten und verfaulen (rot and decay)."
+ },
+ "notes": {},
+ "raw_answer": ""
+}

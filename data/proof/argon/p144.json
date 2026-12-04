@@ -1,0 +1,52 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 144,
+ "width": 2000,
+ "seconds": 20.1,
+ "cost": 0.015236,
+ "usage": {
+  "prompt_tokens": 2629,
+  "completion_tokens": 236,
+  "total_tokens": 2865,
+  "cost": 0.015236,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015236,
+   "upstream_inference_prompt_cost": 0.010516,
+   "upstream_inference_completions_cost": 0.00472
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "פאר זיא איזט בהילדסום אלזו זענין זיא מהילדסוס להנוביר",
+   "fixed": "פאר זיא איזט בהילדסום אלזו זענין זיא מהילדסום להנוביר",
+   "conf": "high",
+   "why": "מהילדסוס -> מהילדסום (final mem, not samekh)"
+  },
+  {
+   "line": 12,
+   "ocr": "גיוועזין אונ' איזט וואול ו' שבועות פריאיר גיצאנין אלז ער",
+   "fixed": "גיוועזין אונ' איזט וואול ו' שבועות פריאיר גיצאגין אלז ער",
+   "conf": "high",
+   "why": "גיצאנין -> גיצאגין (gimel, not nun)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Elia Cleve d. i. Gomperz aus Emmerich."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,82 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 305,
+ "width": 2000,
+ "seconds": 29.7,
+ "cost": 0.023424,
+ "usage": {
+  "prompt_tokens": 2676,
+  "completion_tokens": 636,
+  "total_tokens": 3312,
+  "cost": 0.023424,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023424,
+   "upstream_inference_prompt_cost": 0.010704,
+   "upstream_inference_completions_cost": 0.01272
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "ווישין וואלין דאש זוא איין קליין אג זוא פיל כסף וזהב אונ'",
+   "fixed": "ווישין וואלין דאש זוא איין קליין אַג זוא פיל כסף וזהב אונ'",
+   "conf": "high",
+   "why": "אַג has patach"
+  },
+  {
+   "line": 4,
+   "ocr": "אנדרי זאכין איבר וועגין זאל אונ' האט אן ניפאנגין זולכיש",
+   "fixed": "אנדרי זאכין איבר וועגין זאל אונ' האט אן גיפאנגין זולכיש",
+   "conf": "high",
+   "why": "גיפאנגין not ניפאנגין (ג vs נ)"
+  },
+  {
+   "line": 9,
+   "ocr": "אונ' דאש אַג אליש איבר וואגין זולכיש זיך אלכסנדרום",
+   "fixed": "אונ' דאש אַג אליש איבר וואגין זולכיש זיך אלכסנדרוס",
+   "conf": "high",
+   "why": "אלכסנדרוס ends in ס not ם"
+  },
+  {
+   "line": 17,
+   "ocr": "אלכסנדור גיטאן אונ' אויף דען אג איין וויניק ערד גיויארפין",
+   "fixed": "אלכסנדור גיטאן אונ' אויף דען אַג איין וויניק ערד גיוואַרפין",
+   "conf": "high",
+   "why": "אַג has patach; גיוואַרפין has ו (broken) + אַ with patach, not י"
+  },
+  {
+   "line": 18,
+   "ocr": "האט גאר איין קלייני זאך דאז אג איבר וואגין, אליש דיזוש",
+   "fixed": "האט גאר איין קלייני זאך דאז אַג איבר וואגין, אליש דיזוש",
+   "conf": "high",
+   "why": "אַג has patach"
+  },
+  {
+   "line": 24,
+   "ocr": "אונ' מער אליש דער מענש האט ער דאך אימ(ט)(יר] צו3)",
+   "fixed": "אונ' מער אליש דער מענש האט ער דאך אימ(ט)[יר] צו3)",
+   "conf": "high",
+   "why": "[יר] with square opening bracket, not (יר]"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Lehrer",
+  "2) ausreichen",
+  "3) immer zu = immer fort."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,70 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 295,
+ "width": 2000,
+ "seconds": 22.9,
+ "cost": 0.024128,
+ "usage": {
+  "prompt_tokens": 2432,
+  "completion_tokens": 720,
+  "total_tokens": 3152,
+  "cost": 0.024128,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024128,
+   "upstream_inference_prompt_cost": 0.009728,
+   "upstream_inference_completions_cost": 0.0144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 8,
+   "ocr": "אהרן) אונ' הקצינה מחותנת יאכיט) וועלכי מיך דאר האבין",
+   "fixed": "אהרן1) אונ' הקצינה מחותנת יאכיט2) וועלכי מיך דאר האבין",
+   "conf": "high",
+   "why": "missing footnote numbers 1 and 2"
+  },
+  {
+   "line": 16,
+   "ocr": "זיך [אין] אייניר זעניפט) איר מוטיר לכבוד לאזין אנטקיגן טראגין,",
+   "fixed": "זיך [אין] אייניר זעניפט3) איר מוטיר לכבוד לאזין אנטקיגן טראגין,",
+   "conf": "high",
+   "why": "missing footnote number 3"
+  },
+  {
+   "line": 19,
+   "ocr": "שי' איזט ניט לביתו גיוועזין איזט תוך פריז) גיוועזין, נון",
+   "fixed": "שי' איזט ניט לביתו גיוועזין איזט תוך פריז4) גיוועזין, נון",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 21,
+   "ocr": "אהיים גנגין מיט היפליכי אגטשולדיגונג ווערי) סמוך לש\"ק",
+   "fixed": "אהיים גנגין מיט היפליכי אנטשולדיגונג ווערי5) סמוך לש\"ק",
+   "conf": "high",
+   "why": "אגטשולדיגונג -> אנטשולדיגונג (נ not ג), missing footnote number 5"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Ueber R. Ahron Worms, früher Rabbiner in Neu-Breisach und Mannheim, wo er 1684 זרע אברהם (Sulzbach 1685) approbirt, s. Cahen in REJ. 8, 267 ff. und Kaufmann, Samson Wertheimer p. 90 n. 1. Vielleicht war die ungenannte Rabbinerin Rösel, die am 19. Ijar d. i. am 15. Mai 1713 in Metz verstorbene Wittwe R. Gerson Aschkenasi's, s. Kaufmann, die letzte Vertreibung p. 228 n. 1, wahrscheinlich aber die Gattin des R. Gabriel Eskeles, des Rabbiners von Metz",
+  "2) d. i. Agathe, die Gattin Abraham Schwabs",
+  "3) Sänfte",
+  "4) Paris",
+  "5) es wäre nemlich."
+ ],
+ "raw_answer": ""
+}

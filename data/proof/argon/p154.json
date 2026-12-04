@@ -1,0 +1,99 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 154,
+ "width": 2000,
+ "seconds": 17.4,
+ "cost": 0.031044,
+ "usage": {
+  "prompt_tokens": 2721,
+  "completion_tokens": 1008,
+  "total_tokens": 3729,
+  "cost": 0.031044,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.031044,
+   "upstream_inference_prompt_cost": 0.010884,
+   "upstream_inference_completions_cost": 0.02016
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "איין קאפיראל') איין וואקרין ערליכין מענשין מיט גיבראכט דער",
+   "fixed": "איין קאפיראל1) איין וואקרין ערליכין מענשין מיט גיבראכט דער",
+   "conf": "high",
+   "why": "footnote 1)"
+  },
+  {
+   "line": 10,
+   "ocr": "איזט אצלינו גיוזעזין האט לבעלי זצ\"ל גיזאגט מיין ר' חיים",
+   "fixed": "איזט אצלינו גיוועזין האט לבעלי זצ\"ל גיזאגט מיין ר' חיים",
+   "conf": "high",
+   "why": "גיוועזין not גיוזעזין (וו not וז)"
+  },
+  {
+   "line": 15,
+   "ocr": "תי' אונ' דער מייט, זוא זאגט ר' מאיר דאר פיר הופשטו)",
+   "fixed": "תי' אונ' דער מייט, זוא זאגט ר' מאיר דאר פיר הופשטו4)",
+   "conf": "high",
+   "why": "footnote 4)"
+  },
+  {
+   "line": 16,
+   "ocr": "קיין דאגה צו האבן און קטאוות') ר' חיים איר זייט אייך אן",
+   "fixed": "קיין דאגה צו האבן און קטאוות5) ר' חיים איר זייט אייך אן",
+   "conf": "high",
+   "why": "footnote 5)"
+  },
+  {
+   "line": 20,
+   "ocr": "אונ' אים ע\"ה איזט זער וויא גיוועזין נון זענין מיר נאך כיטר",
+   "fixed": "אונ' אים ע\"ה איזט זער וויא גיוועזין נון זענין מיר נאך מיטר",
+   "conf": "high",
+   "why": "מיטר not כיטר (מ not כ)"
+  },
+  {
+   "line": 22,
+   "ocr": "לייט אין וויטמונד זענין איין גוט שטיק וועניש מיט אונש",
+   "fixed": "לייט אין וויטמונד זענין איין גוט שטיק וועגיש מיט אונש",
+   "conf": "high",
+   "why": "וועגיש not וועניש (ג not נ)"
+  },
+  {
+   "line": 23,
+   "ocr": "גנגין אונ' אירן בעשטין זענין אונש נאך גיזאגט אלזו זענין",
+   "fixed": "גנגין אונ' אירן בעשטין זעגין אונש נאך גיזאגט אלזו זענין",
+   "conf": "high",
+   "why": "זעגין not זענין (ג not נ)"
+  },
+  {
+   "line": 25,
+   "ocr": "וואז מיר בייא ברעמיר טפארט') ושארי פלאטצין האבין אויז",
+   "fixed": "וואז מיר בייא ברעמיר טפארט6) ושארי פלאטצין האבין אויז",
+   "conf": "high",
+   "why": "footnote 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Corporal",
+  "2) gedungen",
+  "3) Oldenburg",
+  "4) brauchst du",
+  "5) ohne Spass s. oben S. 59 n. 4",
+  "6) Bremervörde."
+ ],
+ "raw_answer": ""
+}

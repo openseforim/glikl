@@ -1,0 +1,45 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 116,
+ "width": 2000,
+ "seconds": 6.4,
+ "cost": 0.013124,
+ "usage": {
+  "prompt_tokens": 2671,
+  "completion_tokens": 122,
+  "total_tokens": 2793,
+  "cost": 0.013124,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013124,
+   "upstream_inference_prompt_cost": 0.010684,
+   "upstream_inference_completions_cost": 0.00244
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 8,
+   "ocr": "אבר ה' ידועה [.[יודע] דאז איך עש אומש בעשטין ווילין גיטאן",
+   "fixed": "אבר ה' ידועה [.l יודע] דאז איך עש אומש בעשטין ווילין גיטאן",
+   "conf": "high",
+   "why": "[l. יודע] (Latin l. = lies)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Zunder."
+ ],
+ "raw_answer": ""
+}

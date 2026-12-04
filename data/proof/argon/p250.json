@@ -1,0 +1,87 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 250,
+ "width": 2000,
+ "seconds": 19.4,
+ "cost": 0.022556,
+ "usage": {
+  "prompt_tokens": 2634,
+  "completion_tokens": 601,
+  "total_tokens": 3235,
+  "cost": 0.022556,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022556,
+   "upstream_inference_prompt_cost": 0.010536,
+   "upstream_inference_completions_cost": 0.01202
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "i",
+   "fixed": "",
+   "conf": "high",
+   "why": "stray OCR artifact at top of page"
+  },
+  {
+   "line": 2,
+   "ocr": "הט ר ששן  בך אר י",
+   "fixed": "הגאון מהור\"ר שמשין אן מיך גיטאן אונ' גישריבן האט אונ'",
+   "conf": "high",
+   "why": "first line was garbled"
+  },
+  {
+   "line": 7,
+   "ocr": "דער מעם גיוועזין אלזו האב איך אים גישריבן דאז ער איין",
+   "fixed": "דער מעס גיוועזין אלזו האב איך אים גישריבן דאז ער איין",
+   "conf": "high",
+   "why": "מעס not מעם"
+  },
+  {
+   "line": 8,
+   "ocr": "חתן איזט עם בת של ר' משה ב\"ב ער זאלטי תכף לאחר",
+   "fixed": "התן איזט עם בת של ר' משה ב\"ב ער זאלטי תכף לאחר",
+   "conf": "high",
+   "why": "print has התן (ה not ח)"
+  },
+  {
+   "line": 12,
+   "ocr": "גיוועזין און אן מיך גישריבן וויא ער גאר וואול עמו צו",
+   "fixed": "גיוועזין אונ' אן מיך גישריבן וויא ער גאר וואול עמו צו",
+   "conf": "high",
+   "why": "אונ' not און"
+  },
+  {
+   "line": 27,
+   "ocr": "וואלין לבאמבערג ציאין, נזן האט מיר הקצין אב\"ד מהור\"ר",
+   "fixed": "וואלין לבאמבערג ציאין, נון האט מיר הקצין אב\"ד מהור\"ר",
+   "conf": "high",
+   "why": "נון not נזן"
+  },
+  {
+   "line": 29,
+   "ocr": "עד מיר גישריבן איך זולט מן החתנה לווין קומין אונ' זולטי",
+   "fixed": "ער מיר גישריבן איך זולט מן החתנה לווין קומין אונ' זולטי",
+   "conf": "high",
+   "why": "ער not עד"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) 1 Mos. 45, 5."
+ ],
+ "raw_answer": ""
+}

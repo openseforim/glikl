@@ -1,0 +1,74 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 269,
+ "width": 2000,
+ "seconds": 22.3,
+ "cost": 0.021868,
+ "usage": {
+  "prompt_tokens": 2602,
+  "completion_tokens": 573,
+  "total_tokens": 3175,
+  "cost": 0.021868,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021868,
+   "upstream_inference_prompt_cost": 0.010408,
+   "upstream_inference_completions_cost": 0.01146
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "האב איך ניט מער קענין אויף ברענגין אונ' האב נוטי ח\"כ",
+   "fixed": "האב איך ניט מער קענין אויף ברענגין אונ' האב גוטי ח\"כ",
+   "conf": "high",
+   "why": "נוטי -> גוטי (ג not נ)"
+  },
+  {
+   "line": 2,
+   "ocr": "ניהאט אויף פאר נעמי ב\"ב תוך המבורג דיא איך אן דער",
+   "fixed": "גיהאט אויף פאר נעמי ב\"ב תוך המבורג דיא איך אן דער",
+   "conf": "high",
+   "why": "ניהאט -> גיהאט (ג not נ)"
+  },
+  {
+   "line": 17,
+   "ocr": "מיר יו' א' מיט הודירוואנין) מהמבורג גיצאנין ללייפציג וויא",
+   "fixed": "מיר יו' א' מיט הודירוואגין1) מהמבורג גיצאגין ללייפציג וויא",
+   "conf": "high",
+   "why": "הודירוואנין) -> הודירוואגין1) (ג not נ, missing 1); גיצאנין -> גיצאגין (ג not נ)"
+  },
+  {
+   "line": 20,
+   "ocr": "קיגדר צו מיר לאזין ארויז קומין וועלכי מיר בריכט האבין",
+   "fixed": "קינדר צו מיר לאזין ארויז קומין וועלכי מיר בריכט האבין",
+   "conf": "high",
+   "why": "קיגדר -> קינדר (נ not ג)"
+  },
+  {
+   "line": 22,
+   "ocr": "אירי ח\"כ בכבוד צו ביצאלין תכף ומיד וויא דאז גיהערט האב מיך",
+   "fixed": "אירי ח\"כ בכבוד צו ביצאלין תכף ומיד וויאדאז גיהערט האב מיך",
+   "conf": "medium",
+   "why": "וויאדאז printed without space"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Hauder = Miethwagen",
+  "1) aus dem Arrest; am 5. October 1697 waren die Oppenheimer bereits enthaftet s. Kaufmann a. a. O. 26."
+ ],
+ "raw_answer": ""
+}

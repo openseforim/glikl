@@ -1,0 +1,77 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 89,
+ "width": 2000,
+ "seconds": 29.2,
+ "cost": 0.02174,
+ "usage": {
+  "prompt_tokens": 2625,
+  "completion_tokens": 562,
+  "total_tokens": 3187,
+  "cost": 0.02174,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02174,
+   "upstream_inference_prompt_cost": 0.0105,
+   "upstream_inference_completions_cost": 0.01124
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "ח\"ו וואש אן זיך העט, איך וויל דערינט ווענין1) איין אידריר",
+   "fixed": "ח\"ו וואש אן זיך העט, איך וויל דערינט וועגין1) איין אידריר",
+   "conf": "high",
+   "why": "ווענין1) -> וועגין1) (ג not נ)"
+  },
+  {
+   "line": 16,
+   "ocr": "דאז אברהם אבינו איזט וויאיר\") גיוועזין בייא דער עקידה",
+   "fixed": "דאז אברהם אבינו איזט וויאיר2) גיוועזין בייא דער עקידה",
+   "conf": "high",
+   "why": "footnote 2) read as \")"
+  },
+  {
+   "line": 18,
+   "ocr": "זאלכיש גיטאן בצוה של המקום ביה ומאהבתו אליו אלזו",
+   "fixed": "זאלכיש גיטאן בצוה של המקום ב\"ה ומאהבתו אליו אלזו",
+   "conf": "high",
+   "why": "ביה -> ב\"ה"
+  },
+  {
+   "line": 25,
+   "ocr": "איין פינטיל גלייך איין געשטין) אויף גיבונדין דעם קינד נעביך",
+   "fixed": "איין פינטיל גלייך איין געשטין4) אויף גיבונדין דעם קינד נעביך",
+   "conf": "high",
+   "why": "missing footnote number 4 before )"
+  },
+  {
+   "line": 26,
+   "ocr": "אך אלטי צו ריסני הודילכר') אן גיטאן אונ' אלזו מיין גוטי",
+   "fixed": "אך אלטי צו ריסני הודילכר5) אן גיטאן אונ' אלזו מיין גוטי",
+   "conf": "high",
+   "why": "footnote 5) read as ')"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) derentwegen",
+  "2) weher",
+  "3) zugekommen",
+  "4) wie einer Bettlerin",
+  "5) Hudelcher = Lappen, Hadern."
+ ],
+ "raw_answer": ""
+}

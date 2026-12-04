@@ -1,0 +1,90 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 261,
+ "width": 2000,
+ "seconds": 16.5,
+ "cost": 0.024756,
+ "usage": {
+  "prompt_tokens": 2609,
+  "completion_tokens": 716,
+  "total_tokens": 3325,
+  "cost": 0.024756,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024756,
+   "upstream_inference_prompt_cost": 0.010436,
+   "upstream_inference_completions_cost": 0.01432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "„",
+   "fixed": "",
+   "conf": "high",
+   "why": "spurious OCR line before line 1 of text"
+  },
+  {
+   "line": 2,
+   "ocr": "דאי איך זאלמי דען יותם גבלוכבי היק שון אביר אחי מיר",
+   "fixed": "דאז איך זולטי דען יותם גלוקכי היזק טון אביר אחי מיר",
+   "conf": "high",
+   "why": "דאי->דאז, זאלמי->זולטי, גבלוכבי->גלוקכי, היק->היזק, שון->טון"
+  },
+  {
+   "line": 5,
+   "ocr": "פרעמדי זזא איזט דאז גנטצי בית אנטפרעמט, נון ווער וואלט",
+   "fixed": "פרעמדי זוא איזט דאז גנטצי בית אנטפרעמט, נון ווער וואלט",
+   "conf": "high",
+   "why": "זזא->זוא"
+  },
+  {
+   "line": 7,
+   "ocr": "דאר אלי מעלות בעולם אן זענין) אלזו איזט אחילר' בער",
+   "fixed": "דאר אלי מעלות בעולם אן זענין1) אלזו איזט אחי לר' בער",
+   "conf": "high",
+   "why": "missing footnote 1, space in אחי לר'"
+  },
+  {
+   "line": 14,
+   "ocr": "זולטי מטה רויטשילט גיזאנט האבין איאיר זיא וואלט ליידין",
+   "fixed": "זולטי מטה רויטשילט גיזאגט האבין איאיר זיא וואלט ליידין",
+   "conf": "high",
+   "why": "גיזאנט->גיזאגט"
+  },
+  {
+   "line": 18,
+   "ocr": "האט מהור\"ר בער כהן עם גלוקבי גירעט אונ' גיבעטין זולט",
+   "fixed": "האט מהור\"ר בער כהן עם גלוקכי גירעט אונ' גיבעטין זולט",
+   "conf": "high",
+   "why": "גלוקבי->גלוקכי"
+  },
+  {
+   "line": 23,
+   "ocr": "ער מויכט איין פרא נעמין הגאון אב\"ד בקלויז באלטנה)",
+   "fixed": "ער מויכט איין פרא נעמין הגאון אב\"ד בקלויז באלטנה4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) da [= an dem] alle Vorzüge der Welt an sind",
+  "2) zufrieden",
+  "3) daran gekehrt",
+  "4) R. Zebi Aschkenasi s. Kaufmann, die letzte Vertreibung p. 220 n. 2."
+ ],
+ "raw_answer": ""
+}

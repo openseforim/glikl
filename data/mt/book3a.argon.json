@@ -1,0 +1,234 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 125.1,
+ "cost": 0.206868,
+ "usage": {
+  "prompt_tokens": 13197,
+  "completion_tokens": 7704,
+  "total_tokens": 20901,
+  "cost": 0.206868,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.206868,
+   "upstream_inference_prompt_cost": 0.052788,
+   "upstream_inference_completions_cost": 0.15408
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "ווער קאן אודיר דערף אליש",
+   "en": "Who can or may write or tell everything that happens to us sinful people in our lifetime, and all the wondrous things that come our way! I was about twenty-five years old, and my husband, of blessed memory, was very diligent in his business; and I too, although I was still young, did my part as well, and I do not write this to boast that my husband, of blessed memory, took advice from no one until we had talked everything over together."
+  },
+  {
+   "start": "באותו זמן איזט איין יונגיר",
+   "en": "At that time there was a young man in Hanover named Mordekhai, may God avenge his blood, who was with my brother-in-law Reb Lipman. This same young man came to Hamburg and was a guest at our house. In short, the young man suited us well, and we took him into our service so that he should travel for us, and wherever we thought to send him where there was business to be done. The young man was from Poland and spoke Polish very well, so he travelled to Danzig, since we had heard that many ounce-pearls were for sale there; and at that time the main trade in jewellery consisted in ounce-pearls. So we gave him a letter of credit for several hundred Reichsthalers to Danzig, and instructed him a little in how he should buy pearls. And if at that time we had thought of selling jewellery in Danzig rather than buying, we could have done much more; but people clung so very much to the trade in ounce-pearls that they thought of no other business."
+  },
+  {
+   "start": "אלזו איזט דער מרדכי הי\"ד",
+   "en": "So this Mordekhai, may God avenge his blood, travelled to Danzig and began to buy pearls and sent them here, and he also bought very well, so that there was a fine profit on them. This Mordekhai, may God avenge his blood, was a young man of marriageable age and did not want to stay longer in Danzig; he wanted to take a wife. So he came here and right away had a betrothal contract drawn up with the daughter of Lang Nathan, of blessed memory, and had the wedding date set for only half a year later."
+  },
+  {
+   "start": "בעלי זצ\"ל האט האבן וואלין",
+   "en": "My husband, of blessed memory, wanted him in the meantime, until the time of his wedding, to go back to Danzig; but for our many sins it was a decree from heaven that he did not want to go to Danzig, and he said: \"There is not even half a year left until my wedding; before I travel there and back the time will pass away. I want to travel into Germany and buy wine.\" Then my husband, peace be upon him, said: \"How do you hit upon buying wine? I desire to have no share in your wine business.\" Then Mordekhai, may God avenge his blood, said: \"If you want no share in it, I will buy on my own with my own money.\""
+  },
+  {
+   "start": "אויב בעלי זצ\"ל זולכיש שונט",
+   "en": "Although my husband, of blessed memory, did not like this at all and talked to him with every argument, gently and harshly, for our many sins nothing would help, and he had set his mind so firmly on this sad journey that no one could hold him back from it. My husband, of blessed memory, sent his future father-in-law to him to speak with him and hold him back from the ill-fated journey, but nothing would help; he had put it so firmly into his head that no one could turn him from it. And it seems that the good man had to make room for others; for if God had spared his life, perhaps Reb Yuda and Yissakhar Katz would not have come to their wealth, as will follow further on."
+  },
+  {
+   "start": "אלזא וויא שונט גישריבן זיך",
+   "en": "So, as already written, Mordekhai, may God avenge his blood, would not let himself be talked out of it, and my husband, of blessed memory, also did not want to enter into partnership with him in the wine trade. So he set out on his own account alone and took about six hundred Reichsthalers with him. When he came to Hanover he gave his money to my brother-in-law Reb Lipman, so that he should remit the money to him at the place where he intended to go and buy wine. Now when he wanted to set out from Hanover, he had to go by way of Hildesheim; and he, may God avenge his blood, was a very thrifty man, so that he could not bring himself to travel from Hanover to Hildesheim by the post-coach—or rather, the Omnipresent, blessed be He, would not have it so. Thus he went on foot, for Hanover is only three miles' journey from Hildesheim; so he walked alone on foot to Hildesheim."
+  },
+  {
+   "start": "וויא ער פאר הילדסום קומט",
+   "en": "When he came before Hildesheim, not a Sabbath-limit's distance from it, a peasant—a gamekeeper—met him and said to him: \"Jew, give me a tip or I'll shoot you dead!\" Mordekhai, may God avenge his blood, laughed at him, for between Hanover and Hildesheim it is as safe as between Hamburg and Altona. Then the gamekeeper said to him again: \"You Jewish carrion, what are you thinking about so long? Say yes or no!\" Finally the gamekeeper took his gun and shot Mordekhai, may God avenge his blood, right in the head, so that he fell down on the spot and was dead."
+  },
+  {
+   "start": "נון איזט עש אויף דען",
+   "en": "Now on that road it is never quiet for a quarter of an hour, and yet for our many sins it had to happen so unluckily that no passers-by were there. Thus the honest, brave, upright young man had to meet his end and lose his young years there, and instead of his wedding and day of honour had to creep into the dark earth, and so blamelessly too! My God, when I still think of it, my hair stands on end; for he was a truly pious, good, God-fearing lad, and had God granted him his life he would have come to great things, and it would have been well for us too. God knows how heartily it grieved me and my husband, of blessed memory, and what sorrow we suffered, as will follow further on."
+  },
+  {
+   "start": "וויא ער נון ניט לנג",
+   "en": "Now when he had not lain there long, weltering in his young blood, people came out from Hildesheim and found him in such misery, for our many sins, and recognized him at once, for he was very well known in the whole region. So they attended to him and brought him at once to burial. What sorrow and lamentation there was in the whole region cannot be sufficiently described; but what could all that help? His young years were gone."
+  },
+  {
+   "start": "מאן האט עש פון הנוביר",
+   "en": "People wrote of it to us at once from Hanover and Hildesheim, for they knew well that he, may God avenge his blood, had been in partnership with us, and supposed that he had much of ours with him; but he had nothing with him except a few Reichsthalers for travel-money. Now when we received the letters I was pregnant with my daughter Mate, peace be upon him. One can well imagine what a fright my husband, of blessed memory, and I took, and what grief we had; for, as already mentioned, he was a very pious, honest man, and we could have carried on a great business with him."
+  },
+  {
+   "start": "נון אלי דינגין וואז גישעהין",
+   "en": "Well, in all things, what has happened cannot be changed, and especially where deaths are concerned, one must leave everything to the Most High. Although much inquiry was made both in Hanover and in Hildesheim, as people meant to take vengeance, nothing was accomplished, for the murderer, may his name be blotted out, ran away and has not been seen since then either. May the Lord avenge his blood along with the other martyrs and pious ones!"
+  },
+  {
+   "start": "אלזו האבין מיר קיינין גיהאט,",
+   "en": "So we had no one whom we could use for such business. But a short time passed, and the prominent Reb Yuda Berliner came here with Reb Yaakov Iberlen of Kirchhain. This Reb Yaakov was a matchmaker, and had proposed to the aforesaid Reb Yuda the daughter of Pinḥas Harburg. Well, this was not destined by the Omnipresent, blessed be He; through whom it was broken off I do not know. So this Reb Yuda was a guest in my house for some time, for he was related by marriage to my husband, of blessed memory: this Reb Yuda was second cousin to my brother-in-law Reb Lipman."
+  },
+  {
+   "start": "וויא ער נון איזהו שבועות",
+   "en": "Now when he had been with us for several weeks, he pleased us [very] well in every respect: he was a fine Talmudic scholar, and also knew how to talk nicely in matters of business, and was also very clever. So my husband, of blessed memory, said to me: \"Gliklekh, what do you think if we take the young man into our service and send him to Danzig? I take him for a clever young man.\" Then I said to my husband, of blessed memory: \"I too have already thought of it several times; after all, we must have someone again.\" So we spoke with him, and he was at once agreeable, and not eight days later he travelled to Danzig."
+  },
+  {
+   "start": "וואז ער אצלו גיהאט האט",
+   "en": "What he had with him, which was all he owned, consisted of amber worth about twenty or thirty Reichsthalers; he left this with my husband, of blessed memory, so that he should sell it or keep it safe for him. Now, my dear children, see how, when the faithful God wishes to help someone, He can make much out of little, and how out of that small capital, which was literally nothing, Reb Yuda came to such great wealth and became such a great man."
+  },
+  {
+   "start": "אלזו איזט ר' יודא זמן",
+   "en": "So Reb Yuda was in Danzig for some time and did good business, namely, he bought nothing but ounce-pearls. Yet business was not very brisk; besides, credit in Hamburg was not yet as large as it is now, and we were still young people who did not have such great wealth. Still, we provided him with letters of credit and at times also sent him bills of exchange, so that he had no lack of money. Thus he was there for about two years and then came back out; my husband, of blessed memory, settled accounts with him and gave him eight or nine hundred Reichsthalers as his share of the profits. With this he travelled to Hanover and stayed in that neighbourhood, wanting to make a match."
+  },
+  {
+   "start": "צווישן דעסין בין איך אין",
+   "en": "Meanwhile I was brought to bed with my daughter Mate, peace be upon her; she was a very beautiful child, as will follow further on. At that same time people began to talk of Shabtai Tzvi; but \"woe unto us, for we have sinned\" [Lam 5:16] that we did not live to see it—such as we heard tell of and such as we firmly imagined to ourselves! When I think of the repentance that was done by young and old, it is not to be described, though it is known and famous throughout the whole world."
+  },
+  {
+   "start": "אה רבש\"ע אין דער צייט",
+   "en": "O Master of the Universe! At that time when we hoped that You, merciful God, would have mercy on Your poor people Israel and redeem us, we hoped just like a woman who sits upon the birthing-stool and labours with great pains and travail, and thinks that after all her pains and travail she will be gladdened with her child; but after all her pains and travail nothing else comes than that she brings forth wind [Isa 26:18]. So too, my great God and King, did it happen to us: we brought forth, and all Your dear servants and children exerted themselves greatly with prayer, repentance and charity throughout the whole world, and Your dear people Israel sat upon the birthing-stool and thought that after all their hard repentance, prayer and charity, having sat for two or three years upon the birthing-stool—afterwards nothing but wind came forth!"
+  },
+  {
+   "start": "לא די דאז מיר האבין",
+   "en": "Not only were we not worthy to see the child for which we had exerted ourselves so greatly and had come so far that we held ourselves quite assured, but for our many sins we remained stuck fast! My God and Lord, even because of this Your people Israel do not despair, and hope daily for Your mercy that You will redeem them; \"even though he tarry, I will wait daily for his coming.\" When it is Your holy will, You will surely remember Your people Israel."
+  },
+  {
+   "start": "דיא שמחה וואז גיוועזין איזט",
+   "en": "The joy there was whenever letters were received is not to be described. Most of the letters that came were received by the Sephardim; so they always went with them into their synagogue and read them there, and Ashkenazim, young and old, went into their synagogue too. And the young men of the Portuguese always dressed in their best clothes, and each one tied a broad green silk ribbon around himself—that was Shabtai Tzvi's livery. Thus they all went \"with timbrels and with dances\" [Exod 15:20] into their synagogue, and with a joy like the joy of the Water-Drawing Festival they read the letters."
+  },
+  {
+   "start": "טייליש האבין נעביך אל דאז",
+   "en": "Some, poor souls, sold all they had, house and home and everything, hoping that any day they would be redeemed. My father-in-law, peace be upon him, lived in Hameln; so he broke up his household there and left his home and house and household goods, full of all good things, all standing, and moved to the holy community of Hildesheim to live. And he sent to us here in Hamburg two large barrels with all kinds of linen, and in them were all kinds of foodstuffs, such as peas, [beans,] dried meat, and other sundry provisions of plum-butter and dried fruit-slices—everything of the sort that keeps; for the good man, peace be upon him, thought that people would simply sail from Hamburg to the Holy Land. These barrels stood in my house for well over a year; finally they were afraid that the dried meat and other things would spoil, so they wrote to us that we should open the barrels and take out whatever foodstuffs were in them, so that the linen underneath should not be spoiled. Thus they stood for a good three years, and he always thought he would use them for his journey; but it did not yet please the Most High."
+  },
+  {
+   "start": "מיר ווישן וואול דאז עש",
+   "en": "We know well that the Most High has promised it to us, and if we were wholly pious from the bottom of our hearts and were not so wicked, I know for certain that the Omnipresent would have mercy upon us—if only we would keep \"You shall love your neighbour as yourself\" [Lev 19:18]. But may God have mercy on how we keep that! The envy, the groundless hatred that is among us can do no good. Yet still, You dear Lord God, what You have promised us You will kingly and graciously keep; even though because of our sins it is delayed so long, we shall surely have it when Your appointed time comes. And for this we will hope, and pray to You, great God, that You may one day gladden us with the complete redemption. So for this time I will close with this subject and begin again."
+  },
+  {
+   "start": "וויא איך נון עם בתי",
+   "en": "Now while I was lying-in with my daughter Mate, in Hamburg people began to whisper as though, may it not come upon you, the plague, Heaven forbid, were in the town. Finally it gained the upper hand, so that three or four Jewish houses, for our many sins, became infected, and literally all who were in them died out, so that those houses stood almost empty. It was a time of great trouble and misery when, may the Merciful One save us, they dealt so miserably with the dead."
+  },
+  {
+   "start": "אלזו זענין דיא מיינשטין ב\"ב",
+   "en": "So most of the householders moved from Hamburg to Altona. And people had several thousand Reichsthalers' worth of pledges out among the townsfolk, of ten Reichsthalers up to thirty Reichsthalers and even a hundred Reichsthalers—for when one was in the pawnbroking business, one had to lend on pledges of eight shillings just as well as on pledges of twenty Reichsthalers. Thus the plague, Heaven forbid, was throughout the whole town, and we had no peace from the people; even though we knew that they were infected, we still had to let them redeem their pledges, and even if we had moved to Altona, they would have come after us there."
+  },
+  {
+   "start": "אלזו האבין מיר זיך ריזילפירט",
+   "en": "So we resolved to travel to Hameln with our little children, for my father-in-law, of blessed memory, lived there at that time. So we set out from Hamburg right on the day after Yom Kippur, and arrived in Hanover one day before the festival of Sukkot. We were guests in the house of my brother-in-law, our teacher Rabbi Avraham, who at that time still lived in Hanover; and they would not let us travel on, because it was so close to the festival. So we stayed over Sukkot in Hanover. I had with me my daughter Tzipor, may she live, who was a child of four years, and my son Nathan, may he live, two years old, and my baby Mate, peace be upon her, about eight weeks old. My brother-in-law Reb Leib of Hanover had invited us for the first days of Sukkot, and the synagogue was in the house of the aforesaid Reb Leib."
+  },
+  {
+   "start": "אם י\"ט וויא בעלי זצ\"ל",
+   "en": "On the festival, on the morrow, while my husband, of blessed memory, was in the synagogue, I was downstairs in the room, wanting to dress my daughter Tzipor. I must write of a small mishap which we had in the lifetime of my husband, of blessed memory, along with other heavy cares besides, of which one often cannot speak—and especially now, for our many sins, to whom shall I lament it or to whom shall I tell it now? We have no one \"upon whom we can rely except our Father in heaven\" [m.Sotah 9:15]; may He be our help and the help of all His people Israel, and \"gladden us according to the days wherein we have been afflicted\" [Ps 90:15]!"
+  },
+  {
+   "start": "צווארין בחייו של בעלי זצ\"ל",
+   "en": "To be sure, in the lifetime of my husband, of blessed memory, we also had cares enough now and then with the trouble of raising children—some that one can tell of, and some that one may not or cannot tell of; but my dear friend could talk all my troubles out of my mind, and when I had all my troubles, with his words of comfort everything came lightly to me. But now, who is my comforter? Who now talks my heavy thoughts out of my sorrowful heart?—just as my dear, beloved friend also said in his death-agony, not half an hour before the departure of his pure soul, when my pious mother fell across his bed shedding tears and said to him: \"My dear son-in-law, will you say or command nothing to me?\" He answered: \"My dear mother, I know nothing to say or to command, except: comfort my sorrowful Gliklekh!\" With that he would speak no further worldly words at all, as will follow further on in its proper place. Who now is my comforter? To whom shall I now lament my bitter distress, and where shall I turn or betake myself? For our many sins, at present I am literally drowning in my troubles and heavy thoughts."
+  },
+  {
+   "start": "מיר האבין יוא מעניכי אן",
+   "en": "We did indeed have many mishaps, just as the following too was a great trouble, which the great, gracious God in kindness and mercy soon turned away from us. And to begin again where I left off: as I was dressing my daughter Tzipor, may she live, the child writhed greatly when I touched her. So I said: \"Tzipor dear, what ails you?\" The child said: \"Mama dear, under my arm it hurts me very much.\" So I looked to see what ailed the child, and the child had a boil under her arm. I had my maidservant with me; now my husband, of blessed memory, had had a small boil on himself, and a barber-surgeon in Hanover had put a little plaster on it for him. So I said to the maid: \"Go to Ḥayim—he is upstairs in the synagogue—and ask him which barber-surgeon he went to and where he lives; go there with the child and have a plaster put on her.\" I thought of nothing bad."
+  },
+  {
+   "start": "דיא מייט גיט אין דער",
+   "en": "The maid went into the synagogue and asked my husband, of blessed memory, where the barber-surgeon lived, and he, peace be upon him, told her where he lived. Now one had to go through the women's synagogue when one wanted to go into the men's synagogue. As the maid was about to go out, my sisters-in-law Yente, Sulka and Esther, peace be upon her, were sitting in the synagogue and asked the maid: \"What were you doing in the men's synagogue?\" The maid too spoke quite simply, also thinking of nothing bad: \"Our child has a boil under her arm, so I asked my master which barber-surgeon he had his boil healed by, as I want to go there with the child too.\""
+  },
+  {
+   "start": "דיא ווייבר ארשראקין זיך תכף",
+   "en": "The women were at once mightily terrified, since they were in any case great cowards in such matters, and because we had come from Hamburg out of such a danger; so they put their heads close together and talked about it. Now there was also in the synagogue a visitor, an old Polish woman; she too heard the news and saw how my aforesaid sisters-in-law were so terrified. So she said to the women: \"Do not be frightened, it will be nothing. I dealt with such matters for a good four years; if you wish, I will go down and examine the little girl, and tell you at once whether it is dangerous, Heaven forbid, and I will tell you what you should do.\" They said: \"Yes, for mercy's sake go down and look carefully, so that we do not endanger ourselves, Heaven forbid!\""
+  },
+  {
+   "start": "איך האב פון דיא שמועות",
+   "en": "I knew nothing at all of this talk. The old Polish woman came down and said: \"Where is the little girl?\" I said: \"Why?\" \"Oh,\" said she, \"I am a healer; I want to give the little girl something so that she will soon get better.\" I thought of no harm, and brought the child to her. She examined the child, and ran away from the child and ran back upstairs to the women, and raised an outcry and said to the women: \"Flee away, all of you, whoever can flee and run! For you have, for our many sins, the true plague in the house; the little girl has, for our many sins, the true pestilence, Heaven forbid, upon her!\""
+  },
+  {
+   "start": "נון קן מאן זיך וואול",
+   "en": "Now one can well imagine what a panic there was, and what wailing there was among the women, especially among such great cowards! Women and men all ran out of the synagogue—and, for our many sins, ran out during the best prayers on the holy festival—and at once took the maid with the child and thrust them out of doors, and no one would take them into a house or let them go in. One can well imagine how we must have felt!"
+  },
+  {
+   "start": "איך האבי אליש גיהיילט אונ'",
+   "en": "I wept and screamed and begged for God's sake, saying: \"Good people, have fear of God for what you are doing! Nothing ails my child; why, you see well that my child, praise be to God, is fresh and healthy! The child, poor thing, had a running sore on her head; before my departure from Hamburg I put ointment on it, and the humour drew from her head into the boil. If, Heaven forbid, someone has such a thing on him, he has ten kinds of symptoms on him; see, my child is running around in the street and eating a white roll out of her hand!\" But all that was of no avail, and they said: \"For our many sins, if this should come to light and our Duke, may his glory be exalted, should learn of it—that in his capital city there should be such a thing, Heaven forbid—what misery it would cause!\" And the old woman stood up to my face and said she would stake her neck on it if the child did not have something bad upon her."
+  },
+  {
+   "start": "וואש האבין מיר טוהן זאלין",
+   "en": "What were we to do? I begged: \"For mercy's sake, let me stay with the child! Wherever my child stays, I want to stay too; only let me go out to her!\" That too they would not allow. In short, my brother-in-law our teacher Rabbi Avraham Segal, my brother-in-law Reb Lipman, and my brother-in-law Reb Leib at once sat down in council together with their wives as to what was to be done—where to put the maid with the child, and how everything might remain secret from the authorities, may their glory be exalted; for we would have stood in great danger, Heaven forbid, if, Heaven forbid, the Duke should learn anything of it."
+  },
+  {
+   "start": "אלזו איזט עש דאר בייא",
+   "en": "So it was decided that the child and the maid should be dressed in old, torn clothes and should go to a village that was within a Sabbath-limit of Hanover—this village was called Peinholz—and should lodge themselves in a peasant's house, and say that the Jews in Hanover had not wanted to take them in over the festival because they already had so many poor people, and had not wanted to let them into Hanover; so they wanted to stay with them in the village over the holidays, and would pay them for their trouble. \"And we know for certain that they will send us food and drink from Hanover, for they will not leave us over the holidays without food and let us suffer hunger.\""
+  },
+  {
+   "start": "בהנוביר איזט איין אלטיר מאן",
+   "en": "In Hanover there was an old man, a Pole, staying as a visitor; they hired him and the aforesaid old Polish woman, so that the two of them should stay with them for a few days until one saw how it turned out. The two of them, however, would not budge from the spot unless they were given thirty Reichsthalers in cash for putting themselves into such danger. So my brother-in-law our teacher Rabbi Avraham, my brother-in-law Reb Lipman, and my brother-in-law Reb Leib sat down in council with the teacher in Hanover, who was also a great Talmudic scholar, and studied the question whether one may profane the festival by giving him money on the festival; and together they agreed that the money should be given to them, for they said it was a time of danger,"
+  }
+ ],
+ "glosses": {
+  "74.1": "vorgeschossen — advanced (money)",
+  "74.2": "F reads: What joy my husband, of blessed memory, had, and what a distinguished circumcision feast my husband, of blessed memory, made, is not to be described; may the Holy One, blessed be He, grant that we live to see many joys in all our children.",
+  "74.3": "alle, die das lesen — all who read this; see Grünbaum, loc. cit., 43 f.",
+  "75.1": "besprochen — discussed, talked over",
+  "75.2": "Unzen — ounces (i.e. ounce-pearls, small pearls sold by weight)",
+  "75.3": "Creditbrief — letter of credit",
+  "76.1": "seinen zukünftigen Schwiegervater — his future father-in-law",
+  "76.2": "Raum machen — to make room, clear the way",
+  "77.1": "gezähmt = über sich gebracht hat — brought himself (to do it), indulged himself",
+  "77.2": "Trinkgeld — tip, drink-money",
+  "77.3": "= sich schicken, fügen — to happen, come about",
+  "77.4": "Ehrentag — day of honour (wedding day)",
+  "77.5": "und noch dazu so schuldlos — and so blamelessly too",
+  "78.1": "Wehklagen — lamentation, wailing",
+  "78.2": "Zehrgeld — travel-money, spending-money for the road",
+  "78.3": "Todesfälle — deaths, fatal cases",
+  "78.4": "= seither, seit damals — since then, since that time",
+  "78.5": "? Kirchhain — Kirchhain (?)",
+  "79.1": "Jost Liebmann, the court jeweller of the Great Elector, was the cousin of the Hanoverian chamber-agent Leffmann Behrens, i.e. Liepman Cohen, since Lea, Liepman's mother, was a sister of Jost's father Elieser Liepman of Göttingen; see Landshuth, Toledot Anshei ha-Shem, p. 2.",
+  "79.2": "On the study-house (Klaus) which Jost Liebmann later maintained in Berlin, see Kaufmann, Die letzte Vertreibung, 217 n. 2.",
+  "79.3": "däucht — seems, appears (to you); what do you think",
+  "80.1": "= חלוף כתבים Wechselbriefe — bills of exchange",
+  "80.2": "da herum = in dieser Gegend — around there, in that neighbourhood",
+  "80.3": "Gebärstuhl — birthing-stool; see Grünbaum, loc. cit., 116.",
+  "81.1": "darum gemüht — laboured, exerted ourselves for it",
+  "81.2": "breites — broad, wide",
+  "81.3": "Livrei = Livrée — livery",
+  "82.1": "Cf. Schudt II, 41; Naḥalat Shiva II, Responsum 81; Kaufmann, loc. cit., 93.",
+  "82.2": "gehofft — hoped",
+  "82.3": "Erbsen, Dörrfleisch — peas, dried meat",
+  "82.4": "Grämpel [= Kram] — Speise von Quetschich, d. h. wohl Pflaumenmus und Schnitz = geschnittenem Backobst — sundry provisions of plum-butter (Quetschich) and sliced dried fruit (Schnitz)",
+  "82.5": "wahren = halten — to keep, last without spoiling",
+  "82.6": "unter uns — among us",
+  "83.1": "von der Materie = von diesem Gegenstande — from this subject, matter",
+  "83.2": "mummeln [= munkeln], als wenn, behüte (= לא עליכם) die Pest בר מנן — to whisper/rumour, as though, Heaven forbid (may it not come upon you), the plague, far be it from us",
+  "84.1": "nahe — near, close",
+  "84.2": "gepreit = eingeladen — invited; see Grünbaum, loc. cit., 35, 111.",
+  "84.3": "ankleiden — to dress",
+  "84.4": "Niemand — no one",
+  "85.1": "als wie — just as",
+  "85.2": "Todesnöthen — death-agony, throes of death",
+  "85.3": "= angerührt — touched",
+  "85.4": "= was fehlt dir? — what ails you? what is the matter with you?",
+  "85.5": "Schwär = Geschwür — boil, abscess",
+  "86.1": "ohnehin — in any case, besides",
+  "86.2": "Polakin — Polish woman",
+  "86.3": "hervor — down / out (here: go down)",
+  "87.1": "עיפוש = Pest — pestilence, plague",
+  "87.2": "Stute = Weissbrot — white bread, white roll",
+  "88.1": "etwas Böses — something bad (i.e. the plague)",
+  "88.2": "Peinholz — Peinholz (name of a village)",
+  "88.3": "Bauernhaus — peasant's house, farmhouse",
+  "88.4": "halten = also — so, thus (particle)",
+  "88.5": "abläuft — turns out, ends",
+  "89.1": "derentwegen — on their account, for that reason",
+  "89.2": "weher — more painful, worse",
+  "89.3": "zugekommen — happened, come about",
+  "89.4": "wie einer Bettlerin — like a beggar-woman",
+  "89.5": "Hudelcher = Lappen, Hadern — rags, tatters"
+ },
+ "notes": {},
+ "raw_answer": ""
+}

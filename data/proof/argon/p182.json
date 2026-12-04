@@ -1,0 +1,63 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 182,
+ "width": 2000,
+ "seconds": 23.6,
+ "cost": 0.019388,
+ "usage": {
+  "prompt_tokens": 2522,
+  "completion_tokens": 465,
+  "total_tokens": 2987,
+  "cost": 0.019388,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019388,
+   "upstream_inference_prompt_cost": 0.010088,
+   "upstream_inference_completions_cost": 0.0093
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "קרומבאך), נון בעלי זצ\"ל האט זיך אל צו גישווינד גיריזילפירט",
+   "fixed": "קרומבאך1), נון בעלי זצ\"ל האט זיך אל צו גישווינד גיריזילפירט",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 9,
+   "ocr": "קרומבאך) גיהאט, אביר איאיר איך דיא כתבים מבעלי זצ\"ל",
+   "fixed": "קרומבאך4) גיהאט, אביר איאיר איך דיא כתבים מבעלי זצ\"ל",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 22,
+   "ocr": "דעסין בין איך אים מיט גרושיר שווארמוט') אנטקיגן גאנגין",
+   "fixed": "דעסין בין איך אים מיט גרושיר שווארמוט5) אנטקיגן גאנגין",
+   "conf": "high",
+   "why": "footnote number 5 read as '"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Mose Sohn des Abraham Grumbach d. i. Krumbach-Schwab in Metz",
+  "2) Cleve",
+  "3) Elia Emmerich-Gomperz",
+  "4) Abraham Grumbach-Schwab, der Gründer der Metzer Talmud-klause (s. Revue des études juives 8, 260), war durch seine Frau Agathe der Schwiegersohn des Elia Gomperz in Cleve; seine Tochter, die gelehrte Gattin Samuel Weissbach's, des Rabbiners von Colmar schrieb 1706 cod. Gunzbourg 765.",
+  "5) Schwermuth."
+ ],
+ "raw_answer": ""
+}

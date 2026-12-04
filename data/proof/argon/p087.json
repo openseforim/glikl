@@ -1,0 +1,95 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 87,
+ "width": 2000,
+ "seconds": 20.1,
+ "cost": 0.030684,
+ "usage": {
+  "prompt_tokens": 2701,
+  "completion_tokens": 994,
+  "total_tokens": 3695,
+  "cost": 0.030684,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.030684,
+   "upstream_inference_prompt_cost": 0.010804,
+   "upstream_inference_completions_cost": 0.01988
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "אונ' זאניט צו דיא ווייבר פלינט אלי הין וועק ווער נור פלינין",
+   "fixed": "אונ' זאגיט צו דיא ווייבר פליגט אלי הין וועק ווער נור פליגין",
+   "conf": "high",
+   "why": "זאגיט (ג not נ), פליגט (ג not נ), פליגין (ג not נ)"
+  },
+  {
+   "line": 5,
+   "ocr": "אונ' לויפין קאן דען איר העט בעו'ה דען רעכטין דבר אים",
+   "fixed": "אונ' לויפין קאן דען איר העט בעו\"ה דען רעכטין דבר אים",
+   "conf": "high",
+   "why": "בעו\"ה has double quote, not single"
+  },
+  {
+   "line": 6,
+   "ocr": "הויז, דאז מיידלי האט בעו\"ה דען רעכטין איפוש') ב\"מ אן זיך,",
+   "fixed": "הויז, דאז מיידלי האט בעו\"ה דען רעכטין איפוש1) ב\"מ אן זיך,",
+   "conf": "high",
+   "why": "איפוש1) footnote number 1, not apostrophe"
+  },
+  {
+   "line": 7,
+   "ocr": "נון קן מאן זיך וואול נידענקן וואז דאז פאר איין בהלה איזט",
+   "fixed": "נון קן מאן זיך וואול גידענקן וואז דאז פאר איין בהלה איזט",
+   "conf": "high",
+   "why": "גידענקן (ג not נ)"
+  },
+  {
+   "line": 14,
+   "ocr": "וואול מ(ס)ש)יג זיין וויא אונש צו מוט מוז זיין גיוועזין, איך",
+   "fixed": "וואול מ(ס)[ש]יג זיין וויא אונש צו מוט מוז זיין גיוועזין, איך",
+   "conf": "high",
+   "why": "מ(ס)[ש]יג has square brackets around ש"
+  },
+  {
+   "line": 21,
+   "ocr": "גיצאגין ווען ח\"ו אייניר זוא וואז אן זיך האט ער י' ארלייא",
+   "fixed": "גיצאגין ווען ח\"ו אייניר זוא וואז אן' זיך האט ער י' ארלייא",
+   "conf": "high",
+   "why": "אן' has an apostrophe/stroke after ן in print"
+  },
+  {
+   "line": 23,
+   "ocr": "הרומיר אונ' עסט איין שטוטין) אויז דער האנד, אביר דאז",
+   "fixed": "הרומיר אונ' עסט איין שטוטין2) אויז דער האנד, אביר דאז",
+   "conf": "high",
+   "why": "שטוטין2) missing footnote number 2"
+  },
+  {
+   "line": 27,
+   "ocr": "חיו זיין זולט וואש פאר איין אילינד זולטי עש געבין, אונ'",
+   "fixed": "ח\"ו זיין זולט וואש פאר איין אילינד זולטי עש געבין, אונ'",
+   "conf": "high",
+   "why": "ח\"ו (quote mark, not י)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) עיפוש = Pest",
+  "2) Stute = Weissbrot."
+ ],
+ "raw_answer": ""
+}

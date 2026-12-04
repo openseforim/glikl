@@ -1,0 +1,69 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 277,
+ "width": 2000,
+ "seconds": 10.2,
+ "cost": 0.0205,
+ "usage": {
+  "prompt_tokens": 2575,
+  "completion_tokens": 510,
+  "total_tokens": 3085,
+  "cost": 0.0205,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0205,
+   "upstream_inference_prompt_cost": 0.0103,
+   "upstream_inference_completions_cost": 0.0102
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 13,
+   "ocr": "חייב גיוועזין ויאור פיר איך שבח והודיה להמקום בין דאז",
+   "fixed": "חייב גיוועזין וואור פיר איך שבח והודיה להמקום בין דאז",
+   "conf": "high",
+   "why": "ויאור -> וואור (ו/י)"
+  },
+  {
+   "line": 23,
+   "ocr": "קורטץ טון אוג' לאחר זה אין מיין קינדר הענט פאלין אביר",
+   "fixed": "קורטץ טון אונ' לאחר זה אין מיין קינדר הענט פאלין אביר",
+   "conf": "high",
+   "why": "אוג' -> אונ' (ג/נ)"
+  },
+  {
+   "line": 24,
+   "ocr": "דאש אלי האט מיר ניט גיחאלפין איך האב מוזין בעו\"ה אין",
+   "fixed": "דאש אלי האט מיר ניט גיהאלפין איך האב מוזין בעו\"ה אין",
+   "conf": "high",
+   "why": "גיחאלפין -> גיהאלפין (ח/ה)"
+  },
+  {
+   "line": 26,
+   "ocr": "דאר איך מיך פיר ביזורגיט האב) אויב איך שונט ניקש דרצו",
+   "fixed": "דאר איך מיך פיר ביזורגיט האב4) אויב איך שונט ניקש דרצו",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) s. oben p. 9 ff.",
+  "2) berühmt",
+  "3) Job 3, 25",
+  "4) vor der ich gefürchtet."
+ ],
+ "raw_answer": ""
+}

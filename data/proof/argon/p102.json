@@ -1,0 +1,92 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 102,
+ "width": 2000,
+ "seconds": 14.9,
+ "cost": 0.025964,
+ "usage": {
+  "prompt_tokens": 2621,
+  "completion_tokens": 774,
+  "total_tokens": 3395,
+  "cost": 0.025964,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025964,
+   "upstream_inference_prompt_cost": 0.010484,
+   "upstream_inference_completions_cost": 0.01548
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "דאז זיא גין ווערן ביזקין אויזם טור') דער נאך ווערדין זיא",
+   "fixed": "דאז זיא גין ווערן ביזקין אויזם טור1) דער נאך ווערדין זיא",
+   "conf": "high",
+   "why": "טור1) instead of טור')"
+  },
+  {
+   "line": 11,
+   "ocr": "האגין) איזט איין גנצי מייל לנג אונ' אים גנצין לנד איזט קיין",
+   "fixed": "האגין2) איזט איין גנצי מייל לנג אונ' אים גנצין לנד איזט קיין",
+   "conf": "high",
+   "why": "האגין2) instead of האגין)"
+  },
+  {
+   "line": 12,
+   "ocr": "בעשיר ברייא האן3) אליש אין דען זעלביגין דארף אלז מיין",
+   "fixed": "בעשיר ברייא האן3) אליש אין דען זעלביגין דארף אלזו מיין",
+   "conf": "high",
+   "why": "אלזו instead of אלז"
+  },
+  {
+   "line": 18,
+   "ocr": "יאקאב אביר דער ניט קומין איזט יאקב גיוועזין) אלזו זעני",
+   "fixed": "יאקאב אביר דער ניט קומין איזט יאקב גיוועזין4) אלזו זעני",
+   "conf": "high",
+   "why": "גיוועזין4) instead of גיוועזין)"
+  },
+  {
+   "line": 19,
+   "ocr": "מיר פורט גיפאהרין ביז קין איין פאס') איזט ב' פרסאות מהנוביר",
+   "fixed": "מיר פורט גיפאהרין ביז קין איין פאס5) איזט ב' פרסאות מהנוביר",
+   "conf": "high",
+   "why": "פאס5) instead of פאס')"
+  },
+  {
+   "line": 20,
+   "ocr": "דאר מאן מוז מיכס') געבין אלזו זאגט דער פאשטיליאן דער",
+   "fixed": "דאר מאן מוז מיכס6) געבין אלזו זאגט דער פאשטיליאן דער",
+   "conf": "high",
+   "why": "מיכס6) instead of מיכס')"
+  },
+  {
+   "line": 21,
+   "ocr": "דיא פאשט פירט היר מוז מאן מיכם געבין אלז האב איך",
+   "fixed": "דיא פאשט פירט היר מוז מאן מיכס געבין אלזו האב איך",
+   "conf": "high",
+   "why": "מיכס instead of מיכם, אלזו instead of אלז"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) bis ausser dem Thor",
+  "2) Langenhagen",
+  "3) Breihahn, Weizenbier",
+  "4) aber wer nicht gekommen, ist Jakob gewesen",
+  "5) Einpass",
+  "6) Mauth."
+ ],
+ "raw_answer": ""
+}

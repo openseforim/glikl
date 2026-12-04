@@ -1,0 +1,10 @@
+p. 118
+   1 [high] spurious OCR line (dust specks above the page)
+     OCR:   :
+     Argon: 
+   5 [high] missing footnote number 2 before )
+     OCR:   גירייזט אלזו ער לשם גיוועזן אצל אחיו מהור"ר איציק זצ"ל)
+     Argon: גירייזט אלזו ער לשם גיוועזן אצל אחיו מהור"ר איציק זצ"ל2)
+  15 [high] דזא -> דוא (ו not ז)
+     OCR:   והשיב יוא ברודיר דזא האשט אליש רעכט אונ' קענשט אך
+     Argon: והשיב יוא ברודיר דוא האשט אליש רעכט אונ' קענשט אך

@@ -1,0 +1,82 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 249,
+ "width": 2000,
+ "seconds": 15.3,
+ "cost": 0.02556,
+ "usage": {
+  "prompt_tokens": 2600,
+  "completion_tokens": 758,
+  "total_tokens": 3358,
+  "cost": 0.02556,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02556,
+   "upstream_inference_prompt_cost": 0.0104,
+   "upstream_inference_completions_cost": 0.01516
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "נשיקט לק\"ק פרנקפורט צו לערנין אין דער קלויז ובני ר'",
+   "fixed": "גשיקט לק\"ק פרנקפורט צו לערנין אין דער קלויז ובני ר'",
+   "conf": "high",
+   "why": "נשיקט -> גשיקט"
+  },
+  {
+   "line": 10,
+   "ocr": "מיר מיט בנך זנוויל איזט איין חתן איך לאך אונ' זאג ווען",
+   "fixed": "מיר מ\"ט בנך זנוויל איזט איין חתן איך לאך אונ' זאג ווען",
+   "conf": "high",
+   "why": "מיט -> מ\"ט"
+  },
+  {
+   "line": 15,
+   "ocr": "כ\"ד האמת שרייבן זאל וואש אים בייא דיזון שידוך דיכט3)",
+   "fixed": "ב\"ד האמת שרייבן זאל וואש אים בייא דיזון שידוך דיכט3)",
+   "conf": "high",
+   "why": "כ\"ד -> ב\"ד"
+  },
+  {
+   "line": 20,
+   "ocr": "איין חתן זיין עם בת של ר' משה באמבערנ, דער ר' משה",
+   "fixed": "איין חתן זיין עם בת של ר' משה באמבערג, דער ר' משה",
+   "conf": "high",
+   "why": "באמבערנ -> באמבערג"
+  },
+  {
+   "line": 22,
+   "ocr": "אלזו האט ניסי ר' יוסף תכף מבני ר' זנוויל גישריבן אלזו",
+   "fixed": "אלזו האט גיסי ר' יוסף תכף מבני ר' זנוויל גישריבן אלזו",
+   "conf": "high",
+   "why": "ניסי -> גיסי"
+  },
+  {
+   "line": 23,
+   "ocr": "אייט השידוך עם ב' כתבי' נגמור גיווארין אונ' הגאון מהור\"ר",
+   "fixed": "איזט השידוך עם ב' כתבי' נגמור גיווארין אונ' הגאון מהור\"ר",
+   "conf": "high",
+   "why": "אייט -> איזט"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) = בק\"ק פרנקפורט",
+  "2) Mose Brilin in Bamberg, Sohn R. Isak's, des Rabbiners von Hammelburg und Mannheim, war der Schwager Samson Wertheimers in Wien s. Kaufmann p. 79 n. 2",
+  "3) däucht."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 203,
+ "width": 2000,
+ "seconds": 11.9,
+ "cost": 0.0215,
+ "usage": {
+  "prompt_tokens": 2715,
+  "completion_tokens": 532,
+  "total_tokens": 3247,
+  "cost": 0.0215,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0215,
+   "upstream_inference_prompt_cost": 0.01086,
+   "upstream_inference_completions_cost": 0.01064
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "פרא דיא בעו\"ה פוליר בראשט') אונ' דאגות איזט זיך טון לאזט,",
+   "fixed": "פרא דיא בעו\"ה פוליר בראשט1) אונ' דאגות איזט זיך טון לאזט,",
+   "conf": "high",
+   "why": "footnote 1) instead of ')"
+  },
+  {
+   "line": 12,
+   "ocr": "זענין הייב גיוועזין וועלכיש איך צווארין וואול גווישט [האב אונ'",
+   "fixed": "זענין חייב גיוועזין וועלכיש איך צווארין וואול גווישט [האב אונ'",
+   "conf": "high",
+   "why": "חייב not הייב"
+  },
+  {
+   "line": 13,
+   "ocr": "מיר ת\"ל אך ניט באנג גיוועזין בייא דען) האב וואול גיווישט]",
+   "fixed": "מיר ת\"ל אך ניט באנג גיוועזין בייא דען2) האב וואול גיווישט]",
+   "conf": "high",
+   "why": "missing footnote number 2 before )"
+  },
+  {
+   "line": 17,
+   "ocr": "עצום חייב צו זיין אוני קיין מאה ר\"ט באר מעות בביתי",
+   "fixed": "עצום חייב צו זיין אונ' קיין מאה ר\"ט באר מעות בביתי",
+   "conf": "high",
+   "why": "אונ' not אוני"
+  },
+  {
+   "line": 23,
+   "ocr": "ליבר פרומיר פאטיר זצ\"ל זיין אפ שייר פון דיזיר זינדיגי",
+   "fixed": "ליבר פרומיר פאטיר זצ\"ל זיין אפ שייד פון דיזיר זינדיגי",
+   "conf": "high",
+   "why": "שייד not שייר"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Brest = Gebrechen",
+  "2) bei = dabei, denn",
+  "3) Bilanz."
+ ],
+ "raw_answer": ""
+}

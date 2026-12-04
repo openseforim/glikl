@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 136,
+ "width": 2000,
+ "seconds": 23.7,
+ "cost": 0.01542,
+ "usage": {
+  "prompt_tokens": 2690,
+  "completion_tokens": 233,
+  "total_tokens": 2923,
+  "cost": 0.01542,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01542,
+   "upstream_inference_prompt_cost": 0.01076,
+   "upstream_inference_completions_cost": 0.00466
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "לקצד דער בורגיר האט זיא אין גיהולט אלזו האבין זיא מיט",
+   "fixed": "לקצר דער בורגיר האט זיא אין גיהולט אלזו האבין זיא מיט",
+   "conf": "high",
+   "why": "לקצד -> לקצר (ד/ר)"
+  },
+  {
+   "line": 12,
+   "ocr": "גיהאלפין אונ' זענין ווידר אן דען אורט גיבדאכט ווארדין",
+   "fixed": "גיהאלפין אונ' זענין ווידר אן דען אורט גיבראכט ווארדין",
+   "conf": "high",
+   "why": "גיבדאכט -> גיבראכט (ד/ר)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) läugnen",
+  "2) Wandsbeck",
+  "3) changiren."
+ ],
+ "raw_answer": ""
+}

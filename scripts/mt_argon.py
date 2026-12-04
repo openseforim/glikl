@@ -28,6 +28,7 @@ MODEL, EFFORT = "google/gemini-4-argon", "low"
 SUP = str.maketrans("¹²³⁴⁵⁶⁷⁸⁹⁰", "1234567890")
 CALL = re.compile(r"(?<=[א-ת'\"׳״\].])\s?['’]?([0-9¹²³⁴⁵⁶⁷⁸⁹]{1,2})\)")
 END = 999   # last line of the page
+WORKERS = next((int(a[10:]) for a in sys.argv if a.startswith("--workers=")), 3)
 
 # name: (first (page, line), last (page, line), source, what the piece is, does it begin / end mid-text?)
 JOBS = {
@@ -199,7 +200,7 @@ def run_one(job, key):
 
 def run(jobs):
     key = KEY_FILE.read_text(encoding="utf-8").strip()
-    with ThreadPoolExecutor(len(jobs)) as ex:
+    with ThreadPoolExecutor(min(WORKERS, len(jobs))) as ex:   # many at once can exceed the key's in-flight budget (402)
         list(ex.map(lambda j: run_one(j, key), jobs))
     done = [j for j in jobs if (MT / f"{j}.argon.json").exists()]
     cost = sum(json.loads((MT / f"{j}.argon.json").read_text(encoding="utf-8")).get("cost") or 0 for j in done)
@@ -250,7 +251,7 @@ def check(job):
 if __name__ == "__main__":
     from books import BOOKS
     cmd, jobs = (sys.argv[1] if len(sys.argv) > 1 else ""), []
-    for a in sys.argv[2:]:   # a book number stands for all its pieces
+    for a in [x for x in sys.argv[2:] if not x.startswith("--")]:   # a book number stands for all its pieces
         jobs += [p[0] for p in BOOKS[int(a)]["pieces"]] if a.isdigit() and int(a) in BOOKS else [a]
     if cmd not in ("prep", "run", "check") or not jobs or any(j not in JOBS for j in jobs):
         sys.exit(__doc__ + "\nJobs: " + ", ".join(JOBS))

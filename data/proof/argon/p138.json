@@ -1,0 +1,55 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 138,
+ "width": 2000,
+ "seconds": 8.3,
+ "cost": 0.016928,
+ "usage": {
+  "prompt_tokens": 2612,
+  "completion_tokens": 324,
+  "total_tokens": 2936,
+  "cost": 0.016928,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016928,
+   "upstream_inference_prompt_cost": 0.010448,
+   "upstream_inference_completions_cost": 0.00648
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 22,
+   "ocr": "ועליהם נאמר אין אדם מת וחצי טובתו [.[תאותו] בידונ) אויף",
+   "fixed": "ועליהם נאמר אין אדם מת וחצי טובתו [l. תאותו] בידו3) אויף",
+   "conf": "high",
+   "why": "bracket has 'l. תאותו' and footnote is 3) not נ)"
+  },
+  {
+   "line": 25,
+   "ocr": "קץ לכל עמלו') נון דיזוש איזט גיזאגט אויף לייטין דיא קינדר",
+   "fixed": "קץ לכל עמלו4) נון דיזוש איזט גיזאגט אויף לייטין דיא קינדר",
+   "conf": "high",
+   "why": "footnote 4) misread as ')"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Jebamoth f. 25 b",
+  "2) erpicht",
+  "3) Koheleth r. I, 13.",
+  "4) Koh. 4, 8."
+ ],
+ "raw_answer": ""
+}

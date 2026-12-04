@@ -1,0 +1,52 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 115,
+ "width": 2000,
+ "seconds": 21.7,
+ "cost": 0.01486,
+ "usage": {
+  "prompt_tokens": 2670,
+  "completion_tokens": 209,
+  "total_tokens": 2879,
+  "cost": 0.01486,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01486,
+   "upstream_inference_prompt_cost": 0.01068,
+   "upstream_inference_completions_cost": 0.00418
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 20,
+   "ocr": "אנשים אחי' אנחנו מיר קענין אי\"ה יותר יחדיו האנדלין",
+   "fixed": "אנשים אחי' אנחנו מיר קענין אי\"ה יותר יחריו האנדלין",
+   "conf": "high",
+   "why": "יחדיו -> יחריו (printed with ר)"
+  },
+  {
+   "line": 29,
+   "ocr": "כי מי יוכל לדין עם מי שתקיף ממנו1) אונ' איזט וויסיקליך",
+   "fixed": "בי מי יוכל לדין עם מי שתקיף ממנו1) אונ' איזט וויסיקליך",
+   "conf": "high",
+   "why": "כי -> בי (printed with ב)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Koh. 6, 10."
+ ],
+ "raw_answer": ""
+}
