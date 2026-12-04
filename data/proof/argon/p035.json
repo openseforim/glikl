@@ -1,0 +1,106 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 35,
+ "width": 2000,
+ "seconds": 22.3,
+ "cost": 0.02994,
+ "usage": {
+  "prompt_tokens": 2655,
+  "completion_tokens": 966,
+  "total_tokens": 3621,
+  "cost": 0.02994,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02994,
+   "upstream_inference_prompt_cost": 0.01062,
+   "upstream_inference_completions_cost": 0.01932
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "אלזו שטינין דיא ראשים בייא איר אוני בירידין זיך יחדיו ווען",
+   "fixed": "אלזו שטינין דיא ראשים בייא איר אונ' בירידין זיך יחדיו ווען",
+   "conf": "high",
+   "why": "אוני -> אונ'"
+  },
+  {
+   "line": 3,
+   "ocr": "נעמין זונדר נעלט אונ' דאר פון ניהן דאז האבין זיא אויף",
+   "fixed": "נעמין זונדר געלט אונ' דאר פון גיהן דאז האבין זיא אויף",
+   "conf": "high",
+   "why": "נעלט -> געלט, ניהן -> גיהן"
+  },
+  {
+   "line": 5,
+   "ocr": "פאר שטיט, אלזו איזט אבי זצ\"ל מיט דען משכון ניקומין",
+   "fixed": "פאר שטיט, אלזו איזט אבי זצ\"ל מיט דען משכון גיקומין",
+   "conf": "high",
+   "why": "ניקומין -> גיקומין"
+  },
+  {
+   "line": 10,
+   "ocr": "דאז פפאנד זאגט אבי זצ\"ל איך ניב קיין פפאנד איך מוז דאז",
+   "fixed": "דאז פפאנד זאגט אבי זצ\"ל איך גיב קיין פפאנד איך מוז דאז",
+   "conf": "high",
+   "why": "ניב -> גיב"
+  },
+  {
+   "line": 11,
+   "ocr": "נעלט ערשט האבין אלזו היבט דער אייני ראש צו דיא אנדרי",
+   "fixed": "געלט ערשט האבין אלזו היבט דער אייני ראש צו דיא אנדרי",
+   "conf": "high",
+   "why": "נעלט -> געלט"
+  },
+  {
+   "line": 15,
+   "ocr": "קרן ורבית פר המשכון אונ' זאגט איר העט) עש פיל צו",
+   "fixed": "קרן ורבית פר המשכון אונ' זאגט איר העט3) עש פיל צו",
+   "conf": "high",
+   "why": "missing footnote number 3"
+  },
+  {
+   "line": 18,
+   "ocr": "מיט זיין וועניש, נון אבי זצ\"ל האט דיא שטיף טאכטיר אצלו",
+   "fixed": "מיט זיין וועגיש, נון אבי זצ\"ל האט דיא שטיף טאכטיר אצלו",
+   "conf": "high",
+   "why": "וועניש -> וועגיש"
+  },
+  {
+   "line": 21,
+   "ocr": "שידוך מיט איר גיטאן האט גיקראגין) מן אורינ') בן ר' קלמן",
+   "fixed": "שידוך מיט איר גיטאן האט גיקראגין4) מן אוריג5) בן ר' קלמן",
+   "conf": "high",
+   "why": "missing footnote numbers 4 and 5; אורינ -> אוריג"
+  },
+  {
+   "line": 27,
+   "ocr": "גיניט וויא זיא זיטצין אונ' ניאין קומט דיא פילציל') אין דער",
+   "fixed": "גיניט וויא זיא זיטצין אונ' ניאין קומט דיא פילציל6) אין דער",
+   "conf": "high",
+   "why": "פילציל') -> פילציל6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Hast",
+  "2) Drohworten",
+  "3) habt",
+  "4) gekrogen = gekriegt, bekommen",
+  "5) Aurich",
+  "6) Pulcelle = die Magd s. Grünbaum, Jüdisch-deutsche Chrestomathie p. 175 n. 1."
+ ],
+ "raw_answer": ""
+}

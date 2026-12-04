@@ -1,0 +1,97 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 39,
+ "width": 2000,
+ "seconds": 33.6,
+ "cost": 0.027676,
+ "usage": {
+  "prompt_tokens": 2659,
+  "completion_tokens": 852,
+  "total_tokens": 3511,
+  "cost": 0.027676,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.027676,
+   "upstream_inference_prompt_cost": 0.010636,
+   "upstream_inference_completions_cost": 0.01704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "ננטצין הערטצין אויף המקו' ביה פאר לאזט דען ווערט דער",
+   "fixed": "גנטצין הערטצין אויף המקו' ב\"ה פאר לאזט דען ווערט דער",
+   "conf": "high",
+   "why": "גנטצין (ג not נ); ב\"ה (quote mark not י)"
+  },
+  {
+   "line": 2,
+   "ocr": "העכשטי ניט פאר לאזין בטחו בי\"י והי' ה' מבטחו גילובט",
+   "fixed": "העכשטי ניט פאר לאזין בטחו ביי' והי' ה' מבטחו גילובט",
+   "conf": "high",
+   "why": "ביי' (apostrophe after second י)"
+  },
+  {
+   "line": 7,
+   "ocr": "ווידר ווילין אונ' פילידלייא צרות אויף אים זענין קומין זוא",
+   "fixed": "ווידר ווילין אונ' פילירלייא צרות אויף אים זענין קומין זוא",
+   "conf": "high",
+   "why": "פילירלייא (ר not ד)"
+  },
+  {
+   "line": 10,
+   "ocr": "גישטאנדין אונ' גיהאלפין וויא איר פולגיניש1) לייאין ווערט,",
+   "fixed": "גישטאנדין אונ' גיהאלפין וויא איר פולגיניש1) לייאין ווערט.",
+   "conf": "high",
+   "why": "period at end of line"
+  },
+  {
+   "line": 17,
+   "ocr": "אביר דאז גליק וואלטי אים ניט וואול אונ' עד וואר זיך",
+   "fixed": "אביר דאז גליק וואלטי אים ניט וואול אונ' ער וואר זיך",
+   "conf": "high",
+   "why": "ער (ר not ד)"
+  },
+  {
+   "line": 20,
+   "ocr": "דיא לייט דיא עד שולדיג וואר דיא פאר קלאגטין אין פאר",
+   "fixed": "דיא לייט דיא ער שולדיג וואר דיא פאר קלאגטין אין פאר",
+   "conf": "high",
+   "why": "ער (ר not ד)"
+  },
+  {
+   "line": 23,
+   "ocr": "מאן איהם תפוס ליגין וועלכיש אך גישאך, נון [זיין]) פרום ווייב",
+   "fixed": "מאן איהם תפוס ליגין וועלכיש אך גישאך, נון [זיין]4) פרום ווייב",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 27,
+   "ocr": "זיא נון אין אירין יאמירין אונ' [וויינין]) וואר קאם צו איר איין",
+   "fixed": "זיא נון אין אירין יאמירין אונ' [וויינין]4) וואר קאם צו איר איין",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) folgendes",
+  "2) Söhne",
+  "3) hatte sich eingeschuldigt; vgl. noch bei Lessing: ich war vermuthen",
+  "4) nach F."
+ ],
+ "raw_answer": ""
+}

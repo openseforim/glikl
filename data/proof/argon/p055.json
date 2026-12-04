@@ -1,0 +1,57 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 55,
+ "width": 2000,
+ "seconds": 15.7,
+ "cost": 0.017448,
+ "usage": {
+  "prompt_tokens": 2732,
+  "completion_tokens": 326,
+  "total_tokens": 3058,
+  "cost": 0.017448,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017448,
+   "upstream_inference_prompt_cost": 0.010928,
+   "upstream_inference_completions_cost": 0.00652
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "גישטעלט אלזו קן עש קייניך רעכט בישיידן אלש מיר אודיר",
+   "fixed": "גישטעלט אלזו קן עש קייניר רעכט בישיידן אלש מיר אודיר",
+   "conf": "high",
+   "why": "קייניך -> קייניר"
+  },
+  {
+   "line": 7,
+   "ocr": "זוארטין אים ווען אייניר דאש רעכטי בישייד מיט דער ווארהייט",
+   "fixed": "ווארטין אים ווען אייניר דאש רעכטי בישייד מיט דער ווארהייט",
+   "conf": "high",
+   "why": "זוארטין -> ווארטין"
+  },
+  {
+   "line": 12,
+   "ocr": "אויך דיא ווארהייט שפרעכין ויאמר אונ' ער זאגט דער קינינ",
+   "fixed": "איך דיא ווארהייט שפרעכין ויאמר אונ' ער זאגט דער קיניג",
+   "conf": "high",
+   "why": "אויך -> איך, קינינ -> קיניג"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [],
+ "raw_answer": ""
+}

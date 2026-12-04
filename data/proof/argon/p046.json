@@ -1,0 +1,79 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 46,
+ "width": 2000,
+ "seconds": 22.5,
+ "cost": 0.021288,
+ "usage": {
+  "prompt_tokens": 2712,
+  "completion_tokens": 522,
+  "total_tokens": 3234,
+  "cost": 0.021288,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021288,
+   "upstream_inference_prompt_cost": 0.010848,
+   "upstream_inference_completions_cost": 0.01044
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "גבירט אלזו איזט דאך ניקש בעשירש) אליז דאז איך איין צו",
+   "fixed": "גבירט אלזו איזט דאך ניקש בעשירש1) אליז דאז איך איין צו",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 4,
+   "ocr": "לאף) נעם פון דען בערגיליין דאר איך אויף שטיא אונ' לאף",
+   "fixed": "לאף2) נעם פון דען בערגיליין דאר איך אויף שטיא אונ' לאף",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 12,
+   "ocr": "שטים צו אים [דאס רופֿט אין בייא זיין נאמין אונד זאגיט",
+   "fixed": "שטים צו אים [דאס רופט אין בייא זיין נאמין אונד זאגיט",
+   "conf": "high",
+   "why": "פֿ -> פ (no rafe in print)"
+  },
+  {
+   "line": 14,
+   "ocr": "פר צוייפלין אונ' דיין נשמה צו פאר דערבין, זוא גיא מאן)",
+   "fixed": "פר צוייפלין אונ' דיין נשמה צו פאר דערבין, זוא גיא מאן4)",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 20,
+   "ocr": "דיינש גלייכין צו פארין נאך אנטיוכא) זא שרייא אויף אינין",
+   "fixed": "דיינש גלייכין צו פארין נאך אנטיוכא6) זא שרייא אויף אינין",
+   "conf": "high",
+   "why": "missing footnote number 6"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Besseres",
+  "2) Zulauf",
+  "3) nach F.",
+  "4) einmal",
+  "5) ziehe",
+  "6) Antiochien",
+  "7) schleppt."
+ ],
+ "raw_answer": ""
+}

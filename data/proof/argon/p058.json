@@ -1,0 +1,107 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 58,
+ "width": 2000,
+ "seconds": 26.4,
+ "cost": 0.029696,
+ "usage": {
+  "prompt_tokens": 2634,
+  "completion_tokens": 958,
+  "total_tokens": 3592,
+  "cost": 0.029696,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029696,
+   "upstream_inference_prompt_cost": 0.010536,
+   "upstream_inference_completions_cost": 0.01916
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "ואלהי' נצב בעדת אל, אלזו האלופי' פרנסי' ומנהיגי' אליש'",
+   "fixed": "ואלהי' נצב בעדת אל, אלזו האלופי' פרנסי' ומנהיגי' אליש",
+   "conf": "high",
+   "why": "no apostrophe after אליש (it is a speck)"
+  },
+  {
+   "line": 8,
+   "ocr": "ריכט גייוארין אונ' המקום ב\"ה רשעים משפיל גיוועזין אפי'",
+   "fixed": "ריכט גיווארין אונ' המקום ב\"ה רשעים משפיל גיוועזין אפי'",
+   "conf": "high",
+   "why": "גיווארין not גייוארין (וו not יי)"
+  },
+  {
+   "line": 15,
+   "ocr": "לעבין גיוועזין, פאר) דען איציגין צו שטאנד אויב דיא לייטכיר",
+   "fixed": "לעבין גיוועזין, פאר3) דען איציגין צו שטאנד אויב דיא לייטכיר",
+   "conf": "high",
+   "why": "missing footnote number 3 in פאר3)"
+  },
+  {
+   "line": 16,
+   "ocr": "שונט באותו פעם ניט דיא העלפט גיהאט האבין וואז :י\"א",
+   "fixed": "שונט באותו פעם ניט דיא העלפט גיהאט האבין וואז דיא",
+   "conf": "high",
+   "why": "דיא (with broken ד) not :י\"א"
+  },
+  {
+   "line": 17,
+   "ocr": "לייט גאט גין זיא) לע\"ע האבין, המקום זאל עש איהנין מערין",
+   "fixed": "לייט גאט גין זיא4) לע\"ע האבין, המקום זאל עש איהנין מערין",
+   "conf": "high",
+   "why": "missing footnote number 4 in זיא4)"
+  },
+  {
+   "line": 18,
+   "ocr": "אונ' ניט מינרין) בימיהם ובימינו תושיעה יהודה וישראל",
+   "fixed": "אונ' ניט מינרין5) בימיהם ובימינו תושיעה יהודה וישראל",
+   "conf": "high",
+   "why": "missing footnote number 5 in מינרין5)"
+  },
+  {
+   "line": 24,
+   "ocr": "דען פאשטין) גיוועזין איזט אלזו האבין מיר מוזין פון כפרים",
+   "fixed": "דען פאשטין6) גיוועזין איזט אלזו האבין מיר מוזין פון כפרים",
+   "conf": "high",
+   "why": "missing footnote number 6 in פאשטין6)"
+  },
+  {
+   "line": 26,
+   "ocr": "מיר זיינין להנוביר קומין להאמיל גושריבן זולין אונש וועגין",
+   "fixed": "מיר זיינין להנוביר קומין להאמיל גישריבן זולין אונש וועגין",
+   "conf": "high",
+   "why": "גישריבן not גושריבן (י not ו)"
+  },
+  {
+   "line": 27,
+   "ocr": "שיקן להנוביר אמי ת\"י האט פאר מיינט, דאז מן תוך האמיל",
+   "fixed": "שיקן להנוביר אמי ת\"י האט פאר מיינט, דאז מן תוך האמיל",
+   "conf": "high",
+   "why": "line is right"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) geschont",
+  "2) ausgelegt",
+  "3) im Verhältniss zu",
+  "4) Gott gönn' sie = ihnen",
+  "5) mindern",
+  "6) Postwagen",
+  "7) miethen."
+ ],
+ "raw_answer": ""
+}

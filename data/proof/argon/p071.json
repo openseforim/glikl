@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 71,
+ "width": 2000,
+ "seconds": 29.4,
+ "cost": 0.022128,
+ "usage": {
+  "prompt_tokens": 2697,
+  "completion_tokens": 567,
+  "total_tokens": 3264,
+  "cost": 0.022128,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022128,
+   "upstream_inference_prompt_cost": 0.010788,
+   "upstream_inference_completions_cost": 0.01134
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "raw_answer": "",
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "אמי תי' גיכ מיט איין יונני טאכטיר אינז קינד בעט קומין",
+   "fixed": "אמי תי' ג\"כ מיט איין יונגי טאכטיר אינז קינד בעט קומין",
+   "conf": "high",
+   "why": "גיכ -> ג\"כ, יונני -> יונגי"
+  },
+  {
+   "line": 10,
+   "ocr": "דאז בוך איין ביזילכן מיט) צו פאר לענגירין וויא אמי תי' און",
+   "fixed": "דאז בוך איין ביזילכן מיט2) צו פאר לענגירין וויא אמי תי' אונ'",
+   "conf": "high",
+   "why": "מיט) -> מיט2), און -> אונ'"
+  },
+  {
+   "line": 11,
+   "ocr": "איך זענין ביחד אים קינד בעט גילענין איזט איין קלייני שטויב",
+   "fixed": "איך זענין ביחד אים קינד בעט גילעגין איזט איין קלייני שטויב",
+   "conf": "high",
+   "why": "גילענין -> גילעגין"
+  },
+  {
+   "line": 13,
+   "ocr": "גרויש גזינד ניהאט דאז עש אונש גאר ענג אין דער שטויב",
+   "fixed": "גרויש גזינד גיהאט דאז עש אונש גאר ענג אין דער שטויב",
+   "conf": "high",
+   "why": "ניהאט -> גיהאט"
+  },
+  {
+   "line": 17,
+   "ocr": "וויניק גרוימיר) צו מאכין בין איך הינויף אין מיין קאמיר גנגין",
+   "fixed": "וויניק גרוימיר3) צו מאכין בין איך הינויף אין מיין קאמיר גנגין",
+   "conf": "high",
+   "why": "גרוימיר) -> גרוימיר3)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) F.: ד'",
+  "2) ein bisselchen damit",
+  "3) geraumer = geräumiger."
+ ]
+}

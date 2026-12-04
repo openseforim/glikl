@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 28,
+ "width": 2000,
+ "seconds": 14.8,
+ "cost": 0.023408,
+ "usage": {
+  "prompt_tokens": 2697,
+  "completion_tokens": 631,
+  "total_tokens": 3328,
+  "cost": 0.023408,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023408,
+   "upstream_inference_prompt_cost": 0.010788,
+   "upstream_inference_completions_cost": 0.01262
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "ר\"ט נאך געבין דאש איזט צו דער זעלביגי צייט גאר פיל גיוועזין",
+   "fixed": "ר\"ט נאך געבין דאש איזט צו דער זעלביני צייט גאר פיל גיוועזין",
+   "conf": "high",
+   "why": "זעלביגי -> זעלביני (printed with nun)"
+  },
+  {
+   "line": 5,
+   "ocr": "אונ' איזט קייניר בהמבורג גיוועזין דער ביז צו דער זעל ביגי צייט אזו",
+   "fixed": "אונ' איזט קייניר בהמבורג גיוועזין דער ביז צו דער זעלביגי צייט אזו",
+   "conf": "high",
+   "why": "זעל ביגי -> זעלביגי (no space)"
+  },
+  {
+   "line": 8,
+   "ocr": "נדוני' אונ' גוטין שידוך פאר חירושת1), אביר אבי זצ\"ל איזט אין",
+   "fixed": "נדוני' אונ' גוטין שידוך פאר חירושת.1), אביר אבי זצ\"ל איזט אין",
+   "conf": "high",
+   "why": "missing dot before footnote 1"
+  },
+  {
+   "line": 10,
+   "ocr": "זיך אויף השיי ב\"ה פאר לאזין האט דאז ער אים ווערט",
+   "fixed": "זיך אויף הש\"י ב\"ה פאר לאזין האט דאז ער אים ווערט",
+   "conf": "high",
+   "why": "השיי -> הש\"י"
+  },
+  {
+   "line": 24,
+   "ocr": "וויא שוין גידאכט זיין הבטחה על המקום ב\"ה גיהאט איזט",
+   "fixed": "וויא שוין גידאכט זיין הבטהה על המקום ב\"ה גיהאט איזט",
+   "conf": "high",
+   "why": "הבטחה -> הבטהה (printed with two hehs)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) verwundert",
+  "2) Gästen",
+  "3) pompös?"
+ ],
+ "raw_answer": ""
+}

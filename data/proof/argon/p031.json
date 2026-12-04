@@ -1,0 +1,88 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 31,
+ "width": 2000,
+ "seconds": 16.1,
+ "cost": 0.025404,
+ "usage": {
+  "prompt_tokens": 2731,
+  "completion_tokens": 724,
+  "total_tokens": 3455,
+  "cost": 0.025404,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025404,
+   "upstream_inference_prompt_cost": 0.010924,
+   "upstream_inference_completions_cost": 0.01448
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "ב' לידיני בנות איזט מיט אינין בעירום ובחוסר כל ארויז",
+   "fixed": "ב' לידיגי בנות איזט מיט אינין בעירום ובחוסר כל ארויז",
+   "conf": "high",
+   "why": "לידיני -> לידיגי (ג not נ)"
+  },
+  {
+   "line": 9,
+   "ocr": "האט איין זון ג\"כ ניהאט אויז געבין בשמו ר' מרדכי איזט",
+   "fixed": "האט איין זון ג\"כ גיהאט אויז געבין בשמו ר' מרדכי איזט",
+   "conf": "high",
+   "why": "ניהאט -> גיהאט (ג not נ)"
+  },
+  {
+   "line": 14,
+   "ocr": "קריכין עד כי יעביר הזעם דאך דער דבר האט לקצת אויף",
+   "fixed": "קריכין עד כי יעבור הזעם דאך דער דבר האט לקצת אויף",
+   "conf": "high",
+   "why": "יעביר -> יעבור (ו not י)"
+  },
+  {
+   "line": 18,
+   "ocr": "זיא גיוואונט אונ' דיא ברעטיר אויז דיא בעדים?) אויף ניהויבן",
+   "fixed": "זיא גיוואונט אונ' דיא ברעטיר אויז דיא בעדים2) אויף גיהויבן",
+   "conf": "high",
+   "why": "בעדים?) -> בעדים2), ניהויבן -> גיהויבן"
+  },
+  {
+   "line": 20,
+   "ocr": "וועק גינומין אונ' גאד וויניק פאר איר אונ' אירי יתומים נעביך",
+   "fixed": "וועק גינומין אונ' גאר וויניק פאר איר אונ' אירי יתומים נעביך",
+   "conf": "high",
+   "why": "גאד -> גאר (ר not ד)"
+  },
+  {
+   "line": 28,
+   "ocr": "גיוועזין אונ' דיא מרינה גיהאט אונ' כמדומה לי אב\"ד תוך",
+   "fixed": "גיוועזין אונ' דיא מדינה גיהאט אונ' כמדומה לי אב\"ד תוך",
+   "conf": "high",
+   "why": "מרינה -> מדינה (ד not ר)"
+  },
+  {
+   "line": 29,
+   "ocr": "פרישלאנד גיוועזין, דאר נאך איזט ער תיך אלטנה קומן",
+   "fixed": "פרישלאנד גיוועזין, דאר נאך איזט ער תוך אלטנה קומן",
+   "conf": "high",
+   "why": "תיך -> תוך (ו not י)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Pest, Gott bewahre uns = בר מנן",
+  "2) Böden."
+ ],
+ "raw_answer": ""
+}

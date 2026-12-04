@@ -59,7 +59,7 @@ def read_blocks(path):
 def parse_pages(stems):
     """Units (('h'|'p', text)) and footnotes ((page stem, number, text)) of a run of checked pages."""
     units, notes, para = [], [], []
-    call = re.compile(r"(?<=[א-ת׳״'\")\]])\s?(\d{1,2})\)")
+    call = re.compile(r"(?<=[א-ת׳״'\")\].])\s?(\d{1,2})\)")
     nonlocal_seq = [0]  # the print numbers notes per page; the reader numbers them through the part
     for stem in stems:
         local = {}
@@ -74,6 +74,8 @@ def parse_pages(stems):
         for l in body:
             s = l.strip()
             def num(m):
+                if m.group(1) in local:          # a second call to the same footnote of the page (p. 39)
+                    return f"⟦{local[m.group(1)]}⟧"
                 nonlocal_seq[0] += 1; local[m.group(1)] = nonlocal_seq[0]
                 return f"⟦{nonlocal_seq[0]}⟧"
             s = call.sub(num, s)

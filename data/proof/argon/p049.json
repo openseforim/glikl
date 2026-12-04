@@ -1,0 +1,74 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 49,
+ "width": 2000,
+ "seconds": 26.3,
+ "cost": 0.020216,
+ "usage": {
+  "prompt_tokens": 2664,
+  "completion_tokens": 478,
+  "total_tokens": 3142,
+  "cost": 0.020216,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.020216,
+   "upstream_inference_prompt_cost": 0.010656,
+   "upstream_inference_completions_cost": 0.00956
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "פראגט ער אים פון וואנין עד איזט, אויב ער אך ווייב אונ'",
+   "fixed": "פראגט ער אים פון וואנין ער איזט, אויב ער אך ווייב אונ'",
+   "conf": "high",
+   "why": "עד -> ער"
+  },
+  {
+   "line": 4,
+   "ocr": "קינדר האט אלזו זאגט אים דער שיף מאן פון וואנין ער אייט",
+   "fixed": "קינדר האט אלזו זאגט אים דער שיף מאן פון וואנין ער איזט",
+   "conf": "high",
+   "why": "אייט -> איזט"
+  },
+  {
+   "line": 7,
+   "ocr": "הויז ווירטין, דיא אנדרי אביד איזט גאר צארט טויג ניט צו",
+   "fixed": "הויז ווירטין, דיא אנדרי אביר איזט גאר צארט טויג ניט צו",
+   "conf": "high",
+   "why": "אביד -> אביר"
+  },
+  {
+   "line": 8,
+   "ocr": "דער הויז ערביט אביר זיא איזט גאר פאר שטענדיג ווא פיר",
+   "fixed": "דער הויז ערביט אביר זיא איזט גאר פאר שטענדיג זוא פיר",
+   "conf": "high",
+   "why": "ווא -> זוא"
+  },
+  {
+   "line": 12,
+   "ocr": "אל מיין טאג ניט בישלאפין, דא פרעגט דער תיח מיין ליבר",
+   "fixed": "אל מיין טאג ניט בישלאפין, דא פרעגט דער ת\"ח מיין ליבר",
+   "conf": "high",
+   "why": "תיח -> ת\"ח"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) vorher",
+  "2) Räthniss = Räthsel."
+ ],
+ "raw_answer": ""
+}

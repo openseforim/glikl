@@ -1,0 +1,92 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 60,
+ "width": 2000,
+ "seconds": 34.1,
+ "cost": 0.026232,
+ "usage": {
+  "prompt_tokens": 2588,
+  "completion_tokens": 794,
+  "total_tokens": 3382,
+  "cost": 0.026232,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026232,
+   "upstream_inference_prompt_cost": 0.010352,
+   "upstream_inference_completions_cost": 0.01588
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "מיין פאטיר מיין נדוני' אויף זיין פוקיל) געבין צו טראגין נאך",
+   "fixed": "מיין פאטיר מיין נדוני' אויף זיין פוקיל1) געבין צו טראגין נאך",
+   "conf": "high",
+   "why": "missing footnote number 1 in פוקיל1)"
+  },
+  {
+   "line": 8,
+   "ocr": "איזט ר' ליב וועלכין איך אין מיין ערשטין בזוך גידאכט תוך",
+   "fixed": "איזט ר' ליב וועלכין איך אין מיין ערשטין בוך גידאכט תוך",
+   "conf": "high",
+   "why": "בוך not בזוך (extra ז)"
+  },
+  {
+   "line": 13,
+   "ocr": "אונ' דער ר' ליב איזט פון הילדסום) גיוועזין פון לייט דיא",
+   "fixed": "אונ' דער ר' ליב איזט פון הילדסום4) גיוועזין פון לייט דיא",
+   "conf": "high",
+   "why": "missing footnote number 4 in הילדסום4)"
+  },
+  {
+   "line": 14,
+   "ocr": ".זיך אלי צייט גאר פרעכטיג גיהאלטין האבין, וויא ער נון",
+   "fixed": "זיך אלי צייט גאר פרעכטיג גיהאלטין האבין, וויא ער נון",
+   "conf": "high",
+   "why": "spurious leading dot (ink speck in margin)"
+  },
+  {
+   "line": 15,
+   "ocr": "צום חתן קומט טרעפט ער אין מיט זיין שליח דען פיש בידיי)",
+   "fixed": "צום חתן קומט טרעפט ער אין מיט זיין שליח דען פיש בידי5)",
+   "conf": "high",
+   "why": "footnote number 5 read as י in בידי5)"
+  },
+  {
+   "line": 17,
+   "ocr": "אונ' זאגט דער כלה דאז בעטין ברויט') פריידכן זיין חתן קומט",
+   "fixed": "אונ' זאגט דער כלה דאז בעטין ברויט6) פריידכן דיין חתן קומט",
+   "conf": "high",
+   "why": "ברויט6) not ברויט'); דיין not זיין"
+  },
+  {
+   "line": 21,
+   "ocr": "שאפט אפ גילאפין אונ' החתנה תוך ששון ושמחה איזט נגמור",
+   "fixed": "שאפט אפ גילאפין אונ' החתנה תוך ששון ושמחה איזט נגמר",
+   "conf": "high",
+   "why": "נגמר not נגמור"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Buckel = Rücken",
+  "2) Statthagen",
+  "3) Schwiegervater",
+  "4) Hildesheim",
+  "5) beide",
+  "6) das Botenbrod = die Nachricht s. Zunz, Ges. Schriften III, 288 und Grünbaum a. a. O. p. 99 f."
+ ],
+ "raw_answer": ""
+}

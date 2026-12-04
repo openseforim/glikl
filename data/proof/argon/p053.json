@@ -1,0 +1,45 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 53,
+ "width": 2000,
+ "seconds": 9.3,
+ "cost": 0.013064,
+ "usage": {
+  "prompt_tokens": 2701,
+  "completion_tokens": 113,
+  "total_tokens": 2814,
+  "cost": 0.013064,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013064,
+   "upstream_inference_prompt_cost": 0.010804,
+   "upstream_inference_completions_cost": 0.00226
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "דען תיח רעכט אן אונ' זיא ערקענט אין דאז ער איר מאן",
+   "fixed": "דען ת\"ח רעכט אן אונ' זיא ערקענט אין דאז ער איר מאן",
+   "conf": "high",
+   "why": "תיח -> ת\"ח"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) lassen = mögen."
+ ],
+ "raw_answer": ""
+}

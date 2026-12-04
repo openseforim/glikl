@@ -1,0 +1,19 @@
+p. 62
+  10 [high] missing footnote number 1 before )
+     OCR:   אן פילין בלאטצין) דאז מאן גימיינד איין נקמה צו טון איזט
+     Argon: אן פילין בלאטצין1) דאז מאן גימיינד איין נקמה צו טון איזט
+  14 [high] missing footnote number 2 before )
+     OCR:   ווייז לפולין) גשיקט האט גילערינט אונ' איין מעכטיגין שם
+     Argon: ווייז לפולין2) גשיקט האט גילערינט אונ' איין מעכטיגין שם
+  25 [high] footnote line included in main text OCR
+     OCR:   ש אל Plätzen 2) Menachem Mann Amelander (1
+     Argon: 
+  26 [high] footnote line included in main text OCR
+     OCR:   א c. 32 ed. Amsterdam f. 124 b berichtet: " N
+     Argon: 
+  27 [high] footnote line included in main text OCR
+     OCR:   אין פולין זער גרושי לומדים דארום איז דיא נואונהייט נקומן דש
+     Argon: 
+  28 [high] footnote line included in main text OCR
+     OCR:   מן דיא קינדר אויש אלי מדינות האט גשיקט נאך פולין צו לערנן
+     Argon: 

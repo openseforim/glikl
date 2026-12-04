@@ -1,0 +1,78 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 30,
+ "width": 2000,
+ "seconds": 13.4,
+ "cost": 0.022052,
+ "usage": {
+  "prompt_tokens": 2638,
+  "completion_tokens": 575,
+  "total_tokens": 3213,
+  "cost": 0.022052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022052,
+   "upstream_inference_prompt_cost": 0.010552,
+   "upstream_inference_completions_cost": 0.0115
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 4,
+   "ocr": "מחייה גיוועזין אונ' אלי מאהלט ליריד קיליר אום שלאק) גירייזט",
+   "fixed": "מחייה גיוועזין אונ' אלי מאהלט ליריד קיליר אום שלאק1) גירייזט",
+   "conf": "high",
+   "why": "missing footnote number 1"
+  },
+  {
+   "line": 7,
+   "ocr": "המקום ב\"ה האט איר חן געבין בעיני כל רואיה, קעהרתות?)",
+   "fixed": "המקום ב\"ה האט איר חן געבין בעיני כל רואיה, קעהרתות2)",
+   "conf": "high",
+   "why": "footnote number 2 read as ?"
+  },
+  {
+   "line": 8,
+   "ocr": "תוך הוילשטיין3) האבין זיא זעהר וואול פאר מויכט), אלזו",
+   "fixed": "תוך הוילשטיין3) האבין זיא זעהר וואול פאר מויכט4), אלזו",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 10,
+   "ocr": "דאך איידימירי) גיהאט דיא גרושי עשירי' זיינין גיוועזין אליש",
+   "fixed": "דאך איידימיר5) גיהאט דיא גרושי עשירי' זיינין גיוועזין אליש",
+   "conf": "high",
+   "why": "footnote number 5 read as י"
+  },
+  {
+   "line": 12,
+   "ocr": "אלפי' ר\"ט ור' משה גאלדציהר') איין גרושיר עושר אונ'",
+   "fixed": "אלפי' ר\"ט ור' משה גאלדציהר6) איין גרושיר עושר אונ'",
+   "conf": "high",
+   "why": "footnote number 6 read as '"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Kielerumschlag",
+  "2) adelige Damen",
+  "3) Holstein",
+  "4) gemocht",
+  "5) Eidame",
+  "6) S. Cod. 335 der Stadtbibliothek zu Hamburg in Steinschneiders Catalog p. 162."
+ ],
+ "raw_answer": ""
+}

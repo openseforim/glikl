@@ -1,0 +1,97 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 65,
+ "width": 2000,
+ "seconds": 25.0,
+ "cost": 0.027624,
+ "usage": {
+  "prompt_tokens": 2626,
+  "completion_tokens": 856,
+  "total_tokens": 3482,
+  "cost": 0.027624,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.027624,
+   "upstream_inference_prompt_cost": 0.010504,
+   "upstream_inference_completions_cost": 0.01712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "עשירות וויניק ביקומן אלזו ער תוך קנטור1) גנגין אוני גיזעהין",
+   "fixed": "עשירות וויניק ביקומן אלזו ער תוך קנטור1) גנגין אונ' גיזעהין",
+   "conf": "high",
+   "why": "אוני -> אונ'"
+  },
+  {
+   "line": 3,
+   "ocr": "גימיינט העט דעכט דאר צו אביר מה לי להאריך ווערין מיר",
+   "fixed": "גימיינט העט רעכט דאר צו אביר מה לי להאריך ווערין מיר",
+   "conf": "high",
+   "why": "דעכט -> רעכט"
+  },
+  {
+   "line": 6,
+   "ocr": "קיסטכן מיט כתבי' גימיזט, אונ' תכף אויף בנו חורנו גיטראכט",
+   "fixed": "קיסטכן מיט כתבי' גימיזט, אונ' תכף אויף בנו חורגו גיטראכט",
+   "conf": "high",
+   "why": "חורנו -> חורגו"
+  },
+  {
+   "line": 7,
+   "ocr": "אלזו האבין אן גיפאנגין צו צנקין אונ' חמי זצ\"ל אייט מיט",
+   "fixed": "אלזו האבין אן גיפאנגין צו צנקין אונ' חמי זצ\"ל איזט מיט",
+   "conf": "high",
+   "why": "אייט -> איזט"
+  },
+  {
+   "line": 10,
+   "ocr": "שני' גיצענקט אליש פאר שררות אונ' ממש אייניד דען",
+   "fixed": "שני' גיצענקט אליש פאר שררות אונ' ממש אייניר דען",
+   "conf": "high",
+   "why": "אייניד -> אייניר"
+  },
+  {
+   "line": 13,
+   "ocr": "תפוס ביקומן) דאז האט זוא לנג גיווארטי) דאז זיא בידי האבין",
+   "fixed": "תפוס ביקומן2) דאז האט זוא לנג גיווארט3) דאז זיא בידי האבין",
+   "conf": "high",
+   "why": "missing footnote numbers 2 and 3; י -> 3"
+  },
+  {
+   "line": 20,
+   "ocr": "פון דיא גאלהייזיר) האט זיך פון דען מעות דאז ער מיט",
+   "fixed": "פון דיא גאלהייזיר4) האט זיך פון דען מעות דאז ער מיט",
+   "conf": "high",
+   "why": "missing footnote number 4"
+  },
+  {
+   "line": 21,
+   "ocr": "ניבראכט האט איין שין חדר לאזין מאכין אונ' דארין לאזין----",
+   "fixed": "גיבראכט האט איין שין חדר לאזין מאכין אונ' דארין לאזין",
+   "conf": "high",
+   "why": "ניבראכט -> גיבראכט; remove trailing dashes"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Kantor = Comptoir",
+  "2) Vgl. die ausführliche Darstellung dieser Vorgänge in Anhang 1",
+  "3) gewährt",
+  "4) Gelnhäuser; vgl. Horovitz, Frankfurter Rabbinen II, 1 n. 2."
+ ],
+ "raw_answer": ""
+}

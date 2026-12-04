@@ -1,0 +1,91 @@
+"""Place Kaufmann's footnote calls in the English of Book 2 with Gemini 4 Argon (one call per reader part, in parallel).
+
+  py -3.13 scripts/assemble_book2.py      -> data/mt/book2_rows.json (Yiddish with ⟦n⟧, English without calls)
+  py -3.13 scripts/place_calls.py run     -> data/mt/book2_calls.argon.json; then run assemble_book2.py again
+
+The model gets each row's Yiddish, where ⟦n⟧ follows the word that footnote n explains, and the English, and returns
+the English with {n} put right after the English word or phrase that renders that Yiddish word. It must not change
+anything else; assemble_book2.py checks this and keeps its own placement where the check fails. Cost about $0.20."""
+import json
+import os
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+sys.stdout.reconfigure(encoding="utf-8")
+ROOT = Path(__file__).resolve().parents[1]
+MT = ROOT / "data" / "mt"
+KEY_FILE = Path(os.environ.get("OPENROUTER_KEY_FILE", ROOT.parent / "openseforim-key.txt"))
+MODEL, EFFORT = "google/gemini-4-argon", "low"
+
+PROMPT = """Below are rows of a Western Yiddish text (Glikl of Hameln's memoirs, 1690s) with their English translation.
+In the Yiddish, a mark ⟦n⟧ stands right after a word that footnote n explains.
+
+TASK: return the English of each row with the mark {{n}} inserted right after the English word or phrase that
+translates the Yiddish word marked ⟦n⟧ (after any punctuation that follows that word). If the Yiddish word has no
+direct equivalent in the English, put {{n}} after the English word closest in meaning or place.
+
+Rules: change NOTHING else in the English - not a letter, not a space, not a punctuation mark; keep ⚠ marks as they
+are. Every row must contain each of its marks exactly once, in increasing order.
+
+Return ONLY a JSON object: {{"rows": {{"ROW NUMBER": "the English with the marks", ...}}}}
+
+{rows}"""
+
+
+def run_part(part, rows, key):
+    import requests
+    todo = [r for r in rows if r["calls"]]
+    text = "\n\n".join(f"ROW {r['row']} (marks {', '.join(map(str, r['calls']))})\nYiddish: {r['yid']}\n"
+                       f"English: {r['en']}" for r in todo)
+    body = {"model": MODEL, "max_tokens": 40000, "reasoning": {"effort": EFFORT}, "usage": {"include": True},
+            "messages": [{"role": "user", "content": PROMPT.format(rows=text)}]}
+    t = time.time()
+    for attempt in range(3):
+        try:
+            r = requests.post("https://openrouter.ai/api/v1/chat/completions",
+                              headers={"Authorization": "Bearer " + key}, json=body, timeout=1200)
+            d = r.json()
+            if r.ok and "error" not in d:
+                break
+            err = f"HTTP {r.status_code}: {str(d.get('error', d))[:300]}"
+        except Exception as e:  # network or JSON error
+            err = repr(e)[:300]
+        print(f"part {part}: attempt {attempt + 1} failed: {err}", flush=True)
+        time.sleep(15 * (attempt + 1))
+    else:
+        return part, {}, 0.0
+    out = d["choices"][0]["message"]["content"] or ""
+    ans = {}
+    for c in re.findall(r"\{.*\}", out, re.S):
+        try:
+            ans = json.loads(c).get("rows", {})
+            break
+        except Exception:
+            continue
+    cost = (d.get("usage") or {}).get("cost") or 0.0
+    print(f"part {part}: {len(ans)}/{len(todo)} rows back; {time.time() - t:.0f} s, ${cost:.4f}", flush=True)
+    return part, ans, cost
+
+
+def main():
+    if sys.argv[1:] != ["run"]:
+        sys.exit(__doc__)
+    out = MT / "book2_calls.argon.json"
+    if out.exists():
+        sys.exit(f"{out} exists; delete it to run again")
+    rows = json.loads((MT / "book2_rows.json").read_text(encoding="utf-8"))
+    key = KEY_FILE.read_text(encoding="utf-8").strip()
+    with ThreadPoolExecutor(len(rows)) as ex:
+        res = list(ex.map(lambda p: run_part(p, rows[p], key), rows))
+    placed = {p: a for p, a, _ in res}
+    cost = sum(c for _, _, c in res)
+    out.write_text(json.dumps({"model": MODEL, "cost": cost, "placed": placed}, ensure_ascii=False, indent=1),
+                   encoding="utf-8")
+    print(f"done; cost ${cost:.4f} -> {out}")
+
+
+if __name__ == "__main__":
+    main()

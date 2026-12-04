@@ -1,0 +1,85 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 59,
+ "width": 2000,
+ "seconds": 26.2,
+ "cost": 0.026116,
+ "usage": {
+  "prompt_tokens": 2589,
+  "completion_tokens": 788,
+  "total_tokens": 3377,
+  "cost": 0.026116,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026116,
+   "upstream_inference_prompt_cost": 0.010356,
+   "upstream_inference_completions_cost": 0.01576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "קאן זוא קוטשין האבין אלז וויא אין המכורג אויף וויניגשטין",
+   "fixed": "קאן זוא קוטשין האבין אלז וויא אין המבורג אויף וויניגשטין",
+   "conf": "high",
+   "why": "המכורג -> המבורג (ב not כ)"
+  },
+  {
+   "line": 4,
+   "ocr": "דדיטין טאנ זענין דרייא פיר פויארין וועגין גיקומין דיא",
+   "fixed": "דריטין טאג זענין דרייא פיר פויארין וועגין גיקומין דיא",
+   "conf": "high",
+   "why": "דדיטין -> דריטין (ר not ד), טאנ -> טאג (ג not נ)"
+  },
+  {
+   "line": 6,
+   "ocr": "אויף דען וואנין גיליגט, נון אויב אמי תיי איזט לקצת ברוגז",
+   "fixed": "אויף דען וואגין גיליגט, נון אויב אמי ת\"י איזט לקצת ברוגז",
+   "conf": "high",
+   "why": "וואנין -> וואגין (ג not נ), תיי -> ת\"י"
+  },
+  {
+   "line": 18,
+   "ocr": "האבין היר קיין קוטשין אונ' מיר זענין שלעכטי לאנדיש לייטי),",
+   "fixed": "האבין היר קיין קוטשין אונ' מיר זענין שלעכטי לאנדיש לייט5),",
+   "conf": "high",
+   "why": "לייטי), -> לייט5), (footnote 5)"
+  },
+  {
+   "line": 20,
+   "ocr": "בין איין התן גיוועזין אונ' אויף מיין חתנה גיצאגין, מיין",
+   "fixed": "בין איין חתן גיוועזין אונ' אויף מיין חתנה גיצאגין, מיין",
+   "conf": "high",
+   "why": "התן -> חתן (ח not ה)"
+  },
+  {
+   "line": 21,
+   "ocr": "פאטיר האט גיהיישן שמואל שטאקירט') איזט פרנס תוך גנץ",
+   "fixed": "פאטיר האט גיהיישן שמואל שטאקירט6) איזט פרנס תוך גנץ",
+   "conf": "high",
+   "why": "שטאקירט') -> שטאקירט6) (footnote 6)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) darinnen",
+  "2) entgegengeschickt",
+  "3) löblicher",
+  "4) Witzling von קטבות = כתובת Scherzräthsel vgl. Zunz, Literaturgeschichte der synagogalen Poesie p. 497, Kaufmann in Berliners Magazin XVI, 58 f. und Perles, Beiträge zur Geschichte der hebr. Sprache 177",
+  "5) schlichte Landleute",
+  "6) Stuttgart."
+ ],
+ "raw_answer": ""
+}

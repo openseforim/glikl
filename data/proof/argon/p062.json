@@ -1,0 +1,82 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 62,
+ "width": 2000,
+ "seconds": 26.1,
+ "cost": 0.022036,
+ "usage": {
+  "prompt_tokens": 2659,
+  "completion_tokens": 570,
+  "total_tokens": 3229,
+  "cost": 0.022036,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022036,
+   "upstream_inference_prompt_cost": 0.010636,
+   "upstream_inference_completions_cost": 0.0114
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "אן פילין בלאטצין) דאז מאן גימיינד איין נקמה צו טון איזט",
+   "fixed": "אן פילין בלאטצין1) דאז מאן גימיינד איין נקמה צו טון איזט",
+   "conf": "high",
+   "why": "missing footnote number 1 before )"
+  },
+  {
+   "line": 14,
+   "ocr": "ווייז לפולין) גשיקט האט גילערינט אונ' איין מעכטיגין שם",
+   "fixed": "ווייז לפולין2) גשיקט האט גילערינט אונ' איין מעכטיגין שם",
+   "conf": "high",
+   "why": "missing footnote number 2 before )"
+  },
+  {
+   "line": 25,
+   "ocr": "ש אל Plätzen 2) Menachem Mann Amelander (1",
+   "fixed": "",
+   "conf": "high",
+   "why": "footnote line included in main text OCR"
+  },
+  {
+   "line": 26,
+   "ocr": "א c. 32 ed. Amsterdam f. 124 b berichtet: \" N",
+   "fixed": "",
+   "conf": "high",
+   "why": "footnote line included in main text OCR"
+  },
+  {
+   "line": 27,
+   "ocr": "אין פולין זער גרושי לומדים דארום איז דיא נואונהייט נקומן דש",
+   "fixed": "",
+   "conf": "high",
+   "why": "footnote line included in main text OCR"
+  },
+  {
+   "line": 28,
+   "ocr": "מן דיא קינדר אויש אלי מדינות האט גשיקט נאך פולין צו לערנן",
+   "fixed": "",
+   "conf": "high",
+   "why": "footnote line included in main text OCR"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Plätzen",
+  "2) Menachem Mann Amelander שארית ישראל c. 32 ed. Amsterdam f. 124 b berichtet: אין דיא צייט ווארן אין פולין זער גרושי לומדים דארום איז דיא גואונהייט גקומן דש מן דיא קינדר אויש אלי מדינות האט גשיקט נאך פולין צו לערנן",
+  "3) Bogdan Chmielnicky, s. Perles, Geschichte der Juden in Posen p. 58 n. 87."
+ ],
+ "raw_answer": ""
+}

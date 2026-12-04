@@ -1,0 +1,103 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 25,
+ "width": 2000,
+ "seconds": 25.3,
+ "cost": 0.029604,
+ "usage": {
+  "prompt_tokens": 2686,
+  "completion_tokens": 943,
+  "total_tokens": 3629,
+  "cost": 0.029604,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029604,
+   "upstream_inference_prompt_cost": 0.010744,
+   "upstream_inference_completions_cost": 0.01886
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "צרות ניהאט דאז מאן זיא ווידר האט פטור קראגין למחרת",
+   "fixed": "צרות גיהאט דאז מאן זיא ווידר האט פטור קראגין למחרת",
+   "conf": "high",
+   "why": "ניהאט -> גיהאט (נ/ג)"
+  },
+  {
+   "line": 8,
+   "ocr": "גזינד דאז איין אידר אשה נעביך האט גאט גיראנקט דאז",
+   "fixed": "גזינד דאז איין אידר אשה נעביך האט גאט גידאנקט דאז",
+   "conf": "high",
+   "why": "גיראנקט -> גידאנקט (ר/ד)"
+  },
+  {
+   "line": 15,
+   "ocr": "איזט איין מאן גיוועזין מן ח' אלפי' ר\"ט אנדרי מן ו' אלפי",
+   "fixed": "איזט איין מאן גיוועזין מן ח' אלפי' ר\"ט אנדרי מן ו' אלפי'",
+   "conf": "high",
+   "why": "אלפי -> אלפי' (missing apostrophe)"
+  },
+  {
+   "line": 18,
+   "ocr": "האבין בעשיר גילעבט אליש לע'ע דיא גרעשטי עשירים אונ'",
+   "fixed": "האבין בעשיר גילעבט אליש לע\"ע דיא גרעשטי עשירים אונ'",
+   "conf": "high",
+   "why": "לע'ע -> לע\"ע"
+  },
+  {
+   "line": 19,
+   "ocr": "חאטשי\") דער נור האט ת\"ק ר\"ט זיין אייגינש גיהאט האט זיך",
+   "fixed": "חאטשי2) דער נור האט ת\"ק ר\"ט זיין אייגינש גיהאט האט זיך",
+   "conf": "high",
+   "why": "footnote 2) misread as \")"
+  },
+  {
+   "line": 21,
+   "ocr": "זיין פֿיל מער אלש לע\"ע אין דיזי דורות דאז דיא עשירים ניט צו",
+   "fixed": "זיין פיל מער אלש לע\"ע אין דיזי דורות דאז דיא עשירים ניט צו",
+   "conf": "high",
+   "why": "פֿיל -> פיל (no rafe in print)"
+  },
+  {
+   "line": 22,
+   "ocr": "ערזעטיגין זיין ועליהם נאמר אין אדם מת וחצי (טוב) (תאו]תו",
+   "fixed": "ערזעטיגין זיין ועליהם נאמר אין אדם מת וחצי (טוב)[תאו]תו",
+   "conf": "high",
+   "why": "(תאו]תו -> [תאו]תו and no space"
+  },
+  {
+   "line": 25,
+   "ocr": "ואלמלא ער ע\"ה ניט זוא גאר מיט דען ציפירלי') ווער ביהאפט",
+   "fixed": "ואלמלא ער ע\"ה ניט זוא גאר מיט דען ציפירלי3) ווער ביהאפט",
+   "conf": "high",
+   "why": "footnote 3) misread as ')"
+  },
+  {
+   "line": 27,
+   "ocr": "זייני קינדר גאר וואול אונ' ערליך כישטאט דיזוש איזט גיוועזין",
+   "fixed": "זייני קינדר גאר וואול אונ' ערליך בישטאט דיזוש איזט גיוועזין",
+   "conf": "high",
+   "why": "כישטאט -> בישטאט (כ/ב)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) allgemein (in genere)",
+  "2) selbst",
+  "3) Zipperlein."
+ ],
+ "raw_answer": ""
+}

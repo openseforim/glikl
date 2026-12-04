@@ -1,0 +1,104 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 57,
+ "width": 2000,
+ "seconds": 19.9,
+ "cost": 0.029884,
+ "usage": {
+  "prompt_tokens": 2691,
+  "completion_tokens": 956,
+  "total_tokens": 3647,
+  "cost": 0.029884,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029884,
+   "upstream_inference_prompt_cost": 0.010764,
+   "upstream_inference_completions_cost": 0.01912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "אונ' אין בהיטן פאר אלין ביזין אונ' אונז אונזרין שווארין",
+   "fixed": "אונ' אין בהיטן פאר אלין ביזין אונ' אויז אונזרין שווארין",
+   "conf": "high",
+   "why": "אויז not אונז"
+  },
+  {
+   "line": 5,
+   "ocr": "זולכיש שוא איך שרייביר ביגעהרין, איך האף הש'י ווערט",
+   "fixed": "זולכיש טוא איך שרייביר ביגעהרין, איך האף הש\"י ווערט",
+   "conf": "high",
+   "why": "טוא not שוא; הש\"י with double quote"
+  },
+  {
+   "line": 9,
+   "ocr": "גדויש אונ' אונש נאך ניט רעכט לייט, זוא מוזין מיר וואול",
+   "fixed": "גרויש אונ' אונש נאך ניט רעכט לייט, זוא מוזין מיר וואול",
+   "conf": "high",
+   "why": "גרויש not גדויש"
+  },
+  {
+   "line": 13,
+   "ocr": "ווייטיר פון אבי זצ\"ל צו שרייבן ווערין מיר ד1) בעגין [ניט] צו",
+   "fixed": "ווייטיר פון אבי זצ\"ל צו שרייבן ווערין מיר ד'1) בעגין [ניט] צו",
+   "conf": "high",
+   "why": "ד'1) has apostrophe after ד"
+  },
+  {
+   "line": 14,
+   "ocr": "פיל ער ע\"ה האט שטעטש ניטראכט זייני קינדיר אויז צו נעבין",
+   "fixed": "פיל ער ע\"ה האט שטעטש גיטראכט זייני קינדיר אויז צו געבין",
+   "conf": "high",
+   "why": "גיטראכט not ניטראכט; געבין not נעבין"
+  },
+  {
+   "line": 20,
+   "ocr": "דאז זיא ממש גיזעסין זיין איש תחת נפנו ואיש תחת תאנה,",
+   "fixed": "דאז זיא ממש גיזעסין זיין איש תחת גפנו ואיש תחת תאנה,",
+   "conf": "high",
+   "why": "גפנו not נפנו"
+  },
+  {
+   "line": 23,
+   "ocr": "בעויה גימיינליך בקהילה איזט דאז זיך רשעים אויף שטעהלין3),",
+   "fixed": "בעו\"ה גימיינליך בקהילה איזט דאז זיך רשעים אויף שטעהלין3),",
+   "conf": "high",
+   "why": "בעו\"ה not בעויה"
+  },
+  {
+   "line": 24,
+   "ocr": "אלזו אך בשעת אבי זצ'ל פרנס גיוועזין בינעבין זייני חברים",
+   "fixed": "אלזו אך בשעת אבי זצ\"ל פרנס גיוועזין בינעבין זייני חברים",
+   "conf": "high",
+   "why": "זצ\"ל with double quote"
+  },
+  {
+   "line": 27,
+   "ocr": "כתבי' מן המלכות יר\"ה אויז נריכט דאז זיא זאלין פרנסי'",
+   "fixed": "כתבי' מן המלכות יר\"ה אויז גריכט דאז זיא זאלין פרנסי'",
+   "conf": "high",
+   "why": "גריכט not נריכט"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Nach F.: ק' = 100 Bogen",
+  "2) Anstösse",
+  "3) aufstellen",
+  "4) ihrer zwei."
+ ],
+ "raw_answer": ""
+}

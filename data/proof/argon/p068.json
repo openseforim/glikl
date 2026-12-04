@@ -1,0 +1,54 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 68,
+ "width": 2000,
+ "seconds": 20.0,
+ "cost": 0.016112,
+ "usage": {
+  "prompt_tokens": 2653,
+  "completion_tokens": 275,
+  "total_tokens": 2928,
+  "cost": 0.016112,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016112,
+   "upstream_inference_prompt_cost": 0.010612,
+   "upstream_inference_completions_cost": 0.0055
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 10,
+   "ocr": "דעכט אונ' וואול גפירט, וואן מיר נור עטרת ראשינו העטין",
+   "fixed": "רעכט אונ' וואול גפירט, וואן מיר נור עטרת ראשינו העטין",
+   "conf": "high",
+   "why": "דעכט -> רעכט (ר not ד)"
+  },
+  {
+   "line": 25,
+   "ocr": "אונ' מיר זיינין אצלו ניוועזין, נון בעלי זצ\"ל אלש איין פרעמדיר",
+   "fixed": "אונ' מיר זיינין אצלו גיוועזין, נון בעלי זצ\"ל אלש איין פרעמדיר",
+   "conf": "high",
+   "why": "ניוועזין -> גיוועזין (ג not נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Thuniss = Geschäft",
+  "2) Maccoth 10 a",
+  "3) unerfahren."
+ ],
+ "raw_answer": ""
+}

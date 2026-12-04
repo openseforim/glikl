@@ -101,7 +101,9 @@ def prep(page, width):
 
 
 def parse(text):
-    for c in re.findall(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.S)[::-1] + re.findall(r"\{.*\}", text, re.S):
+    cands = re.findall(r"```(?:json)?\s*(\{.*?\})\s*```", text, re.S)[::-1] + re.findall(r"\{.*\}", text, re.S)
+    # a Hebrew abbreviation mark (ב"ה) left unescaped inside a JSON string breaks the JSON: escape it and try again
+    for c in cands + [re.sub(r'(?<=[א-ת])"(?=[א-ת])', r'\\"', c) for c in cands]:
         try:
             d = json.loads(c)
             if isinstance(d, dict) and "corrections" in d:
@@ -109,6 +111,21 @@ def parse(text):
         except Exception:
             continue
     return {}
+
+
+def reparse(pages):
+    """Read again the saved answers that had no JSON (no new call)."""
+    for page in pages:
+        f = OUT / "argon" / f"p{page:03d}.json"
+        if not f.exists():
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if d.get("raw_answer"):
+            ans = parse(d["raw_answer"])
+            if ans:
+                d.update(ans, raw_answer="")
+                f.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+            print(f"p{page}: {'read' if ans else 'STILL NO JSON'}")
 
 
 def call(page, width, key):
@@ -175,6 +192,16 @@ def corrected(page):
             continue
         fixed[i] = c["fixed"].strip()
         log.append(f"  {i + 1:>2} [{c.get('conf', '?')}] {c.get('why', '')}\n     OCR:   {lines[i]}\n     Argon: {fixed[i]}")
+    ov = OUT / "overrides.json"         # lines checked by eye: they win over Argon
+    over = json.loads(ov.read_text(encoding="utf-8")).get(str(page), {}) if ov.exists() else {}
+    if "notes" in over:
+        d["footnotes"] = over["notes"]
+        log.append("  footnotes [checked by eye]")
+    for ln, text in over.items():
+        if ln == "notes":
+            continue
+        fixed[int(ln) - 1] = text
+        log.append(f"  {ln:>2} [checked by eye] {text}")
     out = [[ln] for ln in fixed]
     head = []
     for m in d.get("missing_lines", []):
@@ -207,12 +234,14 @@ if __name__ == "__main__":
     opt = dict(x[2:].split("=", 1) for x in a if x.startswith("--") and "=" in x)
     width, workers = int(opt.get("width", 2000)), int(opt.get("workers", 4))
     pages = page_args([x for x in a[1:] if not x.startswith("--")])
-    if not a or a[0] not in ("prep", "run", "apply") or not pages:
+    if not a or a[0] not in ("prep", "run", "apply", "reparse") or not pages:
         sys.exit(__doc__)
     if a[0] == "prep":
         for p in pages:
             prep(p, width)
     elif a[0] == "run":
         run(pages, width, workers)
+    elif a[0] == "reparse":
+        reparse(pages)
     else:
         apply(pages)

@@ -1,0 +1,69 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 61,
+ "width": 2000,
+ "seconds": 26.2,
+ "cost": 0.02066,
+ "usage": {
+  "prompt_tokens": 2650,
+  "completion_tokens": 503,
+  "total_tokens": 3153,
+  "cost": 0.02066,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02066,
+   "upstream_inference_prompt_cost": 0.0106,
+   "upstream_inference_completions_cost": 0.01006
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "ע\"ה זענין זוא גאר חשיבי פרומי לייט גיוועזין אונ' מיך זער",
+   "fixed": "ע\"ה זענין זוא גאר חשובי פרומי לייט גיוועזין אונ' מיך זער",
+   "conf": "high",
+   "why": "חשיבי -> חשובי (ו not י)"
+  },
+  {
+   "line": 14,
+   "ocr": "אויף גישטאנדין אונ' אין זיין שול ראק איזט גיזעסין אונ",
+   "fixed": "אויף גישטאנדין אונ' אין זיין שול ראק איזט גיזעסין אונ'",
+   "conf": "high",
+   "why": "אונ -> אונ' (apostrophe at end of line)"
+  },
+  {
+   "line": 19,
+   "ocr": "קיין צרה זאל צו שיקן אונ' דז מיר ניט זולין לידי חרפית",
+   "fixed": "קיין צרה זאל צו שיקן אונ' דז מיר ניט זולין לידי חרפות",
+   "conf": "high",
+   "why": "חרפית -> חרפות (ו not י)"
+  },
+  {
+   "line": 26,
+   "ocr": "זיא זיין גאהנט בייא ברעמיר טפערט) גיקומין זענין גזלנים",
+   "fixed": "זיא זיין נאהנט בייא ברעמיר טפערט4) גיקומין זענין גזלנים",
+   "conf": "high",
+   "why": "גאהנט -> נאהנט (נ not ג); missing footnote 4 in טפערט4)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) lumpen unlustig = armseliger, freudloser Ort; über lumpen als adj. s. Grimm VI, 1295",
+  "2) um 3 Uhr",
+  "3) bemühen",
+  "4) Bremervörde."
+ ],
+ "raw_answer": ""
+}

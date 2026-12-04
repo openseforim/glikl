@@ -1,0 +1,219 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 87.5,
+ "cost": 0.178528,
+ "usage": {
+  "prompt_tokens": 12032,
+  "completion_tokens": 6520,
+  "total_tokens": 18552,
+  "cost": 0.178528,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.178528,
+   "upstream_inference_prompt_cost": 0.048128,
+   "upstream_inference_completions_cost": 0.1304
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "דער מאן זולטי אים פאסירן",
+   "en": "the man should let him pass on, it was of no avail: he had to stay there and dine with him. So he asked him where he was from, and whether he also had a wife and children. So the shipmaster told him where he was from, and that he had two wives: \"One is at home, and with her I have three children; I keep her as a housekeeper. The other, however, is very delicate and not fit for housework, but she is very clever, so I always take her with me to look after the ship, and she takes in my money from people and writes it down and takes care of all my things—and in all my days I have never slept with her.\""
+  },
+  {
+   "start": "דא פרעגט דער ת\"ח מיין",
+   "en": "Then the Torah scholar asked: \"My dear skipper, pray tell me why you have never slept with her.\" The skipper answered him: \"This woman previously had a husband who was exceedingly clever, and she learned a riddle from him; and she says: 'Whoever guesses this riddle is equal to my husband in understanding, so I will let him sleep with me; if not, however, I will let myself be killed before I let anyone sleep with me, or I will take my own life, for it is not right that the peasant churl should ride upon the king's horse.'\""
+  },
+  {
+   "start": "זוא שפריכט דער ת\"ח ליבר",
+   "en": "Then the Torah scholar said: \"Dear skipper, I beg you, tell me what the riddle is.\" So the skipper said: \"The woman sets forth how a bird came flying from heaven down to the earth without wings, and settled upon a little tree, very pretty and very fine; it turns and bends the little tree this way and that; one sees the bird nevermore; it strengthens the little tree until it"
+  },
+  {
+   "start": "טוט בליאין דיא שענשטין בלוימן,",
+   "en": "blossoms with the fairest flowers; it draws to itself all the strength that it can possibly get; unexpectedly the little tree withers and becomes wholly poisoned; the bird flies from it into the air, begins to sing and to hum, and cries: 'Ah, you sorrowful little tree, who has taken your strength from you? When you would gladly have had it, you could not get it; now that you have got it through me, you wither away—what good does it do you?' Now, my king, that is her riddle, which it is impossible for me to guess.\""
+  },
+  {
+   "start": "אונד אליש דער ת\"ח העריט",
+   "en": "And when the Torah scholar heard this riddle, he was greatly startled, for he knew that it was his riddle and perceived that this must be his wife. And the shipmaster saw that the Torah scholar was so startled, so he said to him: \"Dear lord, why are you so startled?\" And he answered and said: \"I marvel at this splendid, sensible riddle. I would gladly hear it from the woman herself; perhaps you have forgotten something or added more to it. And if she also tells it thus, I will consider it; perhaps I might guess it.\""
+  },
+  {
+   "start": "וישלה אונ' ער זענדיט דער",
+   "en": "And he sent—the Torah scholar sent a messenger from among his servants for her. And the servant ran very quickly and said to her: \"Make yourself ready, you are to go along to the prince, and you are to eat and drink with him together with your husband.\" When the good woman heard this, her heart pounded, for she did not know why she was being taken there, and she feared lest she come out of one misfortune into another still greater. What, however, could the good woman do? She had to go wherever they led her. So she dressed herself and adorned herself"
+  },
+  {
+   "start": "אליש וויא אייני דיא פאר",
+   "en": "like one who is to go before a king. Now she came into the palace and was announced to the king, so he said they should let her in. So she was led in, and they gave her a chair to sit on at the table beside the skipper, and the Torah scholar welcomed her. And he was somewhat uncertain about her face and did not rightly recognize her, and she did not recognize him at all, for it was already many years since they had been parted from one another, and they had become wholly changed in their faces and clothing."
+  },
+  {
+   "start": "אונ' דער ת\"ח שוויג שטיל",
+   "en": "And the Torah scholar kept silent, and they ate and drank and were merry, but the Torah scholar could not be merry, and he sat like one who sits in deep thought. Then the skipper said to the Torah scholar: \"My lord, why are you not merry, and why do you sit in such heavy thoughts? Does it displease you that we eat and drink so long? Then we will stop and thank you and go on our way.\" Then the Torah scholar said: \"No, you are my dear guests; I am only pondering over the riddle. I would gladly hear it from the woman herself.\""
+  },
+  {
+   "start": "אונ' ער גבוטי דער שיף",
+   "en": "And the shipmaster commanded his wife that she herself should tell the riddle to the prince. And she told him the riddle as mentioned above. And he said to her: \"From whom do you have this riddle?\" She said: \"Lord, I had a pious husband, a great Jewish rabbi, and he always told me such old tales and riddles; and of this riddle no person knows what the solution is.\" Then the Torah scholar answered: \"And if someone were now to tell you the solution, would you acknowledge the truth?\" She answered him: \"My dear"
+  },
+  {
+   "start": "הער עז איזט קייניר אויף",
+   "en": "lord, there is no one in the world who can truly solve this riddle except my former husband.\""
+  },
+  {
+   "start": "אונ' דער ת\"ח ענטפערט, נון",
+   "en": "And the Torah scholar answered: \"Now I am the solver who can solve it. The bird that flies from heaven down to the earth is the soul of man, and it settles upon a little tree: that is the body of man, which is likened to a tree that grows up very pretty, green, and full of branches; that is youth, which is likened to a pretty pleasure-garden. And that the bird turns and bends the tree: that is the soul, which governs, turns, and bends, and makes supple all the limbs, yet no one sees the bird, for the soul is hidden in the body. And that the tree draws to itself all strength and afterwards withers away: that is that man is not content with what is his own, and wants to draw to himself everything he sees, and often loses what is his own over it, so that the unrighteous devours the righteous; and unexpectedly man dies and leaves everything behind him. Then the bird flies into the air: that is the soul, and it laments over the body and says: 'While you lived, nothing was enough, and you neither rested nor slept until I had gained⚠1 wealth for you; now at this moment you wither away on me and leave everything behind you; now you die—what good does it do me or you? Had you rather done good with your wealth, we would have fared well.' And now, that is the true solution of the riddle. If you will acknowledge the truth, I will also take you back again.\""
+  },
+  {
+   "start": "אונ' זיא היבט איר אויגן",
+   "en": "And she lifted up her eyes and looked closely at the Torah scholar, and she recognized him, that he was her husband; and she sprang up and fell about his neck, and she wept with him a great weeping. And they rejoiced there and made a great feast. And the shipmaster fell upon his knees in terror and begged for his life. And the Torah scholar said: \"Because you did not sleep with my wife, I grant you your life; but because you took what is not yours, I take back from you what is yours.\" And he took all his wealth from him and let him go. And they remained there in their piety, in great joy and with great wealth. Now they told one another how it had gone with them, yet they grieved sorely over their children, for they thought they had drowned."
+  },
+  {
+   "start": "נון עז וואר איין מאלט",
+   "en": "Now once there was a great heat, so that one could not sleep at night. And there were many ships there, and all the servants went out of the ships into the open air to talk with one another, so that they might pass the time at night; and the two sons were also among them, not knowing that their father and mother were there. And the two boys said: \"Let us now give one another something to guess, so that we may get through the night.\" Now they were all agreed, and they arranged among themselves that whoever guessed the solution to another's riddle should have ten gulden, and if there should be no solver for his riddle, then the riddler should have ten gulden. And they said: \"Let the two boys give something to guess first, since they are cleverer"
+  },
+  {
+   "start": "זיין אלש מיר אונ' זיא",
+   "en": "than we.\" And the boys began and said: \"We have seen a most precious, beautiful young lady, and she sees nothing with her eyes; she shows a pretty, delicate body, and yet it is not there; the young lady rises early every morning, she does not show herself the whole day; at night the young lady comes again adorned with great ornaments, which ornaments were never even created and are not in the world at all; with closed eyes one sees her, with open eyes she vanishes. Now that is the riddle; give us now the solution!\""
+  },
+  {
+   "start": "אונ' זיא פאר וואונדירטין זיך",
+   "en": "And they all marvelled at the riddle, and they said it was so hard that it was impossible to solve. Now there was at that time an old merchant among them, and he insisted on solving it, and the boys would not accept the solution, for they said it was not the truth; and they quarrelled over it until daybreak, and did not know to whom the ten gulden should be given. Then the shipmaster said: \"Listen to me! You should all go up to the palace to the prince, and let him judge what is right between you.\" And they were agreed and went to the prince."
+  },
+  {
+   "start": "זוא שפראך דער פירשט צו",
+   "en": "Then the prince said to them: \"What good thing do you want so early?\" And they told him everything that had happened among them, and their artfully devised riddle, and the solution of the old merchant. Now when the prince heard the riddle, he was seized with a great trembling, and he looked at the boys and recognized them, for they had not grown very tall. And he said to them: \"How do you know that the solution of the"
+  },
+  {
+   "start": "אלטין קויף מאן דאז זיא",
+   "en": "old merchant is not true?\" They answered: \"Dear lord, our father was a well-learned man, and he thought out this riddle for himself and set the solution to it; therefore no one can solve it rightly except us or our father.\" Then the prince said: \"If I were now to solve it, would I then therefore be your father?\" They answered him: \"If anyone gives the right solution in truth, he must be our father, for in all his days he told this riddle to no person except to us boys, and we have not given it out until now.\""
+  },
+  {
+   "start": "זוא שפריכט דער פירשט נון",
+   "en": "Then the prince said: \"Now hear my solution for once; perhaps I too might speak the truth.\" And he said—the king said: \"According to my understanding, the beautiful young lady is the youth of boys: the whole day they think of nothing else than of beautiful maidens, so at night in a dream they see before them, as though true, a beautiful young lady. But she sees nothing with her eyes: because she appears in the dark night in a dream, the eyes are of no help, for even if the eyes are open one sees nothing either; therefore the beautiful young lady can see nothing with her eyes. She goes away in the morning: when a person wakes up in the morning, the dream goes away and stays away the whole day, until at night she shows herself again with pretty ornaments that were not created and are not present in the world; that is easy to understand: because he saw such things only in a dream, the ornaments are neither created nor present. Now you have the solution; if you will acknowledge the truth, I will accept you as my children.\""
+  },
+  {
+   "start": "אונ' דיא קנאבין פאר וואונדירטין",
+   "en": "And the boys marvelled at the solution, and they looked at one another, and they recognized that this was their father; and for great joy they began to weep a great weeping, and they could not speak for great awe. And their father and mother sprang up from their chairs on which they sat, and they embraced and kissed the boys, and they wept together with a loud voice, so that it was heard far away, and people heard that the boys were his children. And long afterwards the boys pulled themselves together and began to speak with them, and they told one another how things had gone with them all this time; and they all rejoiced together, and the king made a great feast for all his people, and they rejoiced with them a great rejoicing."
+  },
+  {
+   "start": "אונ' ער וואר נון איין",
+   "en": "And he was now a prince and his children princes; and he commanded his children that they should be pious and serve God diligently, and then He would always help them: \"And when God wishes to do ill to a man, his friends will all keep silent; they will neither help him nor advise him, they will turn away from him and will say: 'He has turned out badly'; so that man remains alone, among a thousand not one says: 'You are mine.' When, however, God wishes a man well, his enemies will keep silent, even if his enemies be ever so many.\""
+  },
+  {
+   "start": "נון דיא שיף לייט זאכין",
+   "en": "Now the shipmen saw all these things and heard these words, and many of them converted to Judaism, and a fine community came into being there. From this we may learn that a person must bear things with patience and take everything for the best, and also comfort the poor even when he"
+  },
+  {
+   "start": "ניקש געבין קאן, זוא ווערט",
+   "en": "can give them nothing; then God will remember him too for good and preserve him from all evil, and redeem us from our heavy, long exile, and bring us into the Holy Land; then all sorrowful hearts will be gladdened. For this do I, the writer, pray. I hope the Blessed Name will have mercy and one day grant our prayer. And if we were pious as we ought to be, God would do as we wished; but since our sins are still too great and we do not yet truly repent of them, we must needs wait for God's appointed time. This tale I wrote down from a book which an eminent man composed, a man of Prague by name..."
+  },
+  {
+   "start": "ווידר צו אונזרין צוועק צו",
+   "en": "To return to our purpose and to write further of my father, of blessed memory, four⟨57.1⟩ sheets would [not] be too much for me. He, peace be upon him, always strove to marry off his children to honorable people, and in doing so did more than his means allowed, and also made the most distinguished matches at that time, as has already been mentioned in part in my first book."
+  },
+  {
+   "start": "איזט לנגי צייט פרנס תוך",
+   "en": "For a long time he was warden in the community, and under his wardenship things went very happily, and the community was in good standing in every respect, so that they truly sat \"every man under his vine and every man under his fig tree\" [1Kgs 5:5]; the community did not owe a single prutah. Although I remember from my youth that they had great troubles—as, for our many sins, is common in a community, that wicked men set themselves up—so too at the time when my father, of blessed memory, was warden alongside his colleagues, they had great villains over them who wanted to bring much evil upon the community; and two of them had already procured writs from the government, may its glory be exalted, that they should be wardens, that is, the king's wardens. Since they are all dead and"
+  },
+  {
+   "start": "איר משפט פאר דען היכשטין",
+   "en": "must stand their judgment before the Most High, I too will not name them; it is well enough known in our community who they were. But \"the Lord frustrates the counsel of the wicked\" and \"God stands in the congregation of God\" [Ps 82:1]: so the noble wardens and leaders, with the help of Heaven,quelled it all, and travelled to Copenhagen to the king, may his glory be exalted, and reported everything to him. And the king, may his glory be exalted, was a very pious man and a lover of what is right, so that everything, thank God, was well settled, and the Omnipresent, blessed be He, humbled the wicked."
+  },
+  {
+   "start": "אפי' ניט פיל מעות גיקאשט",
+   "en": "It did not even cost much money, for they spared their community and individuals like the apple of their eye, so that they did not fall into debt; when they needed several hundred Reichsthalers, the warden laid it out and got it back little by little, so that it did not fall heavily upon the community. My God, when I think it over rightly, what a blessed life it was at that time compared to the present state, even though the good people at that time did not have half of what people—may God grant it to them!—have at present; may the Omnipresent increase it for them and not lessen it! In their days and in ours may Judah and Israel be saved, and may He redeem us!"
+  },
+  {
+   "start": "לאחר זה בין איך נאך",
+   "en": "After this, when I was a girl not yet twelve years old, my father, of blessed memory, betrothed me, and I remained betrothed for about two years. My wedding was in Hameln; my father and mother travelled with me to the wedding, and we were a party of twenty people. At that time things were not yet as they are now with the post-wagons, so we had to hire wagons from villagers as far as Hanover; and as soon as we came to Hanover we wrote to Hameln that they should send us wagons to Hanover."
+  },
+  {
+   "start": "אמי ת\"י האט פאר מיינט,",
+   "en": "My mother, may she live, supposed that in Hameln one could have coaches just as in Hamburg; at the very least my mother, may she live, thought that my father-in-law, may he live, would send a coach in which the bride and her people could ride. But on the third day there came three or four peasant wagons that had horses such that one ought rather to have laid the horses themselves upon the wagon! Now although my mother, may she live, was a little angry, she could not alter it; so in the name of the God of Israel we seated ourselves upon the little peasant wagons and came to Hameln."
+  },
+  {
+   "start": "לעת ערב האבין מיר איין",
+   "en": "Towards evening we had a full banquet. As my father-in-law, of blessed memory, and my mother-in-law were worthy people—and few were the likes of Reb Joseph Hameln, of blessed memory—my father-in-law, of blessed memory, drank a large glass of wine to my mother, may she live. My mother, may she live, still nursed a little anger because no coach had been sent to meet us. My father-in-law, of blessed memory, knew of her anger, and as he, peace be upon him, was a praiseworthy, worthy man and a great wit, he said to my mother, may she live: \"Listen to me, my dear relative by marriage, I beg you, do not be angry! Hameln is not Hamburg; we have no coaches here, and we are plain country folk. I will tell you how it went with me when I was a bridegroom and travelled to my wedding.\""
+  },
+  {
+   "start": "מיין פאטיר האט גיהיישן שמואל",
+   "en": "\"My father was called Samuel Stuttgart; he was warden throughout all Hesse. And I was betrothed to my Freidchen, Nathan Spanier's daughter; I got two thousand Reichsthalers as dowry, and my father, of blessed memory, promised me fifteen hundred Reichsthalers—"
+  },
+  {
+   "start": "דאז איזט צור זעלבי צייט",
+   "en": "that was a great dowry at that time. So when the time of the wedding drew near, my father, of blessed memory, hired a messenger who was called 'the Fish.' My father gave my dowry to that same man to carry on his back to Stadthagen, where my father-in-law Nathan Spanier, peace be upon him, lived; and I and my messenger Fish set out on foot and walked to Stadthagen. At that time Reb Leib, whom I mentioned in my first book⚠2, was in Stadthagen, for he too was a son-in-law of my father-in-law, of blessed memory. Now when I came not far from Stadthagen, word arrived that the bridegroom was not far off, so Reb Leib, peace be upon him, rode out with his company to meet the bridegroom—and this Reb Leib was from Hildesheim, from people who always kept themselves in grand style. Now when he comes to the bridegroom, he finds him with his messenger the Fish, both on foot! So Reb Leib, peace be upon him, comes riding back in and tells the bride the good news: 'Freidchen, your bridegroom comes riding on a fish!' Whereas at present I can well ride on good horses; therefore I beg you not to be impatient over this.\" Thus this anger passed off into pure laughter and friendship, and the wedding was concluded in joy and gladness."
+  },
+  {
+   "start": "לאחר חתנותי איזט אבי ואמי",
+   "en": "After my wedding my father and mother travelled home again, and I was a child not yet fourteen years old, and had to be away from my father and mother in a strange land among strange people. Yet none of it came hard to me, because I had such"
+  },
+  {
+   "start": "גרויש נחת רוח מן חמי",
+   "en": "great satisfaction from my pious father-in-law, of blessed memory, and from my mother-in-law, peace be upon her; they were such distinguished, pious people, and treated me very well, better than I deserved. What can or should I write at length of the piety and righteousness of my father-in-law and mother-in-law, of blessed memory, and what a worthy man he, peace be upon him, was—like an angel of God!"
+  },
+  {
+   "start": "עז איזט ידועה לכל בני",
+   "en": "It is known to all the world what Hameln is compared to Hamburg; and I was a young child who had been brought up in every comfort, and in my youth away from my parents, friends, and all acquaintances, out of such a place as Hamburg into a country town where only two Jewish householders lived, and Hameln in itself is a shabby, cheerless place. Yet I paid no heed to all this, for the delight that I had from my father-in-law, of blessed memory, when he rose the next morning at three o'clock and sat in his synagogue-coat and hummed over his study—this was right next to my bedroom—made me forget all Hamburg. What a holy man he was, peace be upon him! May we all enjoy his merit, and may he intercede before the Omnipresent, blessed be He, that He send us no further trouble, and that we not come to shame, disgrace, and sin."
+  },
+  {
+   "start": "עז איזט אך צו זעהן",
+   "en": "This could also be seen in the pious, distinguished children that he, peace be upon him, had. His eldest son was a distinguished young man called Reb Moses; he was my brother-in-law⚠3. Once he travelled with our master Rabbi Moses, an eminent man, and an attendant called 'Shot Jacob' to his wedding, and they took her dowry with them. When they came near Bremervörde, robbers fell upon them and robbed them, and beat all three within an inch of their lives"
+  }
+ ],
+ "glosses": {
+  "49.1": "vorher = previously, beforehand",
+  "49.2": "Räthniss = Räthsel = riddle",
+  "50.1": "unversonnen = unverhofft = unexpectedly",
+  "50.2": "dorrt = withers",
+  "50.3": "verdorrest du = you wither away",
+  "51.1": "Lösung = solution",
+  "52.1": "gänglich = gelenkig = supple, agile",
+  "52.2": "? = reading or meaning uncertain",
+  "53.1": "lassen = mögen = let, may",
+  "54.1": "weist = zeigt = shows",
+  "54.2": "Zierung = ornament, adornment",
+  "56.1": "lugten = sahen = looked",
+  "56.2": "umarmten = embraced",
+  "57.1": "According to F: ק' = 100 sheets",
+  "57.2": "Anstösse = troubles, conflicts",
+  "57.3": "aufstellen = set themselves up",
+  "57.4": "ihrer zwei = two of them",
+  "58.1": "geschont = spared",
+  "58.2": "ausgelegt = laid out, advanced",
+  "58.3": "im Verhältniss zu = in comparison with",
+  "58.4": "Gott gönn' sie = ihnen = may God grant it to them",
+  "58.5": "mindern = lessen, diminish",
+  "58.6": "Postwagen = post-wagons, stagecoaches",
+  "58.7": "miethen = hire",
+  "59.1": "darinnen = therein, in which",
+  "59.2": "entgegengeschickt = sent to meet",
+  "59.3": "löblicher = praiseworthy",
+  "59.4": "Witzling = wit, joker, from קטבות = כתובת, jesting riddle (see Zunz, Literaturgeschichte der synagogalen Poesie p. 497; Kaufmann in Berliner's Magazin XVI, 58 f.; and Perles, Beiträge zur Geschichte der hebr. Sprache 177)",
+  "59.5": "schlichte Landleute = plain country folk",
+  "59.6": "Stuttgart = Stuttgart",
+  "60.1": "Buckel = Rücken = back",
+  "60.2": "Statthagen = Stadthagen",
+  "60.3": "Schwiegervater = father-in-law",
+  "60.4": "Hildesheim = Hildesheim",
+  "60.5": "beide = both",
+  "60.6": "das Botenbrod = die Nachricht = the messenger's reward / the news (see Zunz, Ges. Schriften III, 288 and Grünbaum loc. cit. p. 99 f.)",
+  "61.1": "lumpen unlustig = armseliger, freudloser Ort = shabby, cheerless place (on lumpen as an adjective see Grimm VI, 1295)",
+  "61.2": "um 3 Uhr = at 3 o'clock",
+  "61.3": "bemühen = trouble oneself, intercede",
+  "61.4": "Bremervörde = Bremervörde"
+ },
+ "notes": {
+  "1": "גיאכט: The footnote marks this word with '?'; probably a misprint for גימאכט ('made, gained').",
+  "2": "אין מיין ערשטין בזוך גידאכט חתנו של חמי זצ\"ל: Here Glikl slips out of her father-in-law's voice into her own ('whom I mentioned in my first book... for he too was a son-in-law of my father-in-law'). בזוך is a misprint for בוך ('book').",
+  "3": "מיין חתן: Literally 'my son-in-law / bridegroom'; used here for 'my brother-in-law' (her husband's eldest brother), or a slip for גיסי."
+ },
+ "raw_answer": ""
+}

@@ -1,0 +1,61 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 47,
+ "width": 2000,
+ "seconds": 10.9,
+ "cost": 0.01746,
+ "usage": {
+  "prompt_tokens": 2680,
+  "completion_tokens": 337,
+  "total_tokens": 3017,
+  "cost": 0.01746,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01746,
+   "upstream_inference_prompt_cost": 0.01072,
+   "upstream_inference_completions_cost": 0.00674
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "אויף זיא מיט נרוישר שטים זיא זולטן דאך היא הער פארין",
+   "fixed": "אויף זיא מיט גרוישר שטים זיא זולטן דאך היא הער פארין",
+   "conf": "high",
+   "why": "נרוישר -> גרוישר"
+  },
+  {
+   "line": 26,
+   "ocr": "קיין שאטץ האבין), אונ' ער גאב דען שיף מאן זיין לוין3) מיט",
+   "fixed": "קיין שאטץ האבין2), אונ' ער גאב דען שיף מאן זיין לוין3) מיט",
+   "conf": "high",
+   "why": "האבין) -> האבין2)"
+  },
+  {
+   "line": 27,
+   "ocr": "פריידין אונ' ער לים זיך דען קאשטין טראגין אין דיא הערבירג",
+   "fixed": "פריידין אונ' ער ליס זיך דען קאשטין טראגין אין דיא הערבירג",
+   "conf": "high",
+   "why": "לים -> ליס"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) fährt",
+  "2) die unschätzbar sind",
+  "4) Lohn."
+ ],
+ "raw_answer": ""
+}

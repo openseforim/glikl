@@ -8,7 +8,7 @@ SUBTITLE = "The memoirs of a Jewish merchant woman of Hamburg (1691–1719), Wes
 EDITION = "ed. David Kaufmann, Frankfurt am Main 1896"
 SCAN_NAME = "the archive.org scan"
 NOTES_HEAD = "Kaufmann's glosses"
-REST = "Books 2–7"
+REST = "Books 3–7"
 
 # A page file is a printed page (p001 = p. 1). Google scanned the book from the back, so printed page N is
 # PDF page 479 - N; the page images are those made for the Kaggle OCR run (batch 4).
@@ -31,6 +31,18 @@ PARTS = {
     2: ("Book 1 (end): The physician's seven herbs",
         "Repentance and God's mercy, the physician in prison, the bird and its fledglings, Alexander and the sages",
         ["p006b"] + [f"p{n:03d}" for n in range(7, 24)]),
+    3: ("Book 2: Childhood in Hamburg and Altona",
+        "Her birth, the Jews of Altona and Hamburg, the Swedish war, her grandparents, her parents' marriage",
+        ["p023b"] + [f"p{n:03d}" for n in range(24, 37)]),
+    4: ("Book 2: Her grandmother; the tale of the pious man",
+        "Her grandmother's last years, and the story of the pious man who lost his wife and children",
+        ["p036b"] + [f"p{n:03d}" for n in range(37, 50)]),
+    5: ("Book 2: The riddle; her betrothal and wedding",
+        "The end of the tale, her father's years as warden, her marriage to Ḥayim in Hameln",
+        ["p049b"] + [f"p{n:03d}" for n in range(50, 63)]),
+    6: ("Book 2 (end): Her husband's family; the first years of marriage",
+        "Her father-in-law's children, the move from Hameln to Hamburg, Ḥayim, her first children",
+        ["p062b"] + [f"p{n:03d}" for n in range(63, 75)]),
 }
 
 ABOUT = """Glikl bas Leyb (1646–1724), known as Glikl of Hameln, was a merchant woman of Hamburg and, from 1700, of
@@ -48,7 +60,10 @@ public-domain copy). On pp. 18, 20 and 22 a fold in that copy hides part of the 
 the Munich copy of the same edition (Bayerische Staatsbibliothek,
 <a href="https://www.digitale-sammlungen.de/en/view/bsb11798381">bsb11798381</a>).</li>
 <li><b>OCR:</b> Kraken with the PP-OCRv6 model, line by line, then checked against the scan by eye. Spelling,
-abbreviations and Hebrew words are as printed, misprints included.</li>
+abbreviations and Hebrew words are as printed, misprints included. From Book 2 on, the OCR was first proofread
+against the page image by Gemini 4 Argon, and each of its changes of a whole word was checked by eye. In this type ג
+and נ differ only by a small foot, which is often worn; where the two cannot be told apart, the text has the letter
+that the word needs.</li>
 <li><b>Kaufmann's glosses:</b> his short German footnotes on rare Yiddish words follow the text of each part, with an
 English rendering.</li>
 </ul>
@@ -75,7 +90,7 @@ abridged).</li>
 WORK = {"schema": 1, "slug": "glikl", "order": 40, "kind": "translation",
         "title": "Glikl of Hameln, *Zikhroynes*", "short_title": "*Zikhroynes*", "title_he": TITLE_HE,
         "author": "Glikl bas Leyb of Hameln (1646–1724)",
-        "status_label": "In progress · Book 1 (pp. 1–23)",
+        "status_label": "In progress · Books 1–2 (pp. 1–74)",
         "start": "part-01.html", "start_label": "Book 1: Why I write",
         "summary": "The memoirs of a Jewish merchant woman of Hamburg and Metz, the Yiddish original with an English translation.",
         "base_edition": {"label": "ed. Kaufmann, Frankfurt 1896; archive.org scan",

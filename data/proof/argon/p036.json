@@ -1,0 +1,75 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 36,
+ "width": 2000,
+ "seconds": 29.3,
+ "cost": 0.022052,
+ "usage": {
+  "prompt_tokens": 2618,
+  "completion_tokens": 579,
+  "total_tokens": 3197,
+  "cost": 0.022052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022052,
+   "upstream_inference_prompt_cost": 0.010472,
+   "upstream_inference_completions_cost": 0.01158
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 7,
+   "ocr": "אונ' קצת מה וויא עש אין גנגין האט זוא בלדי אבי זצ\"ל",
+   "fixed": "אונ' קצת מה וויא עש אין גנגין האט זוא בלד' אבי זצ\"ל",
+   "conf": "high",
+   "why": "בלדי -> בלד' (apostrophe, not י)"
+  },
+  {
+   "line": 12,
+   "ocr": "גיוועזין, דאז בעט העמדיר) דאז מיין גרויז מויטר נעביך אן",
+   "fixed": "גיוועזין, דאז בעט העמדיר1) דאז מיין גרויז מויטר נעביך אן",
+   "conf": "high",
+   "why": "missing footnote number 1 after העמדיר"
+  },
+  {
+   "line": 17,
+   "ocr": "אן אונש אונ' אונזרי קינדיר גנישין לאוין, איזט יותר אלש",
+   "fixed": "אן אונש אונ' אונזרי קינדיר גנישין לאזין, איזט יותר אלש",
+   "conf": "high",
+   "why": "לאוין -> לאזין (ז not ו)"
+  },
+  {
+   "line": 19,
+   "ocr": "ער גיוועזין אלז דיא ווילניר) זענין אויז פולין גילאפין אונ' פיל",
+   "fixed": "ער גיוועזין אלז דיא ווילניר2) זענין אויז פולין גילאפין אונ' פיל",
+   "conf": "high",
+   "why": "missing footnote number 2 after ווילניר"
+  },
+  {
+   "line": 23,
+   "ocr": "אלזו האבין מיר וואול י“ קרנקי לייט אויף אונזיר באדים3)",
+   "fixed": "אלזו האבין מיר וואול י' קרנקי לייט אויף אונזיר באדים3)",
+   "conf": "high",
+   "why": "י“ -> י' (single apostrophe after י)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Das Bett Hemden = die Anzahl",
+  "2) Wilnaer s. Kaufmann, die letzte Vertreibung der Juden aus Wien p. 62 n. 5",
+  "3) Bodem = Boden."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,80 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 51,
+ "width": 2000,
+ "seconds": 23.7,
+ "cost": 0.023324,
+ "usage": {
+  "prompt_tokens": 2706,
+  "completion_tokens": 625,
+  "total_tokens": 3331,
+  "cost": 0.023324,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.023324,
+   "upstream_inference_prompt_cost": 0.010824,
+   "upstream_inference_completions_cost": 0.0125
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "איש ורא איני דיא פאר אין קיניב נין ואל נין דא כאם",
+   "fixed": "אליש וויא אייני דיא פאר איין קיניג גין זאל, נון זיא קאם",
+   "conf": "high",
+   "why": "אליש וויא אייני, איין קיניג גין זאל, נון זיא קאם"
+  },
+  {
+   "line": 2,
+   "ocr": "אין דאז שלאם אונ' מאן זאנט זיא בייא דען קיניג אן, אלזו",
+   "fixed": "אין דאז שלאס אונ' מאן זאגט זיא בייא דען קיניג אן, אלזו",
+   "conf": "high",
+   "why": "שלאס (ס not ם), זאגט (ג not נ)"
+  },
+  {
+   "line": 4,
+   "ocr": "נפירט אונ' מאן גאב איר איין שטויל דרויף צו זיטצין אן",
+   "fixed": "גפירט אונ' מאן גאב איר איין שטויל דרויף צו זיטצין אן",
+   "conf": "high",
+   "why": "גפירט (ג not נ)"
+  },
+  {
+   "line": 8,
+   "ocr": "יארין דאז זיא פון אזאמין ווארין אונ' זענין ננץ פאר ענדירט",
+   "fixed": "יארין דאז זיא פון אזאמין ווארין אונ' זענין גנץ פאר ענדירט",
+   "conf": "high",
+   "why": "גנץ (ג not נ)"
+  },
+  {
+   "line": 9,
+   "ocr": "ניווארין אן איר אן גזיכט, אונ' קליידונג, אונ' דער ת\"ח שוויג",
+   "fixed": "גיווארין אן איר אן גזיכט, אונ' קליידונג, אונ' דער ת\"ח שוויג",
+   "conf": "high",
+   "why": "גיווארין (ג not נ)"
+  },
+  {
+   "line": 19,
+   "ocr": "גערין הערין, אונ' ער גבוטי דער שיף מאן אן זייניר פרויא",
+   "fixed": "גערין הערין, אונ' ער גבוטי דער שיף מאן אן זייניר פרויא",
+   "conf": "high",
+   "why": "note: no change needed, matches print"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Lösung."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,67 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 54,
+ "width": 2000,
+ "seconds": 22.8,
+ "cost": 0.019772,
+ "usage": {
+  "prompt_tokens": 2708,
+  "completion_tokens": 447,
+  "total_tokens": 3155,
+  "cost": 0.019772,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019772,
+   "upstream_inference_prompt_cost": 0.010832,
+   "upstream_inference_completions_cost": 0.00894
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "זין אלש מיר אמ' ויא פינין אן דיא קנאבין אומ' יאנימא",
+   "fixed": "זיין אלש מיר אונ' זיא פינגין אן דיא קנאבין אונ' זאגיטין,",
+   "conf": "high",
+   "why": "זיין, אונ', זיא, פינגין, אונ' זאגיטין,"
+  },
+  {
+   "line": 12,
+   "ocr": "וועהר זוא שוועהר דאז ניט מיגליך איזט צו בישיידין זוא",
+   "fixed": "וועהר זוא שוועהר דאז ניט מיגליך איזט צו בישיירין זוא",
+   "conf": "high",
+   "why": "בישיירין (printed with ר instead of ד)"
+  },
+  {
+   "line": 15,
+   "ocr": "וואלטין דען בישייד ניט אן נעמין דען זיא זאגיטין עש וועהר",
+   "fixed": "וואלטין דען בישייר ניט אן נעמין דען זיא זאגיטין עש וועהר",
+   "conf": "high",
+   "why": "בישייר (printed with ר instead of ד)"
+  },
+  {
+   "line": 20,
+   "ocr": "ער זאל ארקענין דאז רעכט צווישן אייך, אונ' זיא וואדין צו",
+   "fixed": "ער זאל ארקענין דאז רעכט צווישן אייך, אונ' זיא ווארין צו",
+   "conf": "high",
+   "why": "ווארין (ר not ד)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) weist = zeigt",
+  "2) Zierung."
+ ],
+ "raw_answer": ""
+}

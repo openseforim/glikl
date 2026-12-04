@@ -1,0 +1,61 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 50,
+ "width": 2000,
+ "seconds": 12.7,
+ "cost": 0.018008,
+ "usage": {
+  "prompt_tokens": 2692,
+  "completion_tokens": 362,
+  "total_tokens": 3054,
+  "cost": 0.018008,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018008,
+   "upstream_inference_prompt_cost": 0.010768,
+   "upstream_inference_completions_cost": 0.00724
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 2,
+   "ocr": "קרעפטין דיא עז נור קאן ביקומין, אום פאר זונין) דעריט)",
+   "fixed": "קרעפטין דיא עז נור קאן ביקומין, אום פאר זונין1) דעריט2)",
+   "conf": "high",
+   "why": "missing footnote numbers 1 and 2"
+  },
+  {
+   "line": 3,
+   "ocr": "דאז בומליין אונ' ווערט גנץ פאר גיפט דער פוגיל פלינט פון",
+   "fixed": "דאז בומליין אונ' ווערט גנץ פאר גיפט דער פוגיל פליגט פון",
+   "conf": "high",
+   "why": "פלינט -> פליגט (ג not נ)"
+  },
+  {
+   "line": 16,
+   "ocr": "רעטיניז, איך מויכטי עש פין דער פרויאן זעל בשט גערין הערין",
+   "fixed": "רעטיניז, איך מויכטי עש פין דער פרויאן זעלבשט גערין הערין",
+   "conf": "high",
+   "why": "זעל בשט -> זעלבשט (one word)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) unversonnen = unverhofft",
+  "2) dorrt",
+  "3) verdorrest du."
+ ],
+ "raw_answer": ""
+}

@@ -1,0 +1,62 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 40,
+ "width": 2000,
+ "seconds": 20.5,
+ "cost": 0.017804,
+ "usage": {
+  "prompt_tokens": 2666,
+  "completion_tokens": 357,
+  "total_tokens": 3023,
+  "cost": 0.017804,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017804,
+   "upstream_inference_prompt_cost": 0.010664,
+   "upstream_inference_completions_cost": 0.00714
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 12,
+   "ocr": "מעהר אונ' גאב איר איין ראט דאז זיא איין וועשרין) זולט",
+   "fixed": "מעהר אונ' גאב איר איין ראט דאז זיא איין וועשרין1) זולט",
+   "conf": "high",
+   "why": "missing footnote number 1 in וועשרין1)"
+  },
+  {
+   "line": 25,
+   "ocr": "פרוים ווייב מיט אים דאז עש וואול נאט אין הימיל מוכט",
+   "fixed": "פרוים ווייב מיט אים דאז עש וואול גאט אין הימיל מוכט",
+   "conf": "high",
+   "why": "נאט -> גאט (ג not נ)"
+  },
+  {
+   "line": 26,
+   "ocr": "ארבארמן אביר דיא קלויגי פרומי פרא ארמאנטיי) זיך אם",
+   "fixed": "ארבארמן אביר דיא קלויגי פרומי פרא ארמאנטי4) זיך אם",
+   "conf": "high",
+   "why": "ארמאנטיי) -> ארמאנטי4) (footnote number 4 misread as י)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Wäscherin",
+  "2) anmuthen = angehen",
+  "3) arbeiten",
+  "4) ermannte."
+ ],
+ "raw_answer": ""
+}

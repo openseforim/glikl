@@ -1,0 +1,59 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 66,
+ "width": 2000,
+ "seconds": 24.6,
+ "cost": 0.01732,
+ "usage": {
+  "prompt_tokens": 2660,
+  "completion_tokens": 334,
+  "total_tokens": 2994,
+  "cost": 0.01732,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01732,
+   "upstream_inference_prompt_cost": 0.01064,
+   "upstream_inference_completions_cost": 0.00668
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 9,
+   "ocr": "מאן ניט גיוזעזין דער ער איצונדיר איזט, אביר דער גרושי",
+   "fixed": "מאן ניט גיוועזין דער ער איצונדיר איזט, אביר דער גרושי",
+   "conf": "high",
+   "why": "גיוועזין not גיוזעזין (ו/ז)"
+  },
+  {
+   "line": 14,
+   "ocr": "וועם האט דער גוטי מאן כל עמל ויניעה גיטאן פאר פרעמדי",
+   "fixed": "וועם האט דער גוטי מאן כל עמל ויגיעה גיטאן פאר פרעמדי",
+   "conf": "high",
+   "why": "ויגיעה not ויניעה (ג/נ)"
+  },
+  {
+   "line": 24,
+   "ocr": "הילדסום אויף נינומין ווארדין וואז זאל איך פיל שרייבן וואז",
+   "fixed": "הילדסום אויף גינומין ווארדין וואז זאל איך פיל שרייבן וואז",
+   "conf": "high",
+   "why": "גינומין not נינומין (ג/נ)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Leffmann Behrens; vgl. Kaufmann, Samson Wertheimer 86 n. 1."
+ ],
+ "raw_answer": ""
+}

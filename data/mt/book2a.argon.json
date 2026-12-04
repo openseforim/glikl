@@ -1,0 +1,345 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "seconds": 106.2,
+ "cost": 0.204376,
+ "usage": {
+  "prompt_tokens": 11579,
+  "completion_tokens": 7903,
+  "total_tokens": 19482,
+  "cost": 0.204376,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.204376,
+   "upstream_inference_prompt_cost": 0.046316,
+   "upstream_inference_completions_cost": 0.15806
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "rows": [
+  {
+   "start": "ספר שני בס\"ד. דאר ווייל",
+   "en": "Book Two, with the help of Heaven. Since this, and what is already written, and what I shall yet write, has come out of a greatly grieving heart after the passing of my dear husband, peace be upon him, who was our faithful shepherd—now certainly because of our sins the Omnipresent, blessed be He, has taken him to Himself, \"for the righteous man is taken away because of evil\" [Isa 57:1]—now I do not want to dwell on this at length here, for I intend, if God wills, to leave this to you in seven small books, if the Lord decrees life."
+  },
+  {
+   "start": "אלזו פאר מיין איך ווערט",
+   "en": "So I think it will be best that I begin it from my birth. My birth, I believe, was in the year [5]407 (1646/47) in the holy community of Hamburg, when my virtuous, pious mother brought me into the world with the help and mercy of the great God."
+  },
+  {
+   "start": "אונ' אויב אונזיר חז\"ל שונט",
+   "en": "And even though our sages of blessed memory said, \"It were better for man not to have been created than to have been created\" [b.Eruv 13b], because a person must endure so much in this sinful world, yet I thank and praise my Creator that He created me according to His will and good pleasure; and I pray to the good, gracious God, since He did indeed create me according to His holy will, that He take me into His holy protection and [save] me from the . . . . . . . . . ⚠1"
+  },
+  {
+   "start": "הונגיריג איזט גיוועזין בביתו גאנגין,",
+   "en": ". . . went into his house hungry came out again satisfied. He had his children, sons as well as daughters, instructed in the things of Heaven and the things of the world."
+  },
+  {
+   "start": "איך בין אין המבורג גיבארין",
+   "en": "I was born in Hamburg; but as I have heard from my dear parents and others too, I was not yet three years old when all the children of Israel were expelled from Hamburg and all had to move to Altona, which belongs to the King of Denmark, may his majesty be exalted, and the children of Israel have good privileges from him."
+  },
+  {
+   "start": "דאז אלטנה איזט קוים איין",
+   "en": "This Altona is barely a quarter of an hour from Hamburg. In Altona there lived a number of householders, about twenty-five households, and there we had our synagogue and our cemetery. So we lived in Altona for some time."
+  },
+  {
+   "start": "אונ' ענטליך תוך המבורג משתדל",
+   "en": "And finally they interceded in Hamburg so that the children of Israel in Altona were given passes, so that they were allowed to go into the city and carry on trade. Each pass was valid for four weeks; one obtained it from the presiding mayor of Hamburg, and it cost one ducat. And when the pass expired, one had to take out a new one again;"
+  },
+  {
+   "start": "אביר אויז דען ד' שבועו'",
+   "en": "but out of those four weeks there often became eight weeks, when people had acquaintance with the mayor or the officials. It was, alas, very hard on the people, for they had to seek all their trade in the city, and especially for those who, alas, were poor and needy."
+  },
+  {
+   "start": "מעניכי זיך אופט ארוועגט אהן",
+   "en": "Many a one often ventured to slip into the city without a pass. When they were caught by the officials, they were put in prison; that then cost a great deal of money and caused much trouble before one got them released again."
+  },
+  {
+   "start": "למחרת בהשכמה זוא בלדי זיא",
+   "en": "In the morning, early at daybreak, as soon as they, poor souls, came out of the synagogue, they went into the city, and towards nightfall, when the gate was about to be closed, they went back to Altona. And when they, poor souls, went out, their very lives were often not safe because of the wickedness of evil people, \"empty and reckless fellows\" [Judg 9:4] and rabble, so that every wife, poor soul, thanked God when she had her husband back with her in peace."
+  },
+  {
+   "start": "אונ' זענין צור זעלבי צייט",
+   "en": "And at that time there were not forty householders, counting those who had come from Hamburg to Altona. Nor were there any men of great wealth at that time, yet everyone earned an honest living. The richest man at that time was Ḥayim Fürst, peace be upon him, who was a man of ten thousand Reichsthalers; my father, may the memory of the righteous be a blessing, was a man of eight thousand Reichsthalers; others of six thousand Reichsthalers, and some of two thousand;"
+  },
+  {
+   "start": "אביר זיך זער שין גיפירט",
+   "en": "but they conducted themselves very finely and lived with one another in great love and affection. Indeed, in general they lived better than the richest people do nowadays; and even one who had only five hundred Reichsthalers of his own lived very comfortably, and everyone let himself be \"happy with his lot\" [m.Avot 4:1]—much more so than nowadays in these generations, when the rich cannot be satisfied, and of them it is said: \"No man dies with half his desire in his hand\" [EcclR 1:13]. ⚠2"
+  },
+  {
+   "start": "עכ\"פ גידענקט מיך נאך דאז",
+   "en": "In any case, I still remember that my father was a man of such trust in God that he had no equal. And if he, peace be upon him, had not been so sorely afflicted with the gout, he would have gone very far indeed; and he settled his children very well and honorably."
+  },
+  {
+   "start": "דיזוש איזט גיוועזין אין מייניר",
+   "en": "This was in my childhood, when I was about ten years old: the Swede waged war with the King of Denmark, may his majesty be exalted. I cannot write much news of it, because it happened in my childhood and as a child who had to sit in school."
+  },
+  {
+   "start": "אלזו באותו זמן זענין מיר",
+   "en": "So at that time we sat in Altona in nothing but anxiety, for it was a very cold winter, such a winter as had not been in fifty years; people called it the Swedish Winter. Thus the Swede was able to cross over everywhere, because it was frozen so hard."
+  },
+  {
+   "start": "מיט איין מאלט אם שבת",
+   "en": "All at once, on the Sabbath, the cry came: \"The Swede is coming!\" It was still early morning and we were still lying in bed. We all, poor souls, sprang out of our beds and ran naked and bare with us children into the city, and had to make shift partly with the Sephardim and partly with the burghers."
+  },
+  {
+   "start": "אלזו זענין מיר זמן מעט",
+   "en": "Thus we stayed like that for a short time, until finally my father, of blessed memory, interceded, and he was the first Jew who settled down to live in Hamburg again. Afterwards, little by little, further intercession was made so that more householders came into the city to live, and thus almost all the householders moved into the city to live, except those who had lived in Altona before the expulsion—they remained living in Altona."
+  },
+  {
+   "start": "תוך אותו זמן האט מאן",
+   "en": "During that time people paid very little in taxes to the authorities; each one came to an agreement for himself with those who were appointed for that purpose. But we had no synagogue in the city of Hamburg, and had no privileges at all either, and lived there only by the grace of the City Council, may its majesty be exalted."
+  },
+  {
+   "start": "ב\"י זענין דאך צו זאמין",
+   "en": "Still, the children of Israel came together and held prayer services of ten men in private rooms as best they, poor souls, could. Even though the Council, may its majesty be exalted, knew something of this, they gladly looked the other way;"
+  },
+  {
+   "start": "אביר באם עש גייסטליכי האבין",
+   "en": "but when the clergy became aware of it, they would not tolerate it, and drove us out, poor souls, so that like timid sheep we had to go to synagogue in Altona. This lasted for some time, and then we, poor souls, crept back into our little prayer-rooms again."
+  },
+  {
+   "start": "אלזו איזט עש גיוועזין דאז",
+   "en": "So it has been that at times we have had peace and at times we have been driven out again, down to this very day; and I fear that this will go on for as long as we are in Hamburg and for as long as the burghers rule in Hamburg. May the Omnipresent, blessed be He, in His mercy and in His great lovingkindness have compassion upon us and send our righteous Messiah, that we may serve the Omnipresent, blessed be He and blessed be His name, with a whole heart, so that we may offer our prayer in our Temple in Jerusalem, the Holy City, Amen."
+  },
+  {
+   "start": "אלזו זענין זיא גיזעסין בהמבורג",
+   "en": "So they lived in Hamburg. And as for my father, may the memory of the righteous be a blessing, his trade was in precious stones and other things, like a Jew who nibbles a bit of everything."
+  },
+  {
+   "start": "המלחמה עם דעני מרק ושוויד",
+   "en": "The war between Denmark and the Swede grew ever fiercer, and the King of Sweden had great success, so that he took everything away from the King, and came before the King's capital, where he had his royal residence, and besieged it; and it lacked very little for him to have taken it, if the King had not had such faithful councillors and subjects, who stood by the King, may his majesty be exalted, with property and blood, so that with the help of Heaven he preserved everything."
+  },
+  {
+   "start": "אביר בוודאי אליש מן המקום",
+   "en": "Yet certainly it was all from the Omnipresent, blessed be He and blessed be His name, who preserved him; for he was a merciful king and a just, pious king, may his majesty be exalted, and we children of Israel lived well under him. Although we lived in Hamburg, each householder had to pay only six Reichsthalers in tax, and nothing more."
+  },
+  {
+   "start": "לאחר זה האבין האלענדיר המלך",
+   "en": "After that the Dutch stood by the King and came with their ships through the Sound and made a breach in the war, so that peace was made. But Denmark and Sweden are never well disposed toward each other; even though they are relatives and intermarry with one another, they are always pecking at each other."
+  },
+  {
+   "start": "בזמן הזה איזט אחותי הענדילכי",
+   "en": "At that time my sister Hendelche, peace be upon her, became a bride, betrothed to the son of our master Rabbi Gumpel of Cleves, and he gave her eighteen hundred Reichsthalers as a dowry. At that time that was a very great deal, and there was no one in Hamburg who had given so much up to that time; on the other hand, it was also the most distinguished match in all Germany, and the whole world marvelled at the great dowry and the good match."
+  },
+  {
+   "start": "אביר אבי זצ\"ל איזט אין",
+   "en": "But my father, may the memory of the righteous be a blessing, was established in his business and was a man of great trust in God, who relied on the Holy One, blessed be He, that He would help him to marry off his other children honorably as well. For he, peace be upon him, conducted himself in his household and in entertaining guests and in everything better than the rich people nowadays who have thirty thousand and more of their own, and he kept this up until the day of his death."
+  },
+  {
+   "start": "נון זאלל איך שרייבין פון",
+   "en": "Now if I were to write of the wedding that he made for my sister, peace be upon her, and of the fine, distinguished people who came with my father's kinsman by marriage, our master Rabbi Gumpel, and what a holy man, peace be upon him, he was, I could not describe it enough. Indeed, he was not like those of nowadays: how honorably he delivered what he had promised, and how grandly everything went at the wedding, I cannot write out in full; and above all, how he, peace be upon him, gladdened the poor and needy—may we all enjoy his merit!"
+  },
+  {
+   "start": "אבי זצ\"ל איזט ניט זוא",
+   "en": "My father, may the memory of the righteous be a blessing, was not so very rich a man; but, as already mentioned, he had his trust in the Omnipresent, blessed be He, and owed nothing to anyone. Thus he, peace be upon him, supported himself honorably and toiled very hard so that, with the help of Heaven, he supported his wife and children. He, peace be upon him, was afflicted with sufferings and was already a man advanced in years; therefore he hurried very much to marry off his children."
+  },
+  {
+   "start": "ער ע\"ה האט אמי תי'",
+   "en": "When he, peace be upon him, married my mother, may she live, he was a widower; he had had a wife for full fifteen years and more, and had had no children with her. When she, peace be upon her, died, after her death my father, peace be upon him, married my mother, may she live."
+  },
+  {
+   "start": "זיא איזט נעביך איין פארלאזין",
+   "en": "She was, poor soul, a forlorn orphan; and my dear, pious mother often told me what hardships she, poor soul, had suffered in her orphanhood together with her pious mother, the righteous Mata, peace be upon her. I still knew her; there was never a more pious, clever woman than she, peace be upon her."
+  },
+  {
+   "start": "מיין עלטיר פאטיר ע\"ה האט",
+   "en": "My grandfather, peace be upon him, was called Reb Nathan Melrich; he lived in the town of Detmold and was a very rich man and a fine, distinguished man. In the end he received an expulsion order there, so that he had to leave the place with his wife and children, and they betook themselves to Altona."
+  },
+  {
+   "start": "צור זעלבין צייט האבין קיין",
+   "en": "At that time not ten householders lived there, and people were only just beginning to settle there. At that time Altona was a county that belonged to the Count of Schauenburg, and Nathan Spanier, peace be upon him, was the first who brought it about that Jews lived in Altona."
+  },
+  {
+   "start": "אונ' צו דער זעלביגי צייט",
+   "en": "And at that time Altona and the whole county of Pinneberg did not yet belong to the kingdom of Denmark; but after that the said count died without issue, and so it fell to the kingdom of Denmark. Then people settled there one by one."
+  },
+  {
+   "start": "דער נתן שפאניער האט חתנו",
+   "en": "This Nathan Spanier settled his son-in-law, our master Rabbi Löb, in Altona as well. This Reb Löb was a man from Hildesheim; to be sure, he was not a rich man, yet he was an honorable man, peace be upon him, who married off his children honorably, as was the custom at that time."
+  },
+  {
+   "start": "אשתו אסתר ע\"ה איזט גאר",
+   "en": "His wife Esther, peace be upon her, was a very capable, pious, honorable woman and understood business very well; she literally supported the whole house, and every time traveled to the Kiel fair, the Kieler Umschlag, with wares—that is to say, she did not take many wares along; people in those days were easily contented. She spoke very well; the Omnipresent, blessed be He, gave her grace in the eyes of all who saw her, and the noblewomen in Holstein liked her very much."
+  },
+  {
+   "start": "אלזו האבין זיא איר קינדר",
+   "en": "So they gave their children three to four hundred Reichsthalers as dowry, and yet had sons-in-law who were men of great wealth: such as Reb Elijah Ballin, peace be upon him, who was a very rich man of thirty thousand Reichsthalers; and Reb Moses Goldzieher, a very rich man; and furthermore his son, our master Rabbi Moses, who was a very rich and fine man until the day of his death. His son Reb Lipman, though not so very rich a man, yet supported himself nicely and honorably, and his children even more so."
+  },
+  {
+   "start": "דאז איך זולכיש דארום שרייב",
+   "en": "I write this because it does not depend on big dowries, as could be seen in those times, when people gave their children little dowry and they became very rich."
+  },
+  {
+   "start": "נון ווידר צו אונזיר צוועק",
+   "en": "Now to come back to our subject: when my grandfather Reb Nathan Melrich, peace be upon him, received an expulsion order, as mentioned, he betook himself into the house of Reb Löb, the son-in-law of Nathan Spanier, and brought great wealth with him—so much so that Esther, the wife of the aforesaid Reb Löb, often told me wonders about that wealth: whole chests full of gold chains and other jewelry, and whole big purses of pearls, so that at that time within a hundred parasangs there was no such rich man."
+  },
+  {
+   "start": "וועלכיש אביר בעו\"ה ניט לנג",
+   "en": "This, however, for our many sins, did not last long. A plague—may God preserve us!—broke out, and my grandfather and several children died. My late grandmother still kept two unmarried daughters left over; she went out with them \"naked and lacking everything\" [Deut 28:48], and told me how they, poor souls, had to suffer want: they had no bed, nothing, and had to make their night's lodging on wood and stone."
+  },
+  {
+   "start": "אויב זיא שונט צווארין איין",
+   "en": "Although she had previously married off a daughter, she, poor soul, was unable to come to her aid. She had also married off a son, Reb Mordecai by name, who was doing very well, a man of great wealth; but at that same time he too—he and his wife and child—died in the plague, may God preserve us!"
+  },
+  {
+   "start": "אלזו האט זיך מיין ליבי",
+   "en": "So my dear grandmother suffered great hardships with her two orphans, and literally had to creep from one house to another \"until the indignation be overpast\" [Isa 26:20]. When the plague had somewhat ceased, she wanted to live in her house again and have her things aired out;"
+  },
+  {
+   "start": "אביר דאר האט זיא וויניק",
+   "en": "but she found little there. Her best things were gone: neighbors had lived in her house and had pried up the floorboards and broken everything open, and had taken away almost everything that was hers, leaving very little over for her and her orphans, poor souls."
+  },
+  {
+   "start": "נון וואז האט זיא נעביך",
+   "en": "Now what could she, poor soul, do? My pious grandmother, peace be upon her, still had a few pledges left, from which she supported herself with her orphans. The two orphans were my aunt Ulk and my revered mother, Mistress Bela, may she live."
+  },
+  {
+   "start": "ענטליך האט דיא גוטי פרא",
+   "en": "In the end the good woman, my grandmother, peace be upon her, saved ⚠3 and scraped together enough so that she married off the orphan Ulk, and made a match with Reb David Hene, peace be upon him, who was a great man of his generation and held the rabbinate of the province and, as I believe, was head of the rabbinical court in Friesland; afterwards he came to Altona, and they accepted him there as head of the rabbinical court."
+  },
+  {
+   "start": "דער חתן האט גיהיישן אלי'",
+   "en": "The bridegroom was called Elijah Cohen, peace be upon him; she gave him five hundred Reichsthalers as dowry. Within a short time he came to great wealth and was a very successful man;"
+  },
+  {
+   "start": "אביר ער איזט בעו\"ה בנערותיו",
+   "en": "but for our many sins he died in his youth, when he was not yet forty years old. If the Omnipresent, blessed be He, had spared his life, a great man would have come of him, \"for the Lord made all that he did to prosper in his hand\" [Gen 39:3]: when he, saving your presence, took dung in his hand, it literally turned to gold. But his turn of fate came upon him all too quickly."
+  },
+  {
+   "start": "ובאותו פעם ג\"כ גיצענק גיוועזין,",
+   "en": "And at that time there was also quarrelling over the office of communal leader. My father, may the memory of the righteous be a blessing, had been communal leader for many, many years; and this Elijah Cohen, peace be upon him, had a high opinion of himself—he was a young man and his wealth was growing greater day by day, a scholar and of a good family, as his father was our master Rabbi David Hene—so that several times he let it be heard: \"Why should I not be communal leader just as well as my brother-in-law Löb is? Am I not as clever as my brother-in-law Löb is? Am I not as rich as he is? Am I not of as good a family as he is?\" But the Omnipresent, blessed be He, who had thus appointed and ordained his time and his end, took him away at that time."
+  },
+  {
+   "start": "בחייו זענין קהל באיתו פעם",
+   "en": "In his lifetime, at that same time, the community also fell into disputes, and as is the way of the world, one held with this party and another with that party; so things went very badly in our community at that time, for our many sins."
+  },
+  {
+   "start": "בראשון גישטארבין פייבלמן ע\"ה פרנס",
+   "en": "First died Feivelman, peace be upon him, who had been communal leader; after that died Ḥayim Fürst, peace be upon him, the richest man in the community, who had also been communal leader; after that Abraham the beadle took to his bed and died, and before his soul departed he said, \"I have been summoned to the heavenly academy and court of law to give testimony.\""
+  },
+  {
+   "start": "חיים פירשט ע\"ה האט איין",
+   "en": "Ḥayim Fürst, peace be upon him, had a son called Reb Zalman, who was charity warden; he too died—he was an esteemed man, peace be upon him, a great scholar—and other householders whom I have forgotten. Thus did the Omnipresent, blessed be He, put an end to the quarrel over the communal leaders."
+  },
+  {
+   "start": "נון ווידר צו אמי זקנתי",
+   "en": "Now to come back to my grandmother Mata, peace be upon her: when she had married off my aunt Ulk, peace be upon her, nothing at all remained to her, and she had the orphan, my mother, may she live, who was a young girl of eleven years. She betook herself with her into the house of her daughter Gluck, peace be upon her, who was married to Jacob Ree, peace be upon him."
+  },
+  {
+   "start": "נון דער יאקב ריא ע\"ה",
+   "en": "Now this Jacob Ree, peace be upon him, was to be sure no man of great wealth, yet he was an honorable man who gave his children four hundred to five hundred Reichsthalers as dowry, and made nothing but extraordinary matches for his children, took in none but fine young men, and allied himself with good families."
+  },
+  {
+   "start": "ווען נון אמי זקנתי זמן",
+   "en": "Now when my grandmother had been with them for some time—and she had orphaned grandchildren there too—perhaps at times she became too much of a burden to them, or else something untoward happened, as often happens between parents and children; so she, poor soul, went with her orphan girl to my aunt Ulk, and they supported themselves entirely on their own."
+  },
+  {
+   "start": "דהיינו אמי תי' האט גאר",
+   "en": "That is to say, my mother, may she live, knew very well how to make bobbin-lace of silver and gold thread. And the Omnipresent, blessed be He, showed her grace so that merchants in Hamburg gave her silver and gold to make into lace. Jacob Ree, peace be upon him, stood surety for her the first time; afterwards, when the merchants saw that she kept her word honestly and delivered their goods back to the merchants at the proper time, they trusted her by herself."
+  },
+  {
+   "start": "אמי תי' האט אך כמה",
+   "en": "My mother, may she live, also had several girls with her who made lace for her, and my mother, may she live, was their teacher, so that they learned from her, and so that in the end she supported herself and her mother from it, and they were able to dress nicely and cleanly from it as well."
+  },
+  {
+   "start": "אביר האבין נעביך ניט פיל",
+   "en": "Yet they, poor souls, did not have much left over, so that my mother, may she live, often made do the whole day with a piece of bread, and took everything in good part, and placed her trust in the Holy One, blessed be He, who has not forsaken her to this day; and she has kept that same trust down to this very day. Would that I too could take such a nature upon myself! Well, the Omnipresent, blessed be He and blessed be His name, does not give to every person alike."
+  },
+  {
+   "start": "נון אבי זצ\"ל וויא שונט",
+   "en": "Now my father, may the memory of the righteous be a blessing, as already mentioned, before he married my mother, may she live, had had a wife whose name was Reize. She is said to have been a very fine person and a great lady, and kept a great, distinguished household; in the end she died and left no children with my father, may the memory of the righteous be a blessing."
+  },
+  {
+   "start": "דיא זעלבי האט צופארין איין",
+   "en": "She had previously had an only daughter, so that my father, may the memory of the righteous be a blessing, got a stepdaughter with his first wife, who had no equal both in her beauty and in her accomplishments; she knew French like water, which once stood my father, may the memory of the righteous be a blessing, in very good stead."
+  },
+  {
+   "start": "דען אבי זצ\"ל האט איין",
+   "en": "For my father, may the memory of the righteous be a blessing, held a pledge from a nobleman for five hundred Reichsthalers. After some time the nobleman came with two other noblemen and wanted to redeem the pledge. My father, may the memory of the righteous be a blessing, suspected nothing amiss, and went upstairs to fetch the pledge."
+  },
+  {
+   "start": "בתו חורגה שטיט בייא דער",
+   "en": "His stepdaughter was standing by the clavichord and playing on it, so that the time should not seem long to the noblemen. So the noblemen stood by her and conferred together: \"When the Jew comes with our pledge, we will take it without paying and walk off.\" They said this in French, and did not think that the girl understood it."
+  },
+  {
+   "start": "אלזו איזט אבי זצ\"ל מיט",
+   "en": "When my father, may the memory of the righteous be a blessing, came with the pledge, she began to sing out loud: \"Upon my life, not the pledge! Today here, and tomorrow 'and he fled'!\" In her haste, poor thing, she could not bring out anything else."
+  },
+  {
+   "start": "אלזו זאגט אבי זצ\"ל צום",
+   "en": "So my father, may the memory of the righteous be a blessing, said to the nobleman, \"My lord, where is the money?\" The nobleman said, \"Give me the pledge.\" My father, may the memory of the righteous be a blessing, said, \"I will not give up the pledge; I must have the money first.\" Then the one nobleman said to the others, \"Brothers, we are betrayed! The wench must know French!\" And they ran out of the house with threats."
+  },
+  {
+   "start": "דען אנדרין טאג קומט דער",
+   "en": "The next day the nobleman came alone and gave my father, may the memory of the righteous be a blessing, his principal and interest for the pledge, and said, \"You have had great benefit from it, and invested your money well, in having your daughter taught French,\" and with that he went his way."
+  },
+  {
+   "start": "נון אבי זצ\"ל האט דיא",
+   "en": "Now my father, may the memory of the righteous be a blessing, kept this stepdaughter with him and treated her no differently than his own child born of his body. He also married her off and made a very good match for her: she got a husband from Aurich, the son of Reb Kalman of Aurich."
+  },
+  {
+   "start": "אביר זיא איזט אין ערשטין",
+   "en": "But she died in her first childbirth, peace be upon her. A few days afterwards she was robbed in the grave and stripped of her shrouds. She came in a dream and revealed it; so they opened her grave and found it so. The women quickly went and sewed other shrouds for her. While they were sitting and sewing, the maid came into the"
+  }
+ ],
+ "glosses": {
+  "24.1": "A leaf is missing here.",
+  "24.2": "On 16 August 1648; see Schudt, Jüdische Merckwürdigkeiten I, 373.",
+  "24.3": "Dukaten (ducat).",
+  "24.4": "erkühnt (ventured, dared).",
+  "25.1": "allgemein, in genere (in general).",
+  "25.2": "selbst (even).",
+  "25.3": "Zipperlein (gout).",
+  "27.1": "See Schudt I, 376.",
+  "27.2": "belagert (besieged).",
+  "27.3": "Frederick III.",
+  "27.4": "obgleich (although).",
+  "27.5": "durch'm Sund (through the Sound).",
+  "28.1": "verwundert (marvelled, was amazed).",
+  "28.2": "Gästen (guests, entertaining guests).",
+  "28.3": "pompös? (pompous, grand?).",
+  "29.1": "in Nöthen gewesen (suffered hardship, was in distress).",
+  "29.2": "Pinneberg.",
+  "29.3": "ohne (without).",
+  "30.1": "Kielerumschlag (the Kieler Umschlag, the annual fair and money market at Kiel).",
+  "30.2": "adelige Damen (noblewomen).",
+  "30.3": "Holstein.",
+  "30.4": "gemocht (liked).",
+  "30.5": "Eidame (sons-in-law).",
+  "30.6": "See Cod. 335 of the Hamburg City Library in Steinschneider's Catalogue, p. 162.",
+  "31.1": "Pest, Gott bewahre uns = בר מנן (plague, God preserve us).",
+  "31.2": "Böden (floors, floorboards).",
+  "32.1": "mit Verlaub = עמכם הסליחה (saving your presence, pardon the expression).",
+  "32.2": "Schicksalswendung (turn of fate).",
+  "32.3": "dünken (think oneself, have a high opinion of oneself).",
+  "33.1": "In F corrected to אולק (Ulk).",
+  "33.2": "klöppeln (to make bobbin-lace).",
+  "33.3": "Mädchen (girls).",
+  "34.1": "Natur (nature, disposition).",
+  "34.2": "zuvoren eher = bevor (before).",
+  "34.3": "auslösen (redeem).",
+  "34.4": "beim Clavier (at the clavichord); Klaffzimmer, evidently a German folk etymology for clavicymbalum, from which French clavecin also arose; Grimm, Deutsches Wörterbuch V, 899 knows only the form Klaffenzimmer; on the family name Klaffzimmerer = קלפצימרר see my note on S. Hock, Die Familien Prags, p. 319 n. 1.",
+  "35.1": "Hast (haste).",
+  "35.2": "Drohworten (threatening words, threats).",
+  "35.3": "habt (have).",
+  "35.4": "gekrogen = gekriegt, bekommen (got, received).",
+  "35.5": "Aurich.",
+  "35.6": "Pulcelle = die Magd (the maid); see Grünbaum, Jüdisch-deutsche Chrestomathie, p. 175 n. 1."
+ },
+ "notes": {
+  "1": ". . . . . . . . . 1): As footnote 1 on p. 24 notes, a leaf of the manuscript is missing here; the text breaks off in the middle of Glikl's prayer and resumes in the middle of a sentence describing her father's hospitality and household.",
+  "2": "וחצי (טוב)[תאו]תו בידו: The printed text has טובתו ('his good') in parentheses and emends in brackets to תאותו ('his desire'), the standard wording of the midrashic saying.",
+  "3": "(גישראפט) [גישפארט]: The printed text has גישראפט ('scraped') in parentheses and emends in brackets to גישפארט ('saved')."
+ },
+ "raw_answer": ""
+}

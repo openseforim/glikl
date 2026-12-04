@@ -1,0 +1,89 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 74,
+ "width": 2000,
+ "seconds": 18.2,
+ "cost": 0.024864,
+ "usage": {
+  "prompt_tokens": 2611,
+  "completion_tokens": 721,
+  "total_tokens": 3332,
+  "cost": 0.024864,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024864,
+   "upstream_inference_prompt_cost": 0.010444,
+   "upstream_inference_completions_cost": 0.01442
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "מאן זאנט מן עשרת אלפים ר\"ט ויותר וויא בתי ציפור איזט",
+   "fixed": "מאן זאגט מן עשרת אלפים ר\"ט ויותר וויא בתי ציפור איזט",
+   "conf": "high",
+   "why": "זאנט -> זאגט"
+  },
+  {
+   "line": 5,
+   "ocr": "מיט מיין נתן שי' וואז פאר איין שמחה אליש בעלי זציל",
+   "fixed": "מיט מיין נתן שי' וואז פאר איין שמחה אליש בעלי זצ\"ל",
+   "conf": "high",
+   "why": "זציל -> זצ\"ל"
+  },
+  {
+   "line": 10,
+   "ocr": "ונהמה מער האבי אליש וואז איך האף אן מייני קינדיר צו",
+   "fixed": "ונחמה מער האבי אליש וואז איך האף אן מייני קינדיר צו",
+   "conf": "high",
+   "why": "ונהמה -> ונחמה"
+  },
+  {
+   "line": 21,
+   "ocr": "אונז זינדיני מענשין אליש בייא אונזרין לעבין פאסירט אונ' וואז",
+   "fixed": "אונז זינדיגי מענשין אליש בייא אונזרין לעבין פאסירט אונ' וואז",
+   "conf": "high",
+   "why": "זינדיני -> זינדיגי"
+  },
+  {
+   "line": 25,
+   "ocr": "וואז פאר איין שמחה אליש בעלי :.vorgeschossen 2) F (1",
+   "fixed": "",
+   "conf": "high",
+   "why": "footnote line included in main text OCR"
+  },
+  {
+   "line": 26,
+   "ocr": "זצ\"ל ניהאט האט אונד וואז פאר איין חשובי ברית מילה בעלי",
+   "fixed": "",
+   "conf": "high",
+   "why": "footnote line included in main text OCR"
+  },
+  {
+   "line": 27,
+   "ocr": "זצ\"ל נימאכט האט איז ניט צו בישרייבין הש\"י זאל נעבן מיר פיל",
+   "fixed": "",
+   "conf": "high",
+   "why": "footnote line included in main text OCR"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) vorgeschossen",
+  "2) F.: וואז פאר איין שמחה אליש בעלי זצ\"ל גיהאט האט אונד וואז פאר איין חשובי ברית מילה בעלי זצ\"ל גימאכט האט איז ניט צו בישרייבין הש\"י זאל געבן מיר פיל שמחות אן אללי קינדר ארלעבין זאלין",
+  "3) alle, die das lesen s. Grünbaum a. a. O. 43 f."
+ ],
+ "raw_answer": ""
+}

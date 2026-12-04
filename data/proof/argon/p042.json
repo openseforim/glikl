@@ -1,0 +1,55 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 42,
+ "width": 2000,
+ "seconds": 25.9,
+ "cost": 0.015864,
+ "usage": {
+  "prompt_tokens": 2691,
+  "completion_tokens": 255,
+  "total_tokens": 2946,
+  "cost": 0.015864,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015864,
+   "upstream_inference_prompt_cost": 0.010764,
+   "upstream_inference_completions_cost": 0.0051
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 11,
+   "ocr": "קינדר פון הויזן), עז וואלטי אביר אליז ניקש העלפין אונ' זיא",
+   "fixed": "קינדר פון הויזן3), עז וואלטי אביר אליז ניקש העלפין אונ' זיא",
+   "conf": "high",
+   "why": "missing footnote number 3 before )"
+  },
+  {
+   "line": 14,
+   "ocr": "אודיר זאכין) פון אירי מוטיר זוא ליפטין זיא צו אירין פאטיר",
+   "fixed": "אודיר זאכין4) פון אירי מוטיר זוא ליפטין זיא צו אירין פאטיר",
+   "conf": "high",
+   "why": "missing footnote number 4 before )"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Elle",
+  "2) stracks",
+  "3) von aussen",
+  "4) sahen."
+ ],
+ "raw_answer": ""
+}

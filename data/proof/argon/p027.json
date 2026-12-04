@@ -1,0 +1,77 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 27,
+ "width": 2000,
+ "seconds": 15.9,
+ "cost": 0.022052,
+ "usage": {
+  "prompt_tokens": 2678,
+  "completion_tokens": 567,
+  "total_tokens": 3245,
+  "cost": 0.022052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022052,
+   "upstream_inference_prompt_cost": 0.010712,
+   "upstream_inference_completions_cost": 0.01134
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 6,
+   "ocr": "וועדט זוא לנג מיר בהמבורג זענין אונ' זוא לנג דיא בערגירייא",
+   "fixed": "ווערט זוא לנג מיר בהמבורג זענין אונ' זוא לנג דיא בערגירייא",
+   "conf": "high",
+   "why": "וועדט -> ווערט"
+  },
+  {
+   "line": 16,
+   "ocr": "ריזידענטשטאט אין גיהאט אונ' זעלביגי בילעגירט) אונ' ניט",
+   "fixed": "ריזידענטשטאט אין גיהאט אונ' זעלביגי בילעגירט2) אונ' ניט",
+   "conf": "high",
+   "why": "missing footnote number 2"
+  },
+  {
+   "line": 21,
+   "ocr": "ב\"ה וביש דער אין האט ערהאלטין דען ער איזט איין מלך",
+   "fixed": "ב\"ה וב\"ש דער אין האט ערהאלטין דען ער איזט איין מלך",
+   "conf": "high",
+   "why": "וביש -> וב\"ש"
+  },
+  {
+   "line": 23,
+   "ocr": "זענין וואול אונטיר אין גיזעסין, חאטשיי) מיר האבין תוך המבורג",
+   "fixed": "זענין וואול אונטיר אין גיזעסין, חאטשי4) מיר האבין תוך המבורג",
+   "conf": "high",
+   "why": "חאטשיי) -> חאטשי4)"
+  },
+  {
+   "line": 26,
+   "ocr": "אונ' מיט אירי ספינות דורכים זונט') קומין אונ' איין לאך אין",
+   "fixed": "אונ' מיט אירי ספינות דורכים זונט5) קומין אונ' איין לאך אין",
+   "conf": "high",
+   "why": "זונט') -> זונט5)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Vgl. Schudt I, 376",
+  "2) belagert",
+  "3) Friedrich III",
+  "4) obgleich",
+  "5) durch'm Sund."
+ ],
+ "raw_answer": ""
+}

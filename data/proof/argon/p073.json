@@ -1,0 +1,90 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 73,
+ "width": 2000,
+ "seconds": 28.5,
+ "cost": 0.025916,
+ "usage": {
+  "prompt_tokens": 2674,
+  "completion_tokens": 761,
+  "total_tokens": 3435,
+  "cost": 0.025916,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025916,
+   "upstream_inference_prompt_cost": 0.010696,
+   "upstream_inference_completions_cost": 0.01522
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 1,
+   "ocr": "אמי תי' איר קינד נעבין אונ' מיינש גינומין דאז גנטצי בית",
+   "fixed": "אמי תי' איר קינד געבין אונ' מיינש גינומין דאז גנטצי בית",
+   "conf": "high",
+   "why": "נעבין -> געבין (ג not נ)"
+  },
+  {
+   "line": 10,
+   "ocr": "זיך איין יפה בית ניהייארט אונ' נ' ר\"ט הייאר') דאז שנה",
+   "fixed": "זיך איין יפה בית גיהייארט אונ' נ' ר\"ט הייאר1) דאז שנה",
+   "conf": "high",
+   "why": "ניהייארט -> גיהייארט; הייאר') -> הייאר1)"
+  },
+  {
+   "line": 11,
+   "ocr": "געבין אונ' זענין [למזיט] מיט מייט אונ' קנעכט אין אונזיר בית",
+   "fixed": "געבין אונ' זענין [למז\"ט] מיט מייט אונ' קנעכט אין אונזיר בית",
+   "conf": "high",
+   "why": "[למזיט] -> [למז\"ט]"
+  },
+  {
+   "line": 12,
+   "ocr": "גיצאנין, וואור אונש אך דער היכשטי זוא גינעדינליך דאר בייא",
+   "fixed": "גיצאגין, וואור אונש אך דער היכשטי זוא גינעדיגליך דאר בייא",
+   "conf": "high",
+   "why": "גיצאנין -> גיצאגין; גינעדינליך -> גינעדיגליך"
+  },
+  {
+   "line": 15,
+   "ocr": "גינומן האלט איך ניט) דאז איין גליקליכר אונ' ליבר פאר",
+   "fixed": "גינומן האלט איך ניט2) דאז איין גליקליכר אונ' ליבר פאר",
+   "conf": "high",
+   "why": "ניט) -> ניט2) (footnote 2)"
+  },
+  {
+   "line": 24,
+   "ocr": "גיוועזין וועלכין מיד פאר ערשט בייא אונז גיהאט די קינדיר",
+   "fixed": "גיוועזין וועלכין מיר פאר ערשט בייא אונז גיהאט די קינדיר",
+   "conf": "high",
+   "why": "מיד -> מיר (ר not ד)"
+  },
+  {
+   "line": 25,
+   "ocr": "צו ווארין) איזה שני' לאחר זה איזט ער איזהו שני' פון אונז",
+   "fixed": "צו ווארין4) איזה שני' לאחר זה איזט ער איזהו שני' פון אונז",
+   "conf": "high",
+   "why": "ווארין) -> ווארין4) (footnote 4)"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Miethe",
+  "2) glaube ich nicht",
+  "3) Paar Volk = Eheleute",
+  "4) pflegen."
+ ],
+ "raw_answer": ""
+}

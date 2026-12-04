@@ -1,0 +1,66 @@
+{
+ "model": "google/gemini-4-argon",
+ "effort": "low",
+ "page": 48,
+ "width": 2000,
+ "seconds": 21.4,
+ "cost": 0.01874,
+ "usage": {
+  "prompt_tokens": 2690,
+  "completion_tokens": 399,
+  "total_tokens": 3089,
+  "cost": 0.01874,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01874,
+   "upstream_inference_prompt_cost": 0.01076,
+   "upstream_inference_completions_cost": 0.00798
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 0,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "corrections": [
+  {
+   "line": 3,
+   "ocr": "איך מיין אין קומניש) אונ' דורפט מיך ניט צו פירכטין דז",
+   "fixed": "איך מיין אין קומניש1) אונ' דורפט מיך ניט צו פירכטין דז",
+   "conf": "high",
+   "why": "missing footnote number 1 before )"
+  },
+  {
+   "line": 11,
+   "ocr": "קינדר דאז ער זיא זוא יעמירליך פאר לארין האט, אלזו קאס",
+   "fixed": "קינדר דאז ער זיא זוא יעמירליך פאר לארין האט, אלזו קאם",
+   "conf": "high",
+   "why": "קאם not קאס (ם not ס)"
+  },
+  {
+   "line": 13,
+   "ocr": "ווארין איז, אונ' ווייל נון אלי דיא שיף לייט פאר מיין שלאם",
+   "fixed": "ווארין איז, אונ' ווייל נון אלי דיא שיף לייט פאר מיין שלאס",
+   "conf": "high",
+   "why": "שלאס not שלאם (ס not ם)"
+  },
+  {
+   "line": 24,
+   "ocr": "זולטי אים ניט לנג אויף האלטין, זוא זאגט דער תיח היינט",
+   "fixed": "זולטי אים ניט לנג אויף האלטין, זוא זאגט דער ת\"ח היינט",
+   "conf": "high",
+   "why": "ת\"ח not תיח"
+  }
+ ],
+ "missing_lines": [],
+ "footnotes": [
+  "1) Einkommniss = Einkommen."
+ ],
+ "raw_answer": ""
+}
