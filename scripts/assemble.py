@@ -1,7 +1,8 @@
-"""Assemble Book 2 (p. 23 line 11 - p. 74 line 19) for the reader from Argon's four pieces (mt_argon.py book2a-d) and
-the proofread pages (data/proof, made by proof_argon.py apply).
+"""Assemble one book (Book 2 on; books.py gives its pieces) for the reader from Argon's pieces (mt_argon.py) and the
+proofread pages (data/proof, made by proof_argon.py apply).
 
-  py -3.13 scripts/assemble_book2.py          -> data/he/p023b.txt ... p074.txt, data/en/part-03..06.*, a report
+  py -3.13 scripts/assemble.py 2      -> data/he/p023b.txt ... p074.txt, data/en/part-03..06.*, a report
+  py -3.13 scripts/place_calls.py run 2   -> data/mt/book2_calls.argon.json; then assemble.py 2 again
 
 - The pieces were cut at page ends, mid-sentence: the last row of a piece and the first row of the next are joined
   (SEAMS gives the English at each join).
@@ -19,27 +20,21 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
 PROOF, MT, HE, EN = ROOT / "data" / "proof", ROOT / "data" / "mt", ROOT / "data" / "he", ROOT / "data" / "en"
-JOBS = ["book2a", "book2b", "book2c", "book2d"]
-FIRST_PART = 3
-START, END = (23, 11), (74, 19)
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from books import BOOKS  # noqa: E402
+
+if len(sys.argv) != 2 or not sys.argv[1].isdigit() or int(sys.argv[1]) not in BOOKS:
+    sys.exit(__doc__)
+BOOK = int(sys.argv[1])
+SPEC = BOOKS[BOOK]
+JOBS = [p[0] for p in SPEC["pieces"]]
+FIRST_PART = SPEC["first_part"]
+START, END = SPEC["pieces"][0][1], SPEC["pieces"][-1][2]
 CALL = re.compile(r"(?<=[א-ת׳״'\")\].])\s?(\d{1,2})\)")
 
 # English at each join: (text cut from the end of the earlier row, text it becomes), (prefix cut from the later row)
-SEAMS = {
-    "book2b": (("the maid came into the", "the maid came into the"), "came into the "),
-    "book2c": (("but the shipmaster begged", "but the shipmaster begged that"), ""),
-    "book2d": (("and beat all three within an inch of their lives", "and wounded all three within an inch of their lives"),
-               "wounded. "),
-}
-EXTRA_GLOSSES = {   # glosses added after the run (footnotes read again from the scan, or renumbered)
-    "64.1": "zu Kohle und Nichte: to coal and nothing (i.e. his wealth came to nothing).",
-    "64.2": "Phöbus b. Senior; according to the memorial book of Minden he died in 1682; see Löwenstein in "
-            "Zeitschrift für die Geschichte der Juden in Deutschland I, 195.",
-    "64.3": "On the 'Spinnholz', the Friday evening before the wedding, see Zunz, Gottesdienstliche Vorträge, 2nd ed., "
-            "457 n.; Berliner, Aus dem innern Leben der deutschen Juden, p. 26 n. 127; Isidor Loeb in Annuaire de la "
-            "Société des études juives I, 89 n. 1 = Güdemann, op. cit., 119 n. 8.",
-    "64.4": "On this setting-out (of the vessels on the table), see Schudt IV, 3, 84.",
-}
+SEAMS = SPEC.get("seams", {})
+EXTRA_GLOSSES = SPEC.get("extra_glosses", {})
 
 
 def load():
@@ -63,8 +58,9 @@ def load():
             prev["warn"].update(first["warn"])     # ⚠ numbers can clash only across pieces: renumbered below
             prev["joined"] = True
         rows += jr
-    if "47.3" in glosses and "47.4" not in glosses:
-        glosses["47.4"] = glosses.pop("47.3")
+    for old, new in SPEC.get("rename_glosses", {}).items():
+        if old in glosses and new not in glosses:
+            glosses[new] = glosses.pop(old)
     glosses.update(EXTRA_GLOSSES)
     return rows, glosses
 
@@ -164,7 +160,7 @@ def main():
         (HE / f"{stem}.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
     # English per part
     dump = {}
-    pf = MT / "book2_calls.argon.json"     # from place_calls.py: {part: {row: English with {n}}}
+    pf = MT / f"book{BOOK}_calls.argon.json"     # from place_calls.py: {part: {row: English with {n}}}
     placed = json.loads(pf.read_text(encoding="utf-8")).get("placed", {}) if pf.exists() else {}
     for p in sorted(stems_of_part):
         idx = [i for i in range(len(rows)) if part_of[i] == p]
@@ -222,21 +218,20 @@ def main():
         (EN / f"part-{p:02d}.notes.json").write_text(json.dumps(warn, ensure_ascii=False, indent=1), encoding="utf-8")
         print(f"part {p}: {len(idx)} rows, {seqn} footnotes, {len(warn)} notes; stems {stems_of_part[p][0]}..."
               f"{stems_of_part[p][-1]} ({len(stems_of_part[p])})")
-    (ROOT / "data" / "mt" / "book2_parts.json").write_text(json.dumps(stems_of_part, indent=1), encoding="utf-8")
-    (ROOT / "data" / "mt" / "book2_rows.json").write_text(json.dumps(dump, ensure_ascii=False, indent=1),
-                                                          encoding="utf-8")
-    # the book heading: a heading row of its own in the Yiddish and in the English
-    f23 = HE / "p023b.txt"
-    t = f23.read_text(encoding="utf-8")
-    head_he = 'ספר שני בס"ד.'
-    if f"\n{head_he}\n" in t:
-        f23.write_text(t.replace(f"\n{head_he}\n", f"\n# {head_he}\n\n", 1), encoding="utf-8")
-        f3 = EN / "part-03.en.txt"
-        e3 = f3.read_text(encoding="utf-8")
-        head_en = "Book Two, with the help of Heaven."
-        if not e3.startswith(head_en + " "):
-            sys.exit("part 3: the English does not begin with the book heading")
-        f3.write_text(head_en + "\n\n" + e3[len(head_en) + 1:], encoding="utf-8")
+    (MT / f"book{BOOK}_parts.json").write_text(json.dumps(stems_of_part, indent=1), encoding="utf-8")
+    (MT / f"book{BOOK}_rows.json").write_text(json.dumps(dump, ensure_ascii=False, indent=1), encoding="utf-8")
+    # the book heading (Book 2 only): a heading row of its own in the Yiddish and in the English
+    if "heading" in SPEC:
+        head_he, head_en = SPEC["heading"]
+        f0 = HE / f"p{START[0]:03d}b.txt"
+        t = f0.read_text(encoding="utf-8")
+        if f"\n{head_he}\n" in t:
+            f0.write_text(t.replace(f"\n{head_he}\n", f"\n# {head_he}\n\n", 1), encoding="utf-8")
+            f3 = EN / f"part-{FIRST_PART:02d}.en.txt"
+            e3 = f3.read_text(encoding="utf-8")
+            if not e3.startswith(head_en + " "):
+                sys.exit(f"part {FIRST_PART}: the English does not begin with the book heading")
+            f3.write_text(head_en + "\n\n" + e3[len(head_en) + 1:], encoding="utf-8")
     print("\n".join(report) or "all calls placed after their word")
     print(f"{len([x for x in report if 'position' in x])} calls placed by position")
 

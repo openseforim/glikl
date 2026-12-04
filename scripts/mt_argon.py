@@ -40,6 +40,9 @@ JOBS = {
     "book2c": ((49, 1), (61, END), "proof", "Book 2 (her family, her childhood and marriage), pages 49-61", True, True),
     "book2d": ((62, 1), (74, 19), "proof", "the end of Book 2, pages 62-74", True, False),
 }
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from books import all_jobs  # noqa: E402
+JOBS.update({k: v for k, v in all_jobs().items() if k not in JOBS})   # Book 3 on: from books.py
 
 PROMPT = """You translate early modern Western Yiddish into English for Open Seforim, a reading edition of Jewish texts
 that shows the original beside the English, row by row.
@@ -245,7 +248,10 @@ def check(job):
 
 
 if __name__ == "__main__":
-    cmd, jobs = (sys.argv[1] if len(sys.argv) > 1 else ""), sys.argv[2:]
+    from books import BOOKS
+    cmd, jobs = (sys.argv[1] if len(sys.argv) > 1 else ""), []
+    for a in sys.argv[2:]:   # a book number stands for all its pieces
+        jobs += [p[0] for p in BOOKS[int(a)]["pieces"]] if a.isdigit() and int(a) in BOOKS else [a]
     if cmd not in ("prep", "run", "check") or not jobs or any(j not in JOBS for j in jobs):
         sys.exit(__doc__ + "\nJobs: " + ", ".join(JOBS))
     if cmd == "run":

@@ -31,19 +31,27 @@ PARTS = {
     2: ("Book 1 (end): The physician's seven herbs",
         "Repentance and God's mercy, the physician in prison, the bird and its fledglings, Alexander and the sages",
         ["p006b"] + [f"p{n:03d}" for n in range(7, 24)]),
-    3: ("Book 2: Childhood in Hamburg and Altona",
-        "Her birth, the Jews of Altona and Hamburg, the Swedish war, her grandparents, her parents' marriage",
-        ["p023b"] + [f"p{n:03d}" for n in range(24, 37)]),
-    4: ("Book 2: Her grandmother; the tale of the pious man",
-        "Her grandmother's last years, and the story of the pious man who lost his wife and children",
-        ["p036b"] + [f"p{n:03d}" for n in range(37, 50)]),
-    5: ("Book 2: The riddle; her betrothal and wedding",
-        "The end of the tale, her father's years as warden, her marriage to Ḥayim in Hameln",
-        ["p049b"] + [f"p{n:03d}" for n in range(50, 63)]),
-    6: ("Book 2 (end): Her husband's family; the first years of marriage",
-        "Her father-in-law's children, the move from Hameln to Hamburg, Ḥayim, her first children",
-        ["p062b"] + [f"p{n:03d}" for n in range(63, 75)]),
 }
+
+
+def _book_parts():
+    """Parts 3 on (Book 2 on): titles from books.py, page files from data/mt/bookN_parts.json (made by assemble.py);
+    a part whose book is not assembled yet is left out."""
+    import json
+    import sys
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from books import parts
+    mt = Path(__file__).resolve().parents[1] / "data" / "mt"
+    out = {}
+    for num, (title, summary, book, job) in parts().items():
+        f = mt / f"book{book}_parts.json"
+        stems = json.loads(f.read_text(encoding="utf-8")).get(str(num)) if f.exists() else None
+        if stems:
+            out[num] = (title, summary, stems)
+    return out
+
+
+PARTS.update(_book_parts())
 
 ABOUT = """Glikl bas Leyb (1646–1724), known as Glikl of Hameln, was a merchant woman of Hamburg and, from 1700, of
 Metz. After the death of her husband Ḥayim in 1689 she began to write, for her children, a book in seven parts:

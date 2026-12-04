@@ -1,7 +1,7 @@
 """Place Kaufmann's footnote calls in the English of Book 2 with Gemini 4 Argon (one call per reader part, in parallel).
 
-  py -3.13 scripts/assemble_book2.py      -> data/mt/book2_rows.json (Yiddish with ⟦n⟧, English without calls)
-  py -3.13 scripts/place_calls.py run     -> data/mt/book2_calls.argon.json; then run assemble_book2.py again
+  py -3.13 scripts/assemble.py 3              -> data/mt/book3_rows.json (Yiddish with ⟦n⟧, English without calls)
+  py -3.13 scripts/place_calls.py run 3 4 ... -> data/mt/bookN_calls.argon.json; then run assemble.py N again
 
 The model gets each row's Yiddish, where ⟦n⟧ follows the word that footnote n explains, and the English, and returns
 the English with {n} put right after the English word or phrase that renders that Yiddish word. It must not change
@@ -71,20 +71,29 @@ def run_part(part, rows, key):
 
 
 def main():
-    if sys.argv[1:] != ["run"]:
+    books = sys.argv[2:]
+    if sys.argv[1:2] != ["run"] or not books or not all(b.isdigit() for b in books):
         sys.exit(__doc__)
-    out = MT / "book2_calls.argon.json"
-    if out.exists():
-        sys.exit(f"{out} exists; delete it to run again")
-    rows = json.loads((MT / "book2_rows.json").read_text(encoding="utf-8"))
     key = KEY_FILE.read_text(encoding="utf-8").strip()
-    with ThreadPoolExecutor(len(rows)) as ex:
-        res = list(ex.map(lambda p: run_part(p, rows[p], key), rows))
-    placed = {p: a for p, a, _ in res}
-    cost = sum(c for _, _, c in res)
-    out.write_text(json.dumps({"model": MODEL, "cost": cost, "placed": placed}, ensure_ascii=False, indent=1),
-                   encoding="utf-8")
-    print(f"done; cost ${cost:.4f} -> {out}")
+    todo = []    # (book, part, rows) of every book not done yet
+    for b in books:
+        if (MT / f"book{b}_calls.argon.json").exists():
+            print(f"book {b}: book{b}_calls.argon.json exists; delete it to run again")
+            continue
+        rows = json.loads((MT / f"book{b}_rows.json").read_text(encoding="utf-8"))
+        todo += [(b, p, rows[p]) for p in rows]
+    if not todo:
+        return
+    with ThreadPoolExecutor(min(12, len(todo))) as ex:
+        res = list(ex.map(lambda t: (t[0],) + run_part(t[1], t[2], key), todo))
+    for b in sorted({r[0] for r in res}):
+        mine = [r for r in res if r[0] == b]
+        placed = {p: a for _, p, a, _ in mine}
+        cost = sum(c for *_, c in mine)
+        out = MT / f"book{b}_calls.argon.json"
+        out.write_text(json.dumps({"model": MODEL, "cost": cost, "placed": placed}, ensure_ascii=False, indent=1),
+                       encoding="utf-8")
+        print(f"book {b}: cost ${cost:.4f} -> {out}")
 
 
 if __name__ == "__main__":
