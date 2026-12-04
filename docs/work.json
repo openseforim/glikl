@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "slug": "glikl",
+  "order": 40,
+  "kind": "translation",
+  "title": "Glikl of Hameln, *Zikhroynes*",
+  "short_title": "*Zikhroynes*",
+  "title_he": "זכרונות מרת גליקל האמיל",
+  "author": "Glikl bas Leyb of Hameln (1646–1724)",
+  "status_label": "In progress · Book 1, pp. 1–6 (pilot)",
+  "start": "part-01.html",
+  "start_label": "Book 1: Why I write",
+  "summary": "The memoirs of a Jewish merchant woman of Hamburg and Metz, the Yiddish original with an English translation.",
+  "base_edition": {
+    "label": "ed. Kaufmann, Frankfurt 1896; archive.org scan",
+    "scan_url": "https://archive.org/details/zikhronotmaratg00kaufgoog"
+  },
+  "method": "Sense units of the Western Yiddish beside the English; Yiddish from Kraken OCR checked against the scan.",
+  "cite": "Glikl of Hameln, *Zikhroynes*, Yiddish text with English translation, ed. Ezra Brand. Open Seforim",
+  "url": "https://openseforim.org/glikl/",
+  "repo": "https://github.com/openseforim/glikl",
+  "licence": {
+    "name": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+}

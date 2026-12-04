@@ -1,0 +1,4 @@
+# local work files
+__pycache__/
+logs/
+data/*.png
