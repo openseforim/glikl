@@ -2,3 +2,6 @@
 __pycache__/
 logs/
 data/*.png
+# working files of the proofreading run
+data/proof/review/
+data/proof/*.log
