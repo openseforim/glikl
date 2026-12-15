@@ -27,8 +27,7 @@ TOK = re.compile(r"\{page:(p\d{3}[a-z]?)\}")  # a letter marks a page shared by 
 PARTS = C.PARTS
 PRINTED = {}  # page file -> printed page number (filled from the checked pages' first line '@ N', if any)
 
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD = oslib.HEAD
 read_blocks = oslib.read_blocks
 
@@ -181,9 +180,8 @@ rendering. The Yiddish was checked against the scan line by line; spelling, abbr
 
 
 def toc_html():
-    """The contents, in the shared layout (openseforim-site/tools/toc.py): one line per translated part."""
-    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-    import toc
+    """The contents, in the shared layout (oskit.toc, the build kit): one line per translated part."""
+    from oskit import toc  # the shared build kit (openseforim/kit, module oskit.toc)
     from books import BOOKS
     book_of = {1: 1, 2: 1}
     for b, spec in BOOKS.items():
