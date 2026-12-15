@@ -1,5 +1,10 @@
 # Glikl of Hameln, *Zikhroynes*: Yiddish and English
 
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
+
 Site: <https://openseforim.org/glikl/>
 
 Glikl bas Leyb (1646–1724), a merchant woman of Hamburg and later of Metz, began after her husband's death in 1689 to
