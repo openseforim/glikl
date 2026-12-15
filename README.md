@@ -1,17 +1,18 @@
 # Glikl of Hameln, *Zikhroynes*: Yiddish and English
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
-build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
-committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
-`py -3.13 -m pip install -e ../openseforim-kit`).
-
-Site: <https://openseforim.org/glikl/>
-
 Glikl bas Leyb (1646–1724), a merchant woman of Hamburg and later of Metz, began after her husband's death in 1689 to
 write a book for her children in seven parts: a moral introduction, then the story of her family, her marriage, her
 business and her widowhood, with the tales and parables she knew. It is the earliest known memoir by a Jewish woman.
 This repository holds the Western Yiddish original as printed by David Kaufmann (1896), checked against the scan, an
 English translation, and the scripts that build the reader.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/glikl](https://openseforim.org/glikl/)**
+
+- **Status:** Complete · 7 books, 24 parts
+- **Cite:** Glikl of Hameln, *Zikhroynes*, Yiddish text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/glikl/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/glikl/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -56,3 +57,10 @@ English translation, and the scripts that build the reader.
 
 Text and translation: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Yiddish original and
 Kaufmann's edition are in the public domain.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
