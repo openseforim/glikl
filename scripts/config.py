@@ -59,6 +59,21 @@ a moral introduction, then the story of her family, her marriage, her business a
 parables she knew. It is the first known autobiography by a Jewish woman, and one of the main sources for the life of
 the German Jews around 1700. The Yiddish original was printed only in 1896, by David Kaufmann."""
 
+# A letter in a page name marks a page shared by two parts (p006b). The print numbers the notes from 1 on each
+# page; the reader numbers them through the part. No Sefaria links on the citations. The build stops when the
+# English has a letter of a foreign script.
+STEM_RE = r"p\d{3}[a-z]?"
+FN_SEQ = "all"
+CALL_RE = r"""(?<=[א-ת׳״'")\].])\s?(\d{1,2})\)"""
+CITE = False
+FOREIGN_GUARD = True
+# The paragraph "About this text" at the top of each part page ({pages}, {edition}, {scan_name} are filled in).
+PART_ABOUT = """Pp. {pages} ({edition}). The print runs on with few paragraph breaks, so one row is one sense unit
+chosen by the translator; Kaufmann's German glosses on rare words follow the text. Boxes marked "p. N" in the Yiddish show where a printed page begins; they link to
+{scan_name}, and the <b>Scan</b> button at the top shows the page beside the text. References in
+<span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks an uncertain
+rendering. The Yiddish was checked against the scan line by line; spelling, abbreviations and misprints are as printed."""
+
 INDEX_BODY = """<h2>The Yiddish text</h2>
 <ul>
 <li><b>Base text:</b> <i>Die Memoiren der Glückel von Hameln</i>, ed. David Kaufmann (Frankfurt am Main 1896), the
