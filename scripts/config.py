@@ -120,5 +120,5 @@ WORK = {"schema": 1, "slug": "glikl", "order": 40, "kind": "translation",
                          "scan_url": "https://archive.org/details/zikhronotmaratg00kaufgoog"},
         "method": "Sense units of the Western Yiddish beside the English; Yiddish from Kraken OCR checked against the scan.",
         "cite": "Glikl of Hameln, *Zikhroynes*, Yiddish text with English translation, ed. Ezra Brand. Open Seforim",
-        "url": "https://openseforim.org/glikl/", "repo": "https://github.com/openseforim/glikl",
+        "url": "https://openseforim.org/glikl/", "repo": "https://github.com/openseforim/glikl", "doi": "10.5281/zenodo.25419317",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
